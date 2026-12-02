@@ -21,7 +21,7 @@ import { pacingBeats } from './lib/tiktok.mjs';
 import { checkShort, loadShortLayout } from './lib/framing.mjs';
 
 export const SHORT_RANGE = [32, 50]; // seconds (target ≈ 40)
-export const LONG_RANGE = [240, 480]; // 4–8 min
+export const LONG_RANGE = [300, 375]; // 5–6 min (6:15 max)
 export const CTA = {
   en: 'Subscribe for more interesting videos!',
   fr: 'Abonne-toi pour plus de vidéos intéressantes !',

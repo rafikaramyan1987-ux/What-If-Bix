@@ -27,7 +27,7 @@ const rows = [['n', 'channel', 'date', 'time', 'format', 'title', 'video', 'cove
 ids.forEach((id, i) => {
   const src = path.join(ROOT, 'out', 'heists', id);
   const meta = JSON.parse(fs.readFileSync(path.join(src, `${id}.json`), 'utf8'));
-  const w = when[id] ?? { date: '', time: meta.format === 'short' ? '18:00' : '16:00' };
+  const w = when[id] ?? { date: '', time: meta.format === 'short' ? '17:00' : '19:00' };
   const prefix = `${String(i + 1).padStart(2, '0')}-${w.date || 'date'}-${w.time.replace(':', 'h')}-${meta.format}-${id}`;
   const copy = (f, ext) => {
     const from = path.join(src, f);
