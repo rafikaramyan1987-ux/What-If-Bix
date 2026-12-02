@@ -1,0 +1,280 @@
+# What If Bix — Heists season, long video 1 (sample)
+# The 1990 Isabella Stewart Gardner Museum theft (Boston). UNSOLVED: nobody has ever been charged,
+# so the script names no suspects. Facts only from the Gardner Museum, the FBI, AP/PBS and NPR.
+# The "what if" parts are clearly framed as imagination. No method detail beyond what the
+# museum itself publishes (fake police uniforms, the guard opening the door).
+id: wb-l01-gardner-museum
+format: long
+channel: whatifbix
+language: en
+title: "The $500 Million Art Heist Nobody Solved (What if the guard said NO?)"
+description: |
+  March 18, 1990, Boston. Two men dressed as police officers ring the doorbell of the Isabella Stewart Gardner Museum in the middle of the night. 13 works of art, including a Rembrandt and a Vermeer, vanish, and more than 35 years later the empty frames are still hanging on the wall.
+  Bix walks through the biggest unsolved art theft in history, then asks the "what ifs": what if the guard had said no, what if the art comes back tomorrow, and why stolen masterpieces are almost impossible to sell.
+hashtags: ["#heist", "#truecrime", "#arthistory", "#unsolved", "#whatif"]
+tags: [gardner museum heist, isabella stewart gardner, biggest art heist, unsolved mysteries, rembrandt stolen, vermeer the concert, famous heists, true crime, what if bix, art theft]
+pinnedQuestion: "If you found one of the 13 works in your attic, what would you do first?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1990 }
+introAfter: cold-open
+outro:
+  narration: "Thirteen works, one door, and a question nobody can answer yet. If you liked this case, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: museum, mood: night }
+
+scenes:
+  # ------------------------------------------------------------------ cold open
+  - id: cold-open
+    chapter: "The doorbell"
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1200, y: 820, w: 620, h: 520, color: "#c9a07a" }
+      - { type: pal, x: 1000, y: 820, s: 0.8, facing: 1, seed: 21, color: "#2b3a7a", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1120, y: 820, s: 0.8, facing: 1, seed: 22, color: "#2b3a7a", actions: [{ at: 0, action: idle }] }
+      - { type: icon, icon: bulb, x: 1400, y: 560, s: 0.7, at: "@doorbell" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@doorbell", action: shock }
+    chips:
+      - { at: 0.3, label: "Boston, 18 March 1990", icon: calendar }
+    narration: "Boston, the middle of the night. Two men in police uniforms walk up to a museum and ring the *doorbell*. They say they are answering a call about a disturbance. [beat] The guard inside has one decision to make."
+
+  - id: open-door
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1100, y: 400, w: 280, h: 340, art: sea, stolenAt: "@gone" }
+      - { type: painting, x: 1550, y: 420, w: 240, h: 300, art: portrait, stolenAt: "@gone+0.3" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@open", action: facepalm }
+      - { at: "@gone", action: shock }
+    texts:
+      - { at: "@valued", text: "$500,000,000+", style: big, x: 1300, y: 180 }
+    narration: "He breaks the rules and lets them *open* the door. By the morning, thirteen works of art are *gone*. Today they are valued at more than {$500 million|five hundred million dollars}. It is the biggest art theft in history. [beat] And it has never been solved."
+
+  # ------------------------------------------------------------------ the museum
+  - id: isabella
+    chapter: "Isabella's palace"
+    transition: whip
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1000, y: 400, w: 260, h: 320, art: portrait }
+      - { type: painting, x: 1450, y: 390, w: 300, h: 230, art: landscape }
+      - { type: badge, x: 1700, y: 650, r: 100, text: "1903", sub: "OPENED", color: "#ffd447", at: "@1903" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@1903", action: point }
+    narration: "First, the place. Isabella Stewart Gardner was a Boston collector who built a museum to look like a Venetian palace, and filled it with art she chose herself. It opened in {1903|nineteen oh three}. She designed every room like a work of art in its own right."
+
+  - id: dutch-room
+    background: { type: museum, wall: "#4a6a8a" }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 900, y: 390, w: 300, h: 360, art: sea, label: "REMBRANDT" }
+      - { type: painting, x: 1400, y: 410, w: 260, h: 300, art: abstract, label: "VERMEER" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@storm", action: point }
+      - { at: "@Concert", action: point, facing: 1 }
+    narration: "Upstairs is the Dutch Room. On its walls: a Rembrandt called *The Storm* on the Sea of Galilee, with a tiny boat fighting giant waves, and a quiet Vermeer called *The Concert*. Only about three dozen Vermeers exist in the whole world. This was one of them."
+
+  # ------------------------------------------------------------------ the night
+  - id: basement
+    chapter: "The night"
+    transition: iris
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 4, actions: [{ at: 0, action: scared }] }
+      - { type: pal, x: 1400, y: 820, s: 0.85, facing: -1, seed: 7, actions: [{ at: 0, action: scared }] }
+      - { type: clock, x: 1650, y: 320, r: 110, time: "1:30", speed: 0.4 }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@basement", action: point }
+    narration: "Once they are inside, the fake officers drop the act. The guard on duty, and a second guard doing his rounds, are handcuffed and taken down to the *basement*. Nobody gets hurt. But nobody can call for help either."
+
+  - id: frames
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 950, y: 400, w: 300, h: 360, art: sea, stolenAt: "@cut" }
+      - { type: painting, x: 1450, y: 400, w: 260, h: 300, art: abstract, stolenAt: "@frames" }
+      - { type: cctv, x: 1800, y: 140, facing: -1 }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@cut", action: facepalm }
+      - { at: "@motion", action: point }
+    narration: "Upstairs, two Rembrandts are *cut* straight out of their frames. The Vermeer and a landscape are pulled out of their *frames*. Motion detectors quietly record every step they take, room after room."
+
+  - id: odd-choices
+    background: { type: museum, mood: night, wall: "#3d3358" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1000, y: 820, item: vase, emptyAt: "@bronze" }
+      - { type: painting, x: 1450, y: 380, w: 240, h: 220, art: flowers, stolenAt: "@Manet" }
+      - { type: icon, icon: question, x: 1700, y: 600, s: 1.0, at: "@weird" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@weird", action: shrug }
+    narration: "Then it gets *weird*. They take an ancient Chinese *bronze* beaker, five small drawings by Degas, a painting by *Manet*, and a bronze eagle from the top of a flag. But they walk right past some of the most valuable art in the building."
+
+  - id: leave
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1200, y: 820, w: 620, h: 520, color: "#c9a07a" }
+      - { type: clock, x: 1650, y: 300, r: 110, time: "2:45" }
+      - { type: vehicle, kind: car, from: [1100, 860], to: [2300, 860], at: "@car", dur: 2.5, s: 0.8 }
+    bix:
+      - { at: 0, action: point }
+      - { at: "@car", action: shock }
+    texts:
+      - { at: "@morning", text: "2:45 AM", style: big, x: 1650, y: 520 }
+    narration: "At {2:45|two forty-five} in the morning, they leave. Two trips out to their *car*, and they disappear into the night."
+
+  - id: morning
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: "@police", dur: 1.4 }
+      - { type: clock, x: 1650, y: 300, r: 110, time: "8:15" }
+    bix:
+      - { at: 0, action: sleepy }
+      - { at: "@police", action: shock }
+    narration: "And here is the scary part. The two guards stay handcuffed in the basement for hours. Only at {8:15|eight fifteen}, when the morning shift arrives and calls the *police*, does anyone find out."
+
+  # ------------------------------------------------------------------ the frames
+  - id: empty-frames
+    chapter: "The empty frames"
+    transition: whip
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 950, y: 400, w: 300, h: 360, stolen: true }
+      - { type: painting, x: 1450, y: 400, w: 260, h: 300, stolen: true }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@still", action: point }
+    narration: "If you visit the museum today, you will see something strange. The empty frames are *still* hanging on the wall, exactly where the paintings used to be. Waiting. Like a pause button that nobody has pressed again in more than thirty-five years."
+
+  - id: reward
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3, at: "@reward" }
+      - { type: badge, x: 1250, y: 330, r: 140, text: "$10M", sub: "REWARD", color: "#3fcf6e", at: "@ten" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@ten", action: shock }
+    narration: "The museum is offering a *reward* of up to *ten* million dollars for information that brings all thirteen works back in good condition. There is even an extra {$100,000|hundred thousand dollars} just for that little bronze eagle."
+
+  - id: fbi
+    background: { type: lab, board: true }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 960, y: 200, w: 760, h: 300, size: 46, step: 0.9, at: 0.4, title: "CASE FILE 1990", lines: ["13 works stolen", "no one charged", "art still missing"] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@names", action: shrug }
+    narration: "In {2013|twenty thirteen}, the FBI announced it believed it knew who was behind the theft. But it has never publicly charged anyone, and it has not shared *names*. The case is still open, and the art is still missing."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-no
+    chapter: "What if the guard said no?"
+    transition: pop
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1200, y: 820, w: 620, h: 520, color: "#c9a07a" }
+      - { type: phone, x: 1650, y: 450, s: 0.9, screen: chat, at: "@phone" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@phone", action: point }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Now, let's imagine. What if the guard had simply said *no*? What if he had picked up the *phone* and called the real police station to check? In our imaginary version, the two fake officers would have had about one minute to decide whether to wait for real ones. [beat] Spoiler: they would not have waited."
+
+  - id: whatif-no-2
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1050, y: 400, w: 300, h: 360, art: sea }
+      - { type: painting, x: 1500, y: 400, w: 260, h: 300, art: abstract }
+      - { type: crowd, x: 1200, y: 900, w: 1100, count: 14, rows: 2, s: 0.4, seed: 3, at: "@millions" }
+    bix:
+      - { at: 0, action: cheer }
+      - { at: "@millions", action: present }
+    narration: "In that world, the Rembrandt seascape still hangs in Boston, and *millions* of visitors have stood in front of it. That is the real loss here. Not the money. The fact that a whole generation has never seen these paintings."
+
+  - id: whatif-sell
+    chapter: "Why can't you sell it?"
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1200, y: 420, w: 260, h: 300, art: sea, label: "TOO FAMOUS" }
+      - { type: icon, icon: cross, x: 1550, y: 420, s: 1.1, at: "@nobody" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@nobody", action: shrug }
+    narration: "And here is the twist that makes art theft so strange. A famous painting is almost impossible to sell. Every museum, every auction house and every police force knows exactly what it looks like. So a stolen masterpiece is worth a fortune on paper, and almost *nobody* can buy it. It is the most expensive thing you can never use."
+
+  - id: whatif-attic
+    transition: whip
+    background: { type: bedroom, mood: night, bed: false }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1150, y: 450, w: 260, h: 300, art: sea, rot: -8 }
+      - { type: gauge, x: 1600, y: 380, r: 130, from: 20, to: 85, max: 100, at: "@damp", dur: 2, label: "DAMP" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@damp", action: scared }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "What if the paintings are sitting in somebody's attic right now, rolled up and forgotten? That is the nightmare for art experts. Old canvas and paint hate heat, cold and *damp*. Every year in the wrong place can crack the paint a little more. So the clock is not only ticking for the investigators. It is ticking for the art itself."
+
+  - id: whatif-back
+    chapter: "What if they come back?"
+    transition: iris
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1100, y: 400, w: 300, h: 360, art: sea, stolen: true }
+      - { type: confetti, at: "@back", dur: 2.5 }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@back", action: cheer }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "So, one last what if. What if, one ordinary morning, a package arrives, and the Storm on the Sea of Galilee comes *back*? The empty frame is ready. The reward is ready. And Boston would probably throw the biggest party a museum has ever seen."
+
+  - id: lesson
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1200, y: 400, w: 300, h: 360, stolen: true }
+      - { type: cactus, x: 1650, y: 820, s: 1.0, mood: wink }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@door", action: point }
+    narration: "Until then, the biggest art theft in history comes down to one tiny moment: a doorbell, a uniform, and a *door* that should have stayed closed."
+
+thumbnail:
+  title: ["$500 MILLION", "HEIST"]
+  accent: 0
+  subtitle: "STILL UNSOLVED"
+  background: { type: museum, mood: night }
+  props:
+    - { type: painting, x: 1350, y: 430, w: 380, h: 460, stolen: true, s: 1.1 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Isabella Stewart Gardner Museum — The Theft (official account, reward terms): https://www.gardnermuseum.org/node/126"
+  - "Isabella Stewart Gardner Museum — The 1990 theft remains unsolved: https://www.gardnermuseum.org/theft"
+  - "FBI — Stolen Museum Artwork, Isabella Stewart Gardner Museum (13 works, valued at more than $500 million): https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork"
+  - "FBI — The Gardner Museum Theft (18 March 2013 announcement): https://www.fbi.gov/gardner"
+  - "FBI podcast — Inside the Isabella Stewart Gardner Museum Heist (2023): https://www.fbi.gov/news/podcasts/inside-the-isabella-stewart-gardner-museum-heist"
+  - "AP via PBS NewsHour — What to know about the world's largest art heist (2025): https://www.pbs.org/newshour/arts/what-to-know-about-the-worlds-largest-art-heist-from-a-boston-museum"
+  - "NPR — Hot tip on old heist could be worth $10 million (2017): https://www.npr.org/sections/thetwo-way/2017/05/24/529848502/hot-tip-on-old-heist-could-be-worth-10-million-gardner-museum-says"

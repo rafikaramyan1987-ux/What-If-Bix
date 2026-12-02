@@ -1,0 +1,112 @@
+# What If Bix — Heists season, Short 1 (sample)
+# The 1966 theft of the World Cup trophy in London. Facts: FIFA, Methodist Church, The National
+# Archives (DPP 2/4167, MEPO 2/10966), National Football Museum, History Today.
+# Only the middleman Edward Betchley was convicted (demanding money with menaces, 2 years);
+# the person who took the trophy was never charged, so the script names nobody else.
+id: wb-s01-world-cup-stolen
+format: short
+channel: whatifbix
+language: en
+title: "Someone stole the World Cup… and a DOG found it 🐶🏆"
+hook: "THE WORLD CUP WAS STOLEN"
+question: "Would YOU have checked that hedge?"
+description: |
+  March 1966, London: four months before the tournament, the World Cup trophy vanished from a glass case at a stamp exhibition. A ransom note, a police sting… and then a collie called Pickles went for a walk.
+hashtags: ["#heist", "#worldcup", "#truestory", "#history", "#whatif"]
+tags: [world cup stolen, 1966 world cup, pickles the dog, jules rimet trophy, famous heists, true crime for kids, history shorts, what if bix]
+character: bix2
+music: { style: tense, seed: 1966 }
+
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1150, y: 820, item: cup, emptyAt: "@stole+0.3", alarmAt: "@stole+0.3", label: "THE WORLD CUP" }
+      - { type: dog, x: 1600, y: 820, s: 1.0, facing: -1, sniff: true, at: "@dog" }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@dog", action: laugh }
+    narration: "In 1966, someone stole the *World Cup*. [beat 0.2] And a *dog* found it."
+
+  - id: exhibition
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1150, y: 820, item: cup, emptyAt: "@empty", alarmAt: "@empty" }
+      - { type: pal, x: 1550, y: 820, s: 0.8, facing: -1, seed: 5, actions: [{ at: 0, action: idle }, { at: "@empty", action: shock }] }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@empty", action: shock }
+    chips:
+      - { at: 0.1, label: "London, 20 March 1966", icon: calendar }
+    texts:
+      - { at: "@empty", text: "EMPTY!", style: shout, x: 1150, y: 230, rotate: -6 }
+    narration: "London, four months before the tournament. The trophy sits in a glass case at a *stamp* show. Just after midday, the guards look again. [beat 0.2] The case is *empty*."
+
+  - id: ransom
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: newspaper, x: 1150, y: 450, s: 0.75, name: "RANSOM NOTE", headline: "£15,000\nOR ELSE", sub: "...or it gets melted" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@melted", action: facepalm }
+    narration: "Three days later, a ransom note. {£15,000|Fifteen thousand pounds}, or the cup gets *melted*."
+
+  - id: sting
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: policecar, x: 1250, y: 820, s: 0.85, facing: -1 }
+      - { type: gavel, x: 1250, y: 420, s: 0.9, at: "@two-0.4", hitAt: "@two", label: "2 YEARS" }
+    bix:
+      - { at: 0, action: point }
+      - { at: "@missing", action: shrug }
+    narration: "Police fake the cash drop and arrest a middleman. He gets *two* years. [beat 0.2] But the cup is still *missing*."
+
+  - id: pickles
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: tree, x: 1550, y: 820, s: 0.8 }
+      - { type: trophy, x: 1350, y: 820, s: 0.75, wrapped: true, unwrapAt: "@World" }
+      - { type: dog, x: 1050, y: 820, s: 1.1, facing: 1, sniff: true }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@World", action: cheer }
+    chips:
+      - { at: 0.1, label: "27 March", icon: calendar }
+    texts:
+      - { at: "@World", text: "IT'S THE WORLD CUP!", style: title, x: 1250, y: 200 }
+    narration: "A week later, a man walks his collie, *Pickles*. Pickles sniffs a parcel of newspaper under a hedge. [beat 0.2] It's the *World* Cup!"
+
+  - id: hero
+    transition: pop
+    background: { type: city, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: dog, x: 1150, y: 820, s: 1.2, facing: -1 }
+      - { type: badge, x: 1150, y: 420, r: 130, text: "HERO", sub: "DOG", color: "#ffd447", at: "@medal" }
+      - { type: confetti, at: "@party", dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+      - { at: "@never", action: think }
+    narration: "Pickles got a *medal*, free dog food, and a seat at England's victory *party*. The person who took the cup? [beat 0.2] *Never* charged."
+
+sources:
+  - "FIFA — Pickles and the stolen World Cup (20 March 2020): https://inside.fifa.com/en/news/pickles-and-the-stolen-world-cup-2771152"
+  - "The Methodist Church in Britain — How we lost the World Cup in 1966: https://www.methodist.org.uk/about/our-stories/how-we-lost-the-world-cup-in-1966/"
+  - "The National Archives (UK), DPP 2/4167 — Edward Betchley: theft of the World Cup, convicted: https://discovery.nationalarchives.gov.uk/details/r/C6090838"
+  - "National Football Museum — Pickles the dog's medals, 1966: https://nationalfootballmuseum.com/items/pickles-the-dogs-medals-1966/"
+  - "History Today — England Loses the World Cup (Martin Atherton): https://www.historytoday.com/archive/england-loses-world-cup"

@@ -49,6 +49,31 @@ const G = [
     { type: 'horseshoe', x: 1650, y: 760, s: 0.8, blood: true },
     { type: 'vial', x: 1700, y: 330, s: 0.8, color: 'blue', label: 'copper' },
   ], [{ at: 0, action: 'point' }], [250, 960]),
+  scene('heist-museum', { type: 'museum' }, [
+    { type: 'painting', x: 620, y: 400, art: 'portrait', label: 'MASTERPIECE' },
+    { type: 'painting', x: 1080, y: 380, w: 260, h: 200, art: 'landscape', stolen: true },
+    { type: 'vitrine', x: 1500, y: 820, item: 'crown', alarmAt: 0 },
+    { type: 'cctv', x: 1800, y: 140, facing: -1 },
+  ], [{ at: 0, action: 'shock' }], [300, 820]),
+  scene('heist-bank', { type: 'bank' }, [
+    { type: 'vault', x: 1250, y: 470, s: 0.9, openAt: 0.5, label: 'VAULT' },
+    { type: 'cash', x: 600, y: 820, kind: 'bag', count: 2 },
+  ], [{ at: 0, action: 'point' }], [300, 820]),
+  scene('heist-vaultroom', { type: 'vaultroom' }, [
+    { type: 'safeboxes', x: 1150, y: 430, openAt: 0.5, label: 'SAFE-DEPOSIT BOXES' },
+    { type: 'gem', x: 1650, y: 700, s: 0.6, float: true },
+    { type: 'cash', x: 600, y: 820, count: 3, fly: true, at: 0 },
+  ], [{ at: 0, action: 'scared' }], [300, 820]),
+  scene('heist-street', { type: 'night-city' }, [
+    { type: 'policecar', x: 1500, y: 820, facing: -1 },
+    { type: 'armoredtruck', x: 800, y: 820 },
+    { type: 'newspaper', x: 1500, y: 330, s: 0.4, headline: 'HEIST\nOF THE CENTURY', date: '8 AUGUST 1963' },
+  ], [{ at: 0, action: 'shock' }], [250, 820]),
+  scene('heist-train', { type: 'land', mood: 'night' }, [
+    { type: 'train', x: 1500, y: 820, cars: 3, label: 'MAIL' },
+    { type: 'gavel', x: 500, y: 350, hitAt: 0.2, label: '30 YEARS' },
+    { type: 'routemap', x: 1500, y: 300, s: 0.5, labels: ['A', 'B', 'C'], at: 0, dur: 1 },
+  ], [{ at: 0, action: 'point' }], [250, 820]),
 ];
 
 const { bundle } = await import('@remotion/bundler');

@@ -1,0 +1,104 @@
+# MarMila — Saison « Casses célèbres », Short 1 (échantillon)
+# Le vol de la Joconde (Louvre, 21 août 1911). Voleur : Vincenzo Peruggia, arrêté à Florence en
+# décembre 1913 et jugé coupable en 1914. Apollinaire, emprisonné quelques jours, était innocent du vol
+# de la Joconde : le script le dit clairement. Le portrait affiché est un portrait générique (pas une copie).
+id: mm-s01-joconde-disparue
+format: short
+channel: marmila
+language: fr
+title: "La Joconde a disparu… et personne n'a rien vu 🖼️"
+hook: "LA JOCONDE A DISPARU"
+question: "Toi, tu aurais vu le mur vide ?"
+description: |
+  Août 1911 : le tableau le plus célèbre du Louvre disparaît un lundi matin. Il faudra plus d'une journée pour s'en rendre compte, et plus de deux ans pour le retrouver.
+hashtags: ["#casse", "#joconde", "#louvre", "#histoire", "#etsi"]
+tags: [vol de la joconde, joconde 1911, louvre, peruggia, casses célèbres, histoire vraie, marmila]
+character: bix2
+music: { style: tense, seed: 1911 }
+
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1150, y: 400, w: 260, h: 340, art: portrait, stolenAt: "@disparaît", label: "LA JOCONDE" }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@personne", action: facepalm }
+    narration: "En 1911, la Joconde *disparaît* du Louvre. Et *personne* ne remarque rien pendant plus d'une journée."
+
+  - id: monday
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1150, y: 400, w: 260, h: 340, art: portrait, stolenAt: "@blouse" }
+      - { type: pal, x: 1550, y: 820, s: 0.8, facing: -1, seed: 9, color: "#f1ead6", actions: [{ at: 0, action: walk }] }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@blouse", action: shock }
+    chips:
+      - { at: 0.1, label: "Lundi 21 août 1911", icon: calendar }
+    narration: "Un lundi, jour de fermeture. Un vitrier italien qui a travaillé au musée repart avec le tableau sous sa *blouse*."
+
+  - id: tuesday
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1150, y: 400, w: 260, h: 340, stolen: true }
+      - { type: pal, x: 1550, y: 820, s: 0.8, facing: -1, seed: 12, actions: [{ at: 0, action: idle }, { at: "@vide", action: shock }] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@vide", action: shock }
+    texts:
+      - { at: "@vide", text: "LE MUR EST VIDE !", style: shout, x: 1150, y: 160, rotate: -5 }
+    narration: "Le lendemain, un peintre arrive pour la copier. [beat 0.2] Le mur est *vide*."
+
+  - id: search
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: newspaper, x: 1200, y: 430, s: 0.75, name: "LE JOURNAL", headline: "LA JOCONDE\nVOLÉE !", date: "AOÛT 1911" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@innocent", action: facepalm }
+    narration: "Panique en France. Le poète Apollinaire passe même quelques jours en prison, alors qu'il était *innocent*."
+
+  - id: florence
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: policecar, x: 1250, y: 820, s: 0.85, facing: -1 }
+      - { type: calendar, x: 1250, y: 420, s: 0.8, from: 1911, to: 1913, at: 0.2, dur: 1.5, label: "2 ANS" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@arrêté", action: point }
+    narration: "Deux ans plus tard, le voleur essaie de la vendre à Florence. Il est *arrêté*."
+
+  - id: back
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1150, y: 400, w: 260, h: 340, art: portrait }
+      - { type: crowd, x: 1150, y: 900, w: 1000, count: 14, rows: 2, s: 0.4, seed: 7, cheerAt: "@célèbre" }
+      - { type: confetti, at: "@revient", dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En janvier 1914, elle *revient* au Louvre. Et grâce à ce vol, elle devient le tableau le plus *célèbre* du monde."
+
+sources:
+  - "Hérodote — 21 août 1911, la Joconde est volée : https://www.herodote.net/21_aout_1911-evenement-19110821.php"
+  - "Finestre sull'Arte — Le vol de la Joconde (procès à Florence, juin 1914) : https://www.finestresullarte.info/fr/oeuvres-et-artistes/le-vol-de-la-joconde-quand-vincenzo-peruggia-a-vole-le-celebre-tableau-de-leonard-de-vinci"
+  - "Smithsonian Magazine — The Theft That Made the Mona Lisa a Masterpiece : https://www.smithsonianmag.com/history/the-theft-that-made-the-mona-lisa-a-masterpiece-16406234/"
+  - "HISTORY — Mona Lisa recovered in Florence (décembre 1913) : https://www.history.com/this-day-in-history/mona-lisa-recovered-in-florence"
+  - "TIME — Le retour au Louvre le 4 janvier 1914 : https://content.time.com/time/specials/packages/article/0,28804,1937349_1937350_1937357,00.html"
