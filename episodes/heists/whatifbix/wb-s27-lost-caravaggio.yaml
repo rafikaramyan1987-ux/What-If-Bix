@@ -1,0 +1,70 @@
+# Caravaggio's Nativity stolen from the Oratory of San Lorenzo, Palermo, October 1969. Never recovered; no one convicted. No names.
+id: wb-s27-lost-caravaggio
+format: short
+channel: whatifbix
+language: en
+title: "This Caravaggio vanished in 1969… and was NEVER found 🎨"
+hook: "GONE SINCE 1969"
+question: "Do you think it still exists?"
+description: |
+  Palermo, October 1969: on a stormy night, thieves cut Caravaggio's Nativity out of its frame. It's one of the most famous missing paintings in the world.
+hashtags: ["#heist", "#caravaggio", "#unsolved", "#arttheft", "#whatif"]
+tags: [caravaggio nativity stolen, palermo 1969, oratory of san lorenzo, missing painting, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1969 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night, wall: "#5a3d2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 280, h: 380, art: portrait, stolenAt: 2.0 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "This Caravaggio disappeared more than fifty years ago. Nobody has seen it *since*."
+  - id: oratory
+    transition: whip
+    background: { type: museum, wall: "#5a3d2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 280, h: 380, art: portrait }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Palermo, October 1969", icon: calendar }
+    narration: "For centuries, Caravaggio's *Nativity* hung above the altar of a small oratory in Palermo, Sicily."
+  - id: night
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 280, h: 380, art: portrait, stolenAt: "@cut" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "In October 1969, on a stormy night, thieves break in, *cut* the huge canvas from its frame, roll it up and leave."
+  - id: theories
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Investigators long suspected links to the Sicilian *mafia*. Over the years there were many stories: hidden, sold abroad, even destroyed. None has ever been proven."
+  - id: replica
+    transition: pop
+    background: { type: museum, wall: "#5a3d2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 280, h: 380, art: portrait }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Since 2015, a high-tech *replica* hangs in its place, waiting for the day the real one comes home."
+sources:
+  - "The Art Newspaper — It's 50 years since Caravaggio's Nativity was stolen in Palermo: https://www.theartnewspaper.com/2019/10/08/its-50-years-since-caravaggios-nativity-was-stolen-in-palermo-have-the-police-been-chasing-red-herrings-all-this-time"
+  - "Smithsonian Magazine — Former mobster offers clues in search for stolen Caravaggio (FBI top ten art crimes; replica 2015): https://www.smithsonianmag.com/smart-news/former-mobster-offers-clues-search-stolen-caravaggio-180969231/"
+  - "Wikipedia — Oratory of San Lorenzo (stolen 18 October 1969, never recovered; replica 2015): https://en.wikipedia.org/wiki/Oratory_of_San_Lorenzo"

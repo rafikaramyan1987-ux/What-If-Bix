@@ -1,0 +1,73 @@
+# National Museum of Anthropology theft, Mexico City, 24-25 December 1985. 111 of 124 pieces recovered in June 1989. No names.
+id: wb-s26-christmas-museum
+format: short
+channel: whatifbix
+language: en
+title: "Two students robbed Mexico's greatest museum… on Christmas Eve 🎄"
+hook: "ROBBED ON CHRISTMAS EVE"
+question: "Why do you think they did it?"
+description: |
+  Mexico City, Christmas 1985: two young students break into the National Museum of Anthropology and steal 124 priceless ancient treasures. They stayed hidden for over three years… in a closet.
+hashtags: ["#heist", "#mexico", "#history", "#truecrime", "#whatif"]
+tags: [national museum of anthropology theft 1985, mexico heist, pre-columbian treasures, christmas heist, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1985 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: vase }
+    bix:
+      - { at: 0, action: shock }
+    narration: "On Christmas Eve, two students robbed the most important museum in *Mexico*."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1050, y: 820, item: vase, emptyAt: "@cases" }
+      - { type: vitrine, x: 1450, y: 820, item: gem, emptyAt: "@cases+0.5" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Mexico City, 25 Dec 1985", icon: calendar }
+    narration: "While the city celebrates, they slip into the National Museum of Anthropology and open seven display *cases*."
+  - id: loot
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 450, r: 150, text: "124", sub: "TREASURES", color: "#ffd447" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "They take one hundred and twenty-four ancient objects, Maya, Mixtec and Mexica *treasures*. The guards only notice in the morning."
+  - id: closet
+    transition: whip
+    background: { type: bedroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.2 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Mexico is shocked. Officials even suggest foreigners must be behind it. But the treasures never leave the city. They're hidden in a *closet*."
+  - id: found
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: vase }
+      - { type: confetti, at: 1.2, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "In 1989, police raid a house and recover one hundred and eleven pieces. One student is arrested. The other has never been *found*."
+sources:
+  - "Wikipedia — 1985 National Museum of Anthropology theft (124 objects; 111 recovered in June 1989; one man remains a fugitive): https://en.wikipedia.org/wiki/1985_National_Museum_of_Anthropology_theft"
+  - "Trafficking Culture — Museo Nacional de Antropología theft: https://traffickingculture.org/encyclopedia/case-studies/museo-nacional-de-antropologia-theft/"
+  - "La Nación (2024) — On 10 June 1989 police recovered 111 of the 124 pieces: https://www.lanacion.com.ar/lifestyle/el-robo-del-siglo-en-mexico-como-dos-estudiantes-hurtaron-124-piezas-del-museo-nacional-de-nid25092024/"
+  - "Mexico News Daily — The Christmas night the museum was robbed: https://mexiconewsdaily.com/mexico-city-plus/the-heist-of-the-century-the-night-mexicos-national-anthropology-museum-was-stripped-of-its-treasures/"

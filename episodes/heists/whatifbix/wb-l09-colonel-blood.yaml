@@ -1,0 +1,282 @@
+# What If Bix — Heists season, long video 9: Colonel Thomas Blood's attempt to steal the Crown Jewels, Tower of London, 9 May 1671.
+# Historical figures from 1671; violence kept non-graphic; method only as told in standard histories.
+id: wb-l09-colonel-blood
+format: long
+channel: whatifbix
+language: en
+title: "The Man Who Stole the Crown Jewels… and Was PARDONED by the King"
+description: |
+  London, 1671. A friendly parson and his wife keep visiting the Crown Jewels at the Tower of London. They become close friends with the old keeper. Then one morning, the "parson" comes back with his friends, and walks out with the crown of England under his cloak.
+  Bix tells the incredible true story of Colonel Thomas Blood: the disguise, the fake engagement, the flattened crown, the chase, and the most mysterious ending in royal history. Why did King Charles II forgive him? And what if he had escaped?
+hashtags: ["#heist", "#crownjewels", "#history", "#london", "#whatif"]
+tags: [colonel blood, crown jewels theft 1671, tower of london, charles ii, thomas blood, famous heists, british history, what if bix]
+pinnedQuestion: "Why do YOU think the king pardoned him?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1671 }
+introAfter: cold-open
+outro:
+  narration: "A fake parson, a flattened crown, and a king who said: you're forgiven. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: museum }
+
+scenes:
+  - id: cold-open
+    chapter: "A crown under a cloak"
+    background: { type: museum, mood: night, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1300, y: 820, item: crown, emptyAt: "@crown" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@crown", action: shock }
+    chips:
+      - { at: 0.3, label: "Tower of London, 9 May 1671", icon: calendar }
+    narration: "London, 1671. A man dressed as a priest is running out of the Tower of London, the most heavily guarded fortress in England. And under his cloak, he's hiding the *crown* of the king."
+
+  - id: twist
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "PARDONED", sub: "BY THE KING", color: "#ffd447", at: "@forgave" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "This is the only serious attempt in history to steal the British Crown Jewels. And the strangest part isn't the robbery. It's the ending: the king himself *forgave* him. Let's see how that could possibly happen."
+
+  # ------------------------------------------------------------------ the jewels
+  - id: new-jewels
+    chapter: "Brand-new old jewels"
+    transition: whip
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1150, y: 820, item: crown }
+      - { type: vitrine, x: 1500, y: 820, item: sword }
+    bix:
+      - { at: 0, action: present }
+    narration: "First, some history. A few decades earlier, England had a civil war. King Charles the First was executed, and most of the old royal jewels were sold or *melted* down. When the monarchy came back in 1660, King Charles the Second had to order a whole new set: crowns, an orb, sceptres."
+
+  - id: tourists
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 700, count: 6, rows: 1, s: 0.45, seed: 901 }
+    bix:
+      - { at: 0, action: think }
+    narration: "These new jewels were kept at the Tower of London, behind a metal grille. And here's something surprising: for a small fee, members of the public could come and *see* them. The money went to their keeper, an elderly former soldier named Talbot Edwards, who lived upstairs with his family."
+
+  # ------------------------------------------------------------------ the man
+  - id: blood
+    chapter: "Who was Thomas Blood?"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.9, facing: -1, seed: 902, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Enter Thomas Blood. He called himself *Colonel*, though nobody is quite sure he deserved the title. He was an Irish-born adventurer who had fought in the civil war, lost his lands after the king returned, and spent years plotting against the government."
+
+  - id: wanted
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 330, w: 640, h: 220, size: 46, step: 0.6, at: 0.4, title: "WANTED", lines: ["thomas blood"] }
+    bix:
+      - { at: 0, action: shock }
+    narration: "By 1671 he was already a wanted man, with a price on his head for earlier plots. A royal proclamation even described him in very unflattering terms. Most people in his position would hide. Blood decided to do the opposite and go for the biggest *prize* in the kingdom."
+
+  # ------------------------------------------------------------------ the plan
+  - id: parson
+    chapter: "The friendly parson"
+    transition: iris
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1150, y: 820, s: 0.85, facing: -1, seed: 903, color: "#1a1a1a", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1500, y: 820, s: 0.8, facing: -1, seed: 904, color: "#a05a8a", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "In the spring of 1671, a *parson*, a clergyman, comes to see the jewels with his wife. During the visit, the wife suddenly feels terribly ill. The keeper's wife kindly takes her upstairs to rest. Of course, it was all an act. The parson was Thomas Blood."
+
+  - id: friends
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: mug, x: 1300, y: 520, s: 2.5, float: true }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "A few days later, the grateful parson returns with a gift to say thank you. Then he comes back again, and again. He and old Talbot Edwards become real *friends*. The keeper has no idea he's being studied."
+
+  - id: engagement
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: heart, x: 1300, y: 420, s: 1.0, at: "@marriage" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Then the parson suggests something wonderful: a *marriage* between his wealthy nephew and the keeper's daughter. The family is delighted. A meeting is arranged at the Tower, early one morning, so the young man can meet his future bride."
+
+  # ------------------------------------------------------------------ the robbery
+  - id: morning
+    chapter: "The morning of 9 May"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 600, count: 4, rows: 1, s: 0.5, seed: 905 }
+      - { type: clock, x: 1650, y: 330, r: 90, time: "7:00", speed: 2 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "On the morning of the ninth of May, the parson arrives with his so-called nephew and a couple of friends. While they wait, he casually asks if his companions could see the *jewels*. Of course, says the proud old keeper."
+
+  - id: attack
+    background: { type: museum, mood: night, wall: "#5a3d5a", alarmAt: 99 }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1300, y: 820, item: crown, emptyAt: "@grille" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "As soon as the door closes behind them, the visitors attack. They throw a cloak over the old man, tie him up and hit him, leaving him badly hurt. Then they remove the *grille* in front of the treasure."
+
+  - id: crown
+    background: { type: museum, mood: night, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: warning, x: 1300, y: 400, s: 1.0, at: "@flattened" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Now comes the bizarre part, as told in the histories. To hide the crown under his cloak, Blood *flattened* it with a mallet. One accomplice tried to file the sceptre in two to fit it in a bag. Another stuffed the orb down his trousers."
+
+  # ------------------------------------------------------------------ the chase
+  - id: son
+    chapter: "The unexpected visitor"
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1400, y: 820, s: 0.9, facing: -1, seed: 906, color: "#c0392b", actions: [{ at: 0, action: idle }, { at: "@home", action: shock }] }
+    bix:
+      - { at: 0, action: shock }
+    narration: "And then, an incredible coincidence. At that exact moment, the keeper's son, who had been away serving as a soldier for years, comes *home*. He finds the strangers at the door. The alarm is raised."
+
+  - id: chase
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 900, count: 10, rows: 1, s: 0.45, seed: 907 }
+      - { type: speedlines, x: 1300, y: 700, s: 1.0 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "The thieves run for it, through the Tower, with guards and soldiers *chasing* them. In the chaos, shots are fired. Blood and his gang get almost to their horses, but they're caught before they can escape."
+
+  - id: caught
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1300, y: 820, item: crown }
+    bix:
+      - { at: 0, action: present }
+    narration: "The jewels are recovered, a little dented. And the keeper, Talbot Edwards, survives the attack. Thomas Blood is thrown into the Tower as a *prisoner*. For a crime like this, everyone expects only one thing: execution."
+
+  # ------------------------------------------------------------------ the king
+  - id: king
+    chapter: "A meeting with the king"
+    transition: iris
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1400, y: 820, s: 1.0, facing: -1, seed: 908, color: "#7a2b8a", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "But Blood has one last trick. He refuses to answer any questions, except to the *king* himself. And incredibly, King Charles the Second agrees. Blood is brought, in chains, to meet him at the palace."
+
+  - id: words
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 130, text: "£6,000?", sub: "HIS OFFER", color: "#ffd447", at: "@pay" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Accounts say he was bold and charming. He told stories, made outrageous claims, and even offered to *pay* six thousand pounds for jewels the Crown valued at around one hundred thousand."
+
+  - id: pardon
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: confetti, at: "@pardoned", dur: 2 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "And then the twist that still puzzles historians. Instead of being executed, Thomas Blood is *pardoned*. He's set free, and he's even said to have received land in Ireland. Afterwards, he spent time at court and reportedly worked as an informer for the government."
+
+  - id: why
+    chapter: "Why did the king forgive him?"
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 300, w: 700, h: 260, size: 42, step: 0.6, at: 0.4, title: "THEORIES", lines: ["he amused the king", "he knew secrets", "he became a spy"] }
+    bix:
+      - { at: 0, action: think }
+    narration: "Why? Nobody knows for sure. Some historians think the king was simply *amused* by his nerve. Others think Blood knew secrets, or was more useful as a spy than as a dead man. The truth may have died with them."
+
+  - id: security
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1650, y: 330, s: 0.8 }
+      - { type: vitrine, x: 1250, y: 820, item: crown }
+    bix:
+      - { at: 0, action: present }
+    narration: "One thing did change: after 1671, the Crown Jewels were placed under armed *guard*. Today, millions of visitors see them every year at the Tower, behind thick glass. And no one has ever come as close as Thomas Blood."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-son
+    chapter: "What if the son hadn't come home?"
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.0, at: "@later" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Let's imagine. What if the keeper's son had arrived just one day *later*? In our imaginary version, Blood rides out of London with the crown of England under his cloak. But then what? You can't sell a royal crown. It would have to be broken up, and a priceless symbol of the kingdom would be gone forever."
+
+  - id: whatif-king
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1300, y: 820, item: crown }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if the king had said no to the meeting? Blood would almost certainly have been executed, and his story would be a short footnote. Instead, his *charm* turned a failed robbery into one of the most famous legends in British history."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["trust is the", "weakest lock"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Thomas Blood didn't break through thick walls. He walked in as a friend. The weakest lock in the Tower of London wasn't made of iron, it was made of *trust*. And that's still true for almost every security system today."
+
+thumbnail:
+  title: ["HE STOLE", "THE CROWN"]
+  accent: 1
+  subtitle: "AND THE KING FORGAVE HIM"
+  background: { type: museum, mood: night, wall: "#5a3d5a" }
+  props:
+    - { type: vitrine, x: 1200, y: 900, item: crown }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "The National Archives (UK) — The King, the Crown and the Colonel (lesson pack with original documents; jewels shown for a fee; armed guard afterwards): https://www.nationalarchives.gov.uk/education/resources/the-king-the-crown-the-colonel/"
+  - "History Hit — 10 facts about Thomas Blood's attempt to steal the Crown Jewels (9 May 1671; asked to see the king; £6,000 offer vs £100,000): https://www.historyhit.com/facts-about-thomas-bloods-attempt-to-steal-crown-jewels/"
+  - "History.com — The man who stole the Crown Jewels (jewels remade after 1649; keeper Talbot Edwards): https://www.history.com/articles/the-man-who-stole-the-crown-jewels"
+  - "World History Encyclopedia — Colonel Blood and the theft of the Crown Jewels (parson disguise; Edwards' son; pardon): https://www.worldhistory.org/article/1953/colonel-blood--the-theft-of-the-crown-jewels/"
+  - "Wikipedia — Thomas Blood (background; disguise as a parson; pardon and later life): https://en.wikipedia.org/wiki/Thomas_Blood"

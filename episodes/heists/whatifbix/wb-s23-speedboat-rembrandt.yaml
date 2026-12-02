@@ -1,0 +1,75 @@
+# Nationalmuseum robbery, Stockholm, 22 December 2000. All three paintings recovered (2001, 2005). No names.
+id: wb-s23-speedboat-rembrandt
+format: short
+channel: whatifbix
+language: en
+title: "Car bombs, machine guns… and a getaway by BOAT 🚤"
+hook: "THEY ESCAPED BY BOAT"
+question: "Which part sounds most like a movie to you?"
+description: |
+  Stockholm, December 2000: while two car bombs distract the police, armed robbers grab a Rembrandt and two Renoirs from the National Museum and escape by speedboat.
+hashtags: ["#heist", "#rembrandt", "#stockholm", "#arttheft", "#whatif"]
+tags: [nationalmuseum robbery 2000, stolen rembrandt stockholm, speedboat heist, renoir stolen, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2000 }
+scenes:
+  - id: open
+    background: { type: ocean, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait }
+    bix:
+      - { at: 0, action: shock }
+    narration: "These robbers stole a Rembrandt, and escaped by *speedboat*."
+  - id: bombs
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: boom, x: 1100, y: 600, s: 0.9, at: 0.6 }
+      - { type: policecar, x: 1550, y: 860, s: 0.8, facing: -1 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Stockholm, 22 Dec 2000", icon: calendar }
+    narration: "Stockholm, just before Christmas. Two car *bombs* go off in the city, and police rush to the scenes. It's a distraction."
+  - id: museum
+    transition: whip
+    background: { type: museum, alarmAt: 2.0 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: portrait, stolenAt: "@paintings" }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: flowers, stolenAt: "@paintings+0.4" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Minutes before closing time, armed men burst into the National Museum, order everyone to the floor, and take three *paintings*: a Rembrandt self-portrait and two Renoirs."
+  - id: boat
+    transition: whip
+    background: { type: ocean, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: wave, x: 1250, y: 880, s: 1.0 }
+      - { type: speedlines, x: 1250, y: 700, s: 1.0 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "The museum sits right on the *water*. They jump into a waiting boat and vanish into the dark."
+  - id: back
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait }
+      - { type: confetti, at: 1.5, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "But famous paintings are almost impossible to sell. One Renoir turns up in a drug raid, the other in the U.S., and in 2005 the Rembrandt is found in a *Copenhagen* hotel."
+sources:
+  - "Wikipedia — Nationalmuseum robbery (car bombs at about 16:55; all paintings recovered): https://en.wikipedia.org/wiki/Nationalmuseum_robbery"
+  - "Al Jazeera (2005) — Stolen Rembrandt recovered by Danish police: https://www.aljazeera.com/news/2005/9/16/stolen-rembrandt-recovered"
+  - "NBC News — Stolen Rembrandt found after 5 years; escape by small boat: https://www.nbcnews.com/id/wbna9367554"
+  - "KSL / AP — Renoir's 'Conversation' recovered during a drug investigation; 'Young Parisian' found in the U.S.: https://www.ksl.com/article/111076"

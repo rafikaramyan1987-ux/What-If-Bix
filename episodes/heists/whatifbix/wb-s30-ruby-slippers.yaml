@@ -1,0 +1,72 @@
+# Theft of the ruby slippers from the Judy Garland Museum, Minnesota, August 2005. Recovered by the FBI in 2018; thief pleaded guilty (2023). No names.
+id: wb-s30-ruby-slippers
+format: short
+channel: whatifbix
+language: en
+title: "He stole Dorothy's ruby slippers… for fake rubies 👠"
+hook: "THE RUBIES WERE GLASS"
+question: "Would you have kept them anyway?"
+description: |
+  Minnesota, 2005: a thief smashes his way into the Judy Garland Museum and steals a pair of ruby slippers from The Wizard of Oz. He thought the rubies were real. They weren't.
+hashtags: ["#heist", "#wizardofoz", "#truecrime", "#history", "#whatif"]
+tags: [ruby slippers stolen, judy garland museum 2005, wizard of oz slippers theft, fbi recovery 2018, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2018 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 0.9, color: "#e63946", float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "He stole some of the most famous shoes in movie history, for rubies that were made of *glass*."
+  - id: museum
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Minnesota, August 2005", icon: calendar }
+    narration: "In Judy Garland's hometown, a small museum displays a pair of ruby *slippers* she wore in The Wizard of Oz."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 1.5 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem, emptyAt: "@case" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "One night, a thief smashes the museum door and the display *case*, and disappears with them."
+  - id: glass
+    transition: pop
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: burst, x: 1250, y: 460, s: 1.0, text: "GLASS!" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "His plan? Pull out the rubies and sell them. But a dealer of stolen goods tells him they're just *glass*. He gets rid of the slippers within days."
+  - id: found
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem }
+      - { type: confetti, at: 1.2, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Thirteen years later, the FBI recovers them in a sting. And in 2023, a seventy-six-year-old former thief pleads *guilty*."
+sources:
+  - "NPR (2023) — A man is charged in the 2005 theft of the ruby slippers; recovered by the FBI in 2018: https://www.npr.org/2023/05/18/1176810248/wizard-of-oz-slippers-stolen"
+  - "Fortune / AP (2024) — He pleaded guilty; a fence told him the rubies were glass: https://fortune.com/2024/01/21/why-ruby-slippers-stolen-mobster-judy-garland-wizard-of-oz-1-million"
+  - "Smithsonian Magazine — Thief who stole Dorothy's ruby slippers avoids prison: https://www.smithsonianmag.com/smart-news/thief-who-stole-dorothys-ruby-slippers-avoids-prison-180983682/"
+  - "CBS News — Sentenced to time served: https://www.cbsnews.com/miami/news/terry-jon-martin-wizard-of-oz-ruby-slippers-thief-sentencing"
