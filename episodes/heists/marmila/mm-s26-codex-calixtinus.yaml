@@ -1,0 +1,74 @@
+# Vol du Codex Calixtinus, cathédrale de Saint-Jacques-de-Compostelle, juillet 2011. Retrouvé le 4 juillet 2012 ; ancien électricien condamné à 10 ans. Aucun nom.
+id: mm-s26-codex-calixtinus
+format: short
+channel: marmila
+language: fr
+title: "Un livre de 900 ans retrouvé… dans un garage 📖"
+hook: "UN LIVRE DE 900 ANS"
+question: "Tu aurais soupçonné l'électricien ?"
+description: |
+  Saint-Jacques-de-Compostelle, 2011 : le Codex Calixtinus, un manuscrit du XIIe siècle considéré comme le premier guide du pèlerin, disparaît du coffre de la cathédrale. Un an plus tard, on le retrouve dans un garage.
+hashtags: ["#casse", "#espagne", "#histoire", "#mystere", "#etsi"]
+tags: [codex calixtinus volé, saint-jacques-de-compostelle 2011, manuscrit médiéval, électricien, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2011 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#6b4a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: item, item: book, x: 1250, y: 500, s: 3.5, float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce livre a presque neuf cents ans. Et il a fini caché dans un *garage*."
+  - id: codex
+    transition: whip
+    background: { type: museum, wall: "#6b4a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: item, item: book, x: 1250, y: 500, s: 3.0 }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Saint-Jacques-de-Compostelle", icon: globe }
+    narration: "C'est le Codex Calixtinus, un manuscrit du XIIe siècle, considéré comme le premier *guide* des pèlerins du chemin de Compostelle."
+  - id: disparu
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vault, x: 1250, y: 780, s: 1.0, openAt: 1.0 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Juillet 2011", icon: calendar }
+    narration: "En juillet 2011, la cathédrale découvre que le Codex a disparu de sa salle *forte*. Aucune trace d'effraction."
+  - id: garage
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: house, x: 1250, y: 820, s: 1.0 }
+      - { type: icon, icon: check, x: 1250, y: 380, s: 1.0, at: "@journaux" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Un an plus tard, la police fouille un garage près de la ville. Le Codex est là, enveloppé dans des sacs et des *journaux*. Avec plus d'un million d'euros en liquide."
+  - id: electricien
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "10 ANS" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Le garage appartient à un ancien *électricien* de la cathédrale, qui y avait travaillé pendant des années. Il est condamné à dix ans de prison."
+sources:
+  - "Infobae (2012) — Recuperan el Códice Calixtino (garage de Milladoiro ; ancien électricien) : https://www.infobae.com/2012/07/04/1053747-recuperan-el-codice-calixtino-robado-espana/"
+  - "Artnet News — Spanish electrician who stole priceless manuscript gets 10 years (enveloppé dans des sacs et des journaux) : https://news.artnet.com/art-world/spanish-electrician-who-stole-priceless-manuscript-and-eur24-million-from-santiago-cathedral-gets-10-years-260703"
+  - "Fox News / AP — 10 ans de prison ; plus d'un million d'euros retrouvés : https://www.foxnews.com/world/spanish-court-sentences-cathedral-electrician-to-10-years-for-stealing-priceless-codex"
+  - "ILAB — Codex Calixtinus recovery 2012 : https://ilab.org/article/codex-calixtinus-recovery-2012"

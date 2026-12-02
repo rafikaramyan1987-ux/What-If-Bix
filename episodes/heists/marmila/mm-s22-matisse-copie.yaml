@@ -1,0 +1,73 @@
+# Vol de l'« Odalisque à la culotte rouge » de Matisse, musée d'art contemporain de Caracas (vers 1999-2002), remplacée par une copie. Retrouvée par le FBI à Miami en 2012. Voleurs d'origine jamais identifiés. Aucun nom.
+id: mm-s22-matisse-copie
+format: short
+channel: marmila
+language: fr
+title: "Ils ont remplacé un Matisse par une FAUSSE copie… et personne n'a rien vu 🖼️"
+hook: "LE MATISSE ÉTAIT UN FAUX"
+question: "Tu aurais vu la différence ?"
+description: |
+  Caracas : pendant des mois, voire des années, les visiteurs admirent un Matisse… qui est en fait une mauvaise copie. L'original avait été volé et remplacé en secret.
+hashtags: ["#casse", "#matisse", "#art", "#faux", "#etsi"]
+tags: [odalisque culotte rouge matisse, musée caracas, tableau remplacé par une copie, fbi miami 2012, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2012 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Pendant des années, les visiteurs ont admiré ce Matisse. Sauf que c'était un *faux*."
+  - id: musee
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Caracas, Venezuela", icon: globe }
+    narration: "Au musée d'art contemporain de Caracas, il y a l'« Odalisque à la culotte rouge », le seul Matisse des musées du *pays*."
+  - id: copie
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait, stolenAt: 1.2 }
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: abstract, at: 1.6 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Vers 2000, quelqu'un décroche l'original et accroche à sa place une *copie*, assez maladroite."
+  - id: decouverte
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.2 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Personne ne remarque rien. Ce n'est qu'en 2002, à cause d'une rumeur de vente à l'étranger, que le musée comprend : le tableau au mur est un *faux*."
+  - id: miami
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait }
+      - { type: confetti, at: 1.6, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En 2012, deux personnes essaient de le vendre à des agents du FBI déguisés, dans un hôtel de *Miami*. Elles sont condamnées, et le vrai Matisse rentre au Venezuela. Les voleurs d'origine, eux, restent inconnus."
+sources:
+  - "Reuters via Yahoo — Le Matisse récupéré exposé à côté de la copie (offert à des agents du FBI à Miami Beach en 2012) : https://www.yahoo.com/news/quirky-matisse-exhibit-rekindles-art-mystery-venezuela-174833803.html"
+  - "ABC News (2012) — Le faux découvert après une rumeur de vente en 2002 : https://abcnews.go.com/blogs/headlines/2012/07/stolen-matisse-painting-reportedly-recovered-after-almost-a-decade"
+  - "Artnet News — Le couple vendeur condamné, personne inculpé pour le vol d'origine : https://news.artnet.com/art-world/a-stolen-matisse-and-its-forgery-share-top-billing-in-venezuela-148033"
+  - "Medium / Arte Original — le seul Matisse des musées du Venezuela : https://medium.com/@arteoriginal.co/the-case-of-the-odalisque-in-red-pants-by-henri-matisse-8dd72e2805ca"

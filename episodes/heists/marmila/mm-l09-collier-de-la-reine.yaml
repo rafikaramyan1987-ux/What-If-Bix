@@ -1,0 +1,279 @@
+# MarMila — Casses célèbres, vidéo longue 9 : l'affaire du collier de la reine, 1784-1786.
+# Faits tels que jugés par le Parlement de Paris (31 mai 1786) : Rohan acquitté, Jeanne de La Motte condamnée. Marie-Antoinette innocente de l'escroquerie.
+id: mm-l09-collier-de-la-reine
+format: long
+channel: marmila
+language: fr
+title: "L'affaire du collier de la reine : la plus grande arnaque de Versailles"
+description: |
+  Versailles, 1785. Un cardinal croit acheter en secret, pour Marie-Antoinette, le collier de diamants le plus cher d'Europe. Mais la reine n'en a jamais voulu, et n'en a jamais rien su. Derrière ce coup monté : une aventurière géniale, de fausses lettres, et un rendez-vous nocturne dans les jardins de Versailles.
+  Bix raconte l'escroquerie qui a fait trembler la monarchie : le bijou maudit, le faux rendez-vous, l'arrestation du cardinal en pleine galerie des Glaces, et le procès qui a ruiné la réputation d'une reine innocente. Et si le collier n'avait jamais existé ?
+hashtags: ["#casse", "#histoiredefrance", "#versailles", "#marieantoinette", "#etsi"]
+tags: [affaire du collier de la reine, marie-antoinette, cardinal de rohan, comtesse de la motte, versailles 1785, casses célèbres, marmila]
+pinnedQuestion: "Qui est le plus responsable selon toi : l'escroc, le cardinal ou les bijoutiers ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1785 }
+introAfter: cold-open
+outro:
+  narration: "Un collier, de fausses lettres et une reine qui n'avait rien demandé. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: museum, wall: "#7a2b2b" }
+
+scenes:
+  - id: cold-open
+    chapter: "Une arrestation à Versailles"
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 900, count: 12, rows: 2, s: 0.42, seed: 1201 }
+      - { type: pal, x: 1500, y: 820, s: 0.9, facing: -1, seed: 1202, color: "#c0392b", actions: [{ at: 0, action: idle }, { at: "@arrêté", action: shock }] }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@arrêté", action: shock }
+    chips:
+      - { at: 0.3, label: "Versailles, 15 août 1785", icon: calendar }
+    narration: "Versailles, le 15 août 1785. C'est un jour de grande fête religieuse, toute la cour est réunie. Et devant tout le monde, un cardinal, l'un des hommes les plus puissants de l'Église de France, est *arrêté*. Direction la Bastille."
+
+  - id: pourquoi
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 1.0, float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "La raison ? Un *collier*. Un collier de diamants tellement cher qu'il aurait pu acheter un château. Et au cœur du scandale, une femme qui n'avait rien fait : la reine Marie-Antoinette."
+
+  # ------------------------------------------------------------------ le bijou
+  - id: bijou
+    chapter: "Le bijou maudit"
+    transition: whip
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1150, y: 460, s: 0.8, float: true }
+      - { type: gem, x: 1450, y: 500, s: 0.6, float: true }
+    bix:
+      - { at: 0, action: present }
+    narration: "Tout commence en 1772. Le roi Louis XV commande aux joailliers parisiens Böhmer et Bassenge un collier exceptionnel pour sa favorite, Madame du Barry. Des centaines de *diamants*, une véritable cascade de pierres."
+
+  - id: louisxv
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, s: 0.9, from: 1772, to: 1774, at: 0.3, dur: 1.5, label: "LE ROI MEURT" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Mais en 1774, avant que le collier soit terminé, Louis XV *meurt*. Madame du Barry est éloignée de la cour. Les joailliers se retrouvent avec un bijou énorme, hors de prix, et personne pour l'acheter."
+
+  - id: invendable
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: cross, x: 1300, y: 420, s: 1.0, at: "@cher" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Ils essaient de le proposer au nouveau couple royal, Louis XVI et Marie-Antoinette. Mais la réponse est non : c'est beaucoup trop *cher*. Le collier reste dans son écrin, comme un poids mort."
+
+  # ------------------------------------------------------------------ les personnages
+  - id: comtesse
+    chapter: "Une comtesse très ambitieuse"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.9, facing: -1, seed: 1203, color: "#a05a8a", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Entre en scène Jeanne de Saint-Rémy, qui se fait appeler comtesse de La Motte-*Valois*. Elle descend, de loin, d'un fils illégitime du roi Henri II. Elle est pauvre, mais brillante, charmeuse, et prête à tout pour réussir."
+
+  - id: cardinal
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.95, facing: -1, seed: 1204, color: "#c0392b", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "Et puis il y a le cardinal de Rohan, grand aumônier de France, riche et puissant. Il a un gros problème : la reine ne l'aime pas, et l'ignore depuis des années. Son rêve le plus cher, c'est de retrouver ses bonnes *grâces*."
+
+  - id: mensonge
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: heart, x: 1300, y: 420, s: 1.0, at: "@amie" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "La comtesse le sait. Alors elle lui fait croire une chose incroyable : elle serait une *amie* intime de la reine, et pourrait l'aider à se réconcilier avec elle. C'est faux. Mais le cardinal y croit."
+
+  # ------------------------------------------------------------------ le piège
+  - id: lettres
+    chapter: "Les fausses lettres"
+    transition: iris
+    background: { type: museum, mood: night, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: book, x: 1300, y: 500, s: 2.5, float: true }
+    bix:
+      - { at: 0, action: think }
+    narration: "Bientôt, le cardinal reçoit des *lettres*, soi-disant écrites par la reine elle-même. Des lettres de plus en plus chaleureuses. En réalité, elles sont fabriquées par un complice de la comtesse, qui imite l'écriture royale."
+
+  - id: bosquet
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: tree, x: 1100, y: 820, s: 1.0 }
+      - { type: tree, x: 1600, y: 820, s: 0.9 }
+      - { type: pal, x: 1350, y: 820, s: 0.8, facing: -1, seed: 1205, color: "#ffffff", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Puis vient le coup de théâtre. Une nuit, dans un bosquet des jardins de Versailles, on organise un rendez-vous secret. Une jeune femme qui ressemble à la reine, habillée comme elle, apparaît dans l'ombre, tend une rose au cardinal et murmure quelques mots. Le cardinal est *bouleversé*. Il croit avoir vu Marie-Antoinette."
+
+  - id: dupe
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.0, at: "@manipulée" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "La jeune femme, elle, avait été recrutée pour jouer ce rôle. Au procès, elle sera reconnue comme *manipulée* et ne sera pas condamnée. Mais pour le cardinal, à partir de cette nuit, tout ce que dit la comtesse devient vrai."
+
+  # ------------------------------------------------------------------ le collier
+  - id: achat
+    chapter: "L'achat secret"
+    transition: whip
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "1,6 M", sub: "DE LIVRES", color: "#ffd447", at: "@livres" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "En janvier 1785, la comtesse annonce au cardinal un secret : la reine veut le fameux collier, mais elle ne peut pas l'acheter ouvertement. Elle a besoin de lui comme intermédiaire. Le prix négocié : un million six cent mille *livres*, payables en plusieurs fois."
+
+  - id: remise
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 0.9, float: true }
+      - { type: pal, x: 1600, y: 820, s: 0.85, facing: -1, seed: 1206, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Les joailliers, ravis d'avoir enfin un acheteur, remettent le collier au cardinal début février 1785. Le soir même, il le confie à un homme présenté comme un *messager* de la reine."
+
+  - id: demonte
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 500, s: 0.4, float: true }
+      - { type: gem, x: 1300, y: 450, s: 0.4, float: true }
+      - { type: gem, x: 1500, y: 520, s: 0.4, float: true }
+      - { type: routemap, x: 1350, y: 760, s: 0.5, points: [[-150, 0], [150, -60]], labels: ["PARIS", "LONDRES"], drawAt: 1, dur: 1.5 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Le collier ne verra jamais la reine. Il est aussitôt démonté. Les diamants sont vendus pierre par pierre, en partie à *Londres*, par le mari de la comtesse. Le plus beau bijou d'Europe a cessé d'exister."
+
+  # ------------------------------------------------------------------ l'explosion
+  - id: facture
+    chapter: "La facture"
+    transition: pop
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 330, w: 640, h: 220, size: 44, step: 0.6, at: 0.4, title: "PAIEMENT ?", lines: ["la reine ne comprend pas"] }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Quelques mois plus tard, le premier paiement n'arrive pas. Inquiets, les joailliers écrivent à la reine pour la remercier d'avoir acheté le collier. Marie-Antoinette ne comprend *rien* à ce message. Elle brûle la lettre."
+
+  - id: verite
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: warning, x: 1300, y: 420, s: 1.0, at: "@vérité" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Mais les joailliers insistent, et la *vérité* éclate. La reine n'a jamais commandé ce collier, jamais écrit ces lettres, jamais rencontré le cardinal dans les jardins. Le roi est furieux. Le 15 août, le cardinal est arrêté devant toute la cour."
+
+  # ------------------------------------------------------------------ le procès
+  - id: proces
+    chapter: "Le procès du siècle"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 900, count: 14, rows: 2, s: 0.42, seed: 1207 }
+      - { type: gavel, x: 1300, y: 600, hitAt: "@acquitté", label: "ACQUITTÉ" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Le roi choisit un procès public, devant le Parlement de Paris. Tout le royaume suit l'affaire. Et le 31 mai 1786, coup de tonnerre : le cardinal est *acquitté*. Les juges estiment qu'il a été trompé, de bonne foi."
+
+  - id: comtesse-jugee
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "COUPABLE" }
+    bix:
+      - { at: 0, action: present }
+    narration: "La comtesse, elle, est déclarée *coupable*. Elle est fouettée, marquée au fer rouge et enfermée à la Salpêtrière. Mais l'histoire n'est pas finie : elle parvient à s'évader et à rejoindre Londres, où elle publiera ses propres versions de l'affaire."
+
+  - id: reine
+    chapter: "La vraie victime"
+    transition: whip
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "PAMPHLET", headline: "LA REINE\nET LE COLLIER", date: "1786" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Et la reine ? Elle était totalement innocente. Mais pour une grande partie de l'opinion, l'acquittement du cardinal laisse un doute terrible : et si elle était mêlée à tout ça ? Les pamphlets se déchaînent. Sa *réputation* ne s'en remettra jamais, à quelques années seulement de la Révolution."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-refus
+    chapter: "Et si le cardinal avait douté ?"
+    transition: pop
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.0, at: "@vérifier" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si le cardinal avait simplement demandé à *vérifier* ? Un mot à un ministre, une question discrète au palais, et tout s'effondrait. Dans notre version imaginaire, la comtesse est démasquée avant même que le collier quitte la boutique. Mais il voulait tellement y croire qu'il n'a rien demandé."
+
+  - id: whatif-reine
+    background: { type: museum, wall: "#7a2b2b" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 0.8, float: true }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si Marie-Antoinette avait acheté ce collier dès le début, en 1774 ? Il n'y aurait jamais eu d'arnaque, ni de procès, ni ce *scandale* qui a tant nourri la colère contre la monarchie. Parfois, un simple bijou change le cours de l'histoire."
+
+  - id: lecon
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["les arnaques visent", "nos désirs"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "L'affaire du collier n'a pas eu besoin d'armes ni de tunnel. Elle a utilisé une seule chose : le *désir* d'un homme d'être aimé de la reine. C'est toujours comme ça que fonctionnent les meilleures arnaques : elles vous offrent exactement ce que vous rêvez d'entendre."
+
+thumbnail:
+  title: ["LE COLLIER", "DE LA REINE"]
+  accent: 1
+  subtitle: "LA PLUS GRANDE ARNAQUE DE VERSAILLES"
+  background: { type: museum, wall: "#7a2b2b" }
+  props:
+    - { type: gem, x: 1200, y: 520, s: 1.3 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Hérodote — 25 janvier 1785, l'affaire du collier de la reine (comtesse de La Motte-Valois ; arrestation et Bastille) : https://www.herodote.net/histoire01252.htm"
+  - "Château de Versailles — The Affair of the Diamond Necklace (remise du collier le 1er février 1785 ; cardinal déclaré innocent en mai 1786) : https://en.chateauversailles.fr/discover/history/key-dates/affair-diamond-necklace-1784-1785"
+  - "Futura Sciences — L'affaire du collier de la reine (commande de Louis XV en 1772 ; Böhmer et Bassange) : https://www.futura-sciences.com/sciences/questions-reponses/histoire-affaire-collier-reine-sous-louis-xvi-5645/"
+  - "World History Encyclopedia (FR) — L'affaire du collier de la reine (1,6 million de livres ; lettre de Böhmer brûlée par la reine) : https://www.worldhistory.org/trans/fr/2-1970/laffaire-du-collier-de-la-reine/"
+  - "History Today — The Affair of the Diamond Necklace (verdict du 31 mai 1786) : https://www.historytoday.com/archive/months-past/affair-diamond-necklace"
+  - "Unidivers (2026) — Exposition au palais Rohan de Strasbourg (20 nov. 2026 - 15 mars 2027) ; Rohan acquitté, Jeanne de La Motte condamnée : https://unidivers.fr/strasbourg-cardinal-rohan-affaire-collier/"
+  - "Wikipedia — Affair of the Diamond Necklace (rendez-vous du bosquet, condamnation et évasion de Jeanne de La Motte) : https://en.wikipedia.org/wiki/Affair_of_the_Diamond_Necklace"

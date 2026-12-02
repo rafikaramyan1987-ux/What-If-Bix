@@ -1,0 +1,72 @@
+# « Great Pearl Robbery », Londres-Paris, juillet 1913 : collier de 61 perles remplacé par des morceaux de sucre. Quatre hommes condamnés. Personnages historiques ; aucun nom.
+id: mm-s30-perles-et-sucre
+format: short
+channel: marmila
+language: fr
+title: "Il ouvre son colis : le collier de perles est devenu du SUCRE 🍬"
+hook: "DES PERLES… EN SUCRE ?"
+question: "Toi, tu aurais gardé la « fausse » perle ?"
+description: |
+  1913 : un collier de 61 perles, l'un des plus précieux au monde, voyage par la poste entre Paris et Londres. Quand le colis est ouvert, il ne contient plus que des morceaux de sucre.
+hashtags: ["#casse", "#perles", "#londres", "#histoire", "#etsi"]
+tags: [vol du collier de perles 1913, great pearl robbery, morceaux de sucre, lloyd's, hatton garden, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1913 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 0.9, color: "#f4d6d6", float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Il ouvre son colis. Le collier de perles a disparu. À sa place : des morceaux de *sucre*."
+  - id: collier
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 450, r: 150, text: "61", sub: "PERLES", color: "#ffd447" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Londres, juillet 1913", icon: calendar }
+    narration: "En 1913, un bijoutier londonien possède un collier de soixante et une perles roses, assuré pour une *fortune*."
+  - id: poste
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: routemap, x: 1250, y: 480, s: 0.7, points: [[-150, 120], [150, -120]], labels: ["PARIS", "LONDRES"], drawAt: 0.5, dur: 1.5 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Il l'envoie à Paris pour un acheteur. La vente ne se fait pas, et le collier revient par la poste, dans un colis scellé avec ses *initiales*."
+  - id: sucre
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: burst, x: 1250, y: 460, s: 1.0, text: "SUCRE !" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Les sceaux sont intacts. Mais dedans, onze morceaux de sucre, du même poids que les perles. Une bande avait fabriqué de faux *sceaux*."
+  - id: caniveau
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 0.7, color: "#f4d6d6", float: true }
+      - { type: confetti, at: 1.8, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Scotland Yard arrête quatre hommes. Et un jour, un passant trouve les perles dans le caniveau. Il les croit fausses, en donne même une à un gamin comme *bille*… avant de les apporter à la police."
+sources:
+  - "Lloyd's of London — Great pearl robbery (sceaux intacts, morceaux de sucre, perle donnée comme bille) : https://www.lloyds.com/about-lloyds/history/catastrophes-and-claims/great-pearl-robbery"
+  - "Wikipedia — Great Pearl Robbery (61 perles ; assuré 135 000 £ ; quatre condamnés) : https://en.wikipedia.org/wiki/Great_Pearl_Robbery"
+  - "Londonist — The Great Pearl Robbery, Hatton Garden's first major theft (16 juillet 1913) : https://londonist.com/london/history/hatton-garden-great-pearl-robbery-1913"
+  - "Papers Past (Evening Post, 1913) — onze morceaux de sucre français : https://paperspast.natlib.govt.nz/newspapers/EP19130829.2.77"

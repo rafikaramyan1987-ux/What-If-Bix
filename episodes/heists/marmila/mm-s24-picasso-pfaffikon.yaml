@@ -1,0 +1,76 @@
+# Vol de deux Picasso au Seedamm Kulturzentrum, Pfäffikon (SZ), 6 février 2008. Retrouvés à Belgrade en 2011. Aucun nom.
+id: mm-s24-picasso-pfaffikon
+format: short
+channel: marmila
+language: fr
+title: "Deux Picasso volés en Suisse… retrouvés en Serbie 🇨🇭"
+hook: "VOLÉS PRÈS DE ZURICH"
+question: "Comment crois-tu qu'ils sont arrivés en Serbie ?"
+description: |
+  Pfäffikon, février 2008 : après la fermeture d'une exposition, deux tableaux de Picasso disparaissent. Trois ans plus tard, ils réapparaissent… à Belgrade.
+hashtags: ["#casse", "#picasso", "#suisse", "#art", "#etsi"]
+tags: [picasso volés pfäffikon 2008, seedamm kulturzentrum, tête de cheval, verre et pichet, belgrade, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2008 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: abstract }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: flowers }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Deux Picasso disparaissent en Suisse. Trois ans plus tard, on les retrouve dans un autre *pays*."
+  - id: expo
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: abstract }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: flowers }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Pfäffikon (SZ), 6 février 2008", icon: calendar }
+    narration: "Février 2008. Près de Zurich, le centre culturel Seedamm présente une grande *exposition* Picasso, avec des œuvres prêtées par un musée allemand."
+  - id: vol
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 2.5 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: abstract, stolenAt: "@soir" }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: flowers, stolenAt: "@soir+0.4" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Un mercredi *soir*, après la fermeture, « Tête de cheval » et « Verre et pichet » disparaissent. L'alarme sonne quand les voleurs repartent, mais trop tard."
+  - id: vide
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "La même semaine, la Suisse vit un autre vol énorme, à Zurich. Les enquêteurs cherchent pendant des années. Rien."
+  - id: belgrade
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: abstract }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: flowers }
+      - { type: confetti, at: 1.4, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En 2011, la police serbe annonce les avoir retrouvés à *Belgrade*, en bon état. Ils rentrent enfin chez eux."
+sources:
+  - "swissinfo — Picasso paintings stolen (mercredi soir après la fermeture ; alarme au départ) : https://www.swissinfo.ch/eng/picasso-paintings-stolen/6424442"
+  - "swissinfo — Two stolen Picassos located in Serbia (prêtés par le Sprengel Museum de Hanovre) : https://www.swissinfo.ch/eng/two-stolen-picassos-located-in-serbia/31304760"
+  - "CBS News / AP (2011) — Two stolen Picassos found in Serbia : https://www.cbsnews.com/news/two-stolen-picassos-found-in-serbia/"
+  - "swissinfo — Authenticity of stolen Picassos confirmed (bon état) : https://www.swissinfo.ch/eng/authenticity-of-stolen-picassos-confirmed/31453828"
