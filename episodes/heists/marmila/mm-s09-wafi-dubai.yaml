@@ -1,0 +1,74 @@
+# Braquage de la bijouterie Graff du centre commercial Wafi, Dubaï, 15 avril 2007. Plusieurs membres condamnés à 10 ans (Dubaï).
+id: mm-s09-wafi-dubai
+format: short
+channel: marmila
+language: fr
+title: "Ils ont foncé en VOITURE dans un centre commercial pour voler des bijoux 🚗💎"
+hook: "DEUX VOITURES DANS LE MALL"
+question: "Tu aurais eu le réflexe de filmer ?"
+description: |
+  Dubaï, avril 2007 : deux voitures de luxe défoncent l'entrée vitrée d'un centre commercial et s'arrêtent devant une bijouterie. Le braquage dure moins d'une minute.
+hashtags: ["#casse", "#dubai", "#bijoux", "#faitdivers", "#etsi"]
+tags: [braquage wafi dubai 2007, pink panthers, bijouterie graff, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2007 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#d9c7a8", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [2300, 860], to: [1300, 860], at: 0, dur: 1, s: 1.0 }
+      - { type: boom, at: 0.9, x: 1300, y: 650 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Deux voitures viennent de traverser la vitrine d'un centre *commercial*."
+  - id: mall
+    transition: whip
+    background: { type: museum, wall: "#d9c7a8", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: gem }
+      - { type: vitrine, x: 1450, y: 820, item: crown }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Dubaï, avril 2007", icon: calendar }
+    narration: "Dubaï, un soir d'avril 2007. Le centre commercial Wafi est plein de monde. Au rez-de-chaussée, une grande *bijouterie*."
+  - id: crash
+    transition: whip
+    background: { type: museum, wall: "#d9c7a8", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: gem, emptyAt: "@vitrines" }
+      - { type: vitrine, x: 1450, y: 820, item: crown, emptyAt: "@vitrines+0.3" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Des hommes masqués sortent des voitures, menacent les gens avec des pistolets… en plastique, et brisent les *vitrines*."
+  - id: fast
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 420, r: 130, text: "< 1 MIN", sub: "CHRONO", color: "#ff4d5e" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Tout dure moins d'une *minute*. Puis ils repartent. Les voitures seront retrouvées brûlées."
+  - id: caught
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@ADN", label: "10 ANS" }
+    bix:
+      - { at: 0, action: point }
+    narration: "La police de Dubaï ne lâche rien pendant des années. Grâce à des traces d'*ADN* et à Interpol, plusieurs membres de ce gang international, surnommé les Pink Panthers, sont condamnés à dix ans de prison."
+sources:
+  - "Gulf News — Fourth 'Pink Panther' member jailed 10 years for Wafi heist : https://gulfnews.com/uae/crime/fourth-pink-panther-member-jailed-10-years-for-wafi-heist-1.1930400"
+  - "Khaleej Times — Pink Panther member jailed (moins d'une minute, ADN, Interpol) : https://www.khaleejtimes.com/uae/pink-panther-member-jailed-for-dh14-7m-dubai-heist"
+  - "The National — Pink Panther gang member jailed for 10 years (pistolets jouets, deux voitures volées) : https://thenationalnews.com/uae/pink-panther-gang-member-jailed-for-10-years-for-wafi-mall-heist-1.194829"
+  - "Khaleej Times — Court upholds 10-year jail sentence (voitures retrouvées brûlées) : https://www.khaleejtimes.com/uae/court-upholds-10-year-jail-sentence-in-wafi-heist-case"

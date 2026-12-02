@@ -1,0 +1,71 @@
+# Big Maple Leaf gold coin theft, Bode Museum Berlin, 27 March 2017. Three men convicted (2020), one acquitted. No names.
+id: wb-s15-big-maple-leaf
+format: short
+channel: whatifbix
+language: en
+title: "They stole a 100 kg gold coin… with a wheelbarrow 🤯"
+hook: "100 KG OF GOLD. GONE."
+question: "Where do you think that gold is now?"
+description: |
+  Berlin, 2017: thieves walk out of the Bode Museum with the Big Maple Leaf, a 100-kilogram gold coin worth millions. It has never been seen again.
+hashtags: ["#heist", "#gold", "#berlin", "#truecrime", "#whatif"]
+tags: [big maple leaf, bode museum theft, gold coin heist, berlin 2017, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2017 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: item, item: coin, x: 1250, y: 520, s: 4.5, float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "This gold coin weighs one hundred kilograms. And one night, it simply *vanished*."
+  - id: coin
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Berlin, 27 March 2017", icon: calendar }
+    narration: "It's called the Big Maple Leaf, made by Canada's *mint* in 2007. In 2017, it was on loan to the Bode Museum in Berlin."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 2.5 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem, emptyAt: "@smash" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "In the early hours, thieves climb in from the train tracks behind the museum, *smash* the case, and roll the coin away on a skateboard and a wheelbarrow."
+  - id: gone
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "The coin has never been found. Police believe it was cut into *pieces* and sold."
+  - id: court
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Tiny gold *particles* on their clothes helped convict three young men in 2020, one of them a museum guard."
+sources:
+  - "Smithsonian Magazine — Berlin court sends three suspects to prison for theft of giant gold coin: https://www.smithsonianmag.com/smart-news/berlin-court-sends-3-suspects-prison-theft-giant-gold-coin-180974261/"
+  - "Artnet News — Berlin coin theft verdict (inside man, coin never seen again): https://news.artnet.com/art-world/berlin-coin-theft-1783515"
+  - "NPR (2019) — Trial begins for suspects accused of stealing 220-pound gold coin: https://www.npr.org/2019/01/10/684261949/trial-for-suspects-accused-of-stealing-220-pound-solid-gold-coin-begins-in-germa"
+  - "Wikipedia — Big Maple Leaf (verdict, one defendant acquitted): https://en.wikipedia.org/wiki/Big_Maple_Leaf"

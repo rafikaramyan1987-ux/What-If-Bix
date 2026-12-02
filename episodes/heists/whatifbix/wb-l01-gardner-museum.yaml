@@ -145,6 +145,17 @@ scenes:
       - { at: "@police", action: shock }
     narration: "And here is the scary part. The two guards stay handcuffed in the basement for hours. Only at {8:15|eight fifteen}, when the morning shift arrives and calls the *police*, does anyone find out."
 
+  - id: eagle
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: bird, kind: falcon, from: [1100, 420], to: [1101, 420], at: 0, dur: 1, s: 1.6 }
+      - { type: badge, x: 1550, y: 420, r: 120, text: "$100K", sub: "EAGLE", color: "#ffd447", at: "@extra" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@extra", action: shock }
+    narration: "Why steal a small bronze eagle instead of more paintings? Nobody outside the case knows. Maybe it looked like gold in the dark. Maybe it was a souvenir. But that tiny bird is now worth an *extra* reward on its own, which makes it one of the most expensive pieces of metal on Earth to ignore."
+
   # ------------------------------------------------------------------ the frames
   - id: empty-frames
     chapter: "The empty frames"
@@ -234,6 +245,33 @@ scenes:
     texts:
       - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
     narration: "What if the paintings are sitting in somebody's attic right now, rolled up and forgotten? That is the nightmare for art experts. Old canvas and paint hate heat, cold and *damp*. Every year in the wrong place can crack the paint a little more. So the clock is not only ticking for the investigators. It is ticking for the art itself."
+
+  - id: whatif-today
+    chapter: "What if it happened today?"
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1750, y: 140, facing: -1 }
+      - { type: phone, x: 1250, y: 450, s: 1.0, screen: video, at: "@phone" }
+      - { type: icon, icon: check, x: 1550, y: 450, s: 0.9, at: "@seconds" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@phone", action: point }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "What if the same two fake officers rang the same doorbell today? In our imaginary version, the guard looks at a live camera, checks the patrol car outside, and calls the station on his *phone*. The answer comes back in *seconds*: no officers were sent here. The door stays shut, and the most famous empty frames in the world are never empty at all."
+
+  - id: tip
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1250, y: 470, s: 1.1, screen: chat }
+      - { type: badge, x: 1650, y: 330, r: 110, text: "TIP", sub: "FBI", color: "#2f8cff", at: "@tip" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@tip", action: point }
+    narration: "And this is not just a story. The museum and the FBI still ask the public for help. If anyone ever has real information about the thirteen works, the right move is a *tip* to the FBI or to the museum's security director, not a sale. Somewhere out there, the answer to the biggest art mystery of all time might be sitting very quietly."
 
   - id: whatif-back
     chapter: "What if they come back?"

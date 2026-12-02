@@ -1,0 +1,72 @@
+# Irish Crown Jewels, Dublin Castle, discovered missing 6 July 1907. Unsolved: no suspects named.
+id: wb-s07-irish-crown-jewels
+format: short
+channel: whatifbix
+language: en
+title: "The King's jewels vanished from a castle… FOREVER 👑"
+hook: "THE CASTLE JEWELS VANISHED"
+question: "Where do YOU think they are?"
+description: |
+  Dublin Castle, July 1907: four days before the King arrives, the safe is opened and the jewels of the Order of St Patrick are gone. They have never been found.
+hashtags: ["#heist", "#ireland", "#unsolved", "#history", "#whatif"]
+tags: [irish crown jewels, dublin castle 1907, unsolved mystery, order of st patrick, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1907 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#3d5a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: crown, emptyAt: "@vanished" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "In 1907, the jewels of a royal order *vanished* from Dublin Castle. Nobody has seen them since."
+  - id: king
+    transition: whip
+    background: { type: museum, wall: "#3d5a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, from: 6, to: 10, at: "@four", dur: 1.5, label: "JULY 1907" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "And the timing was terrible: just *four* days before King Edward the Seventh was due to visit."
+  - id: safe
+    transition: whip
+    background: { type: museum, mood: night, wall: "#3d5a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vault, x: 1250, y: 470, s: 0.8, openAt: "@open" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@open", action: facepalm }
+    narration: "The new safe was too big for the strongroom door, so it stood in an office library. On July 6th, it is found *open*."
+  - id: search
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: dog, x: 1150, y: 820, s: 1.0, facing: 1, sniff: true }
+      - { type: icon, icon: question, x: 1500, y: 450, s: 1.0, at: "@graveyard" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Scotland Yard investigates. One man even dug in a *graveyard* after a séance. Nothing."
+  - id: never
+    transition: pop
+    background: { type: museum, wall: "#3d5a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 420, r: 130, text: "£33,000", sub: "IN 1907", color: "#ffd447" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Worth {£33,000|thirty-three thousand pounds} back then, millions today. The man in charge of them lost his job. The case was never *solved*."
+sources:
+  - "National Archives of Ireland — The Irish Crown Jewels (valued at £33,000 in 1907): https://nationalarchives.ie/topics/crown_jewels"
+  - "Dublin Castle — The loss of the Crown Jewels: https://dublincastle.ie/?p=8844"
+  - "National Geographic — Why the case of Ireland's missing crown jewels remains unsolved: https://www.nationalgeographic.com/culture/article/ireland-crown-jewels-heist-unsolved-mystery"
+  - "The Irish Times — The mystery of the missing Crown Jewels: https://www.irishtimes.com/culture/the-mystery-of-the-missing-crown-jewels-1.1055099"
+  - "Artnet News — The hunt for Ireland's crown jewels (séance, graveyard dig): https://news.artnet.com/art-world/the-hunt-ireland-crown-jewels-2450610"

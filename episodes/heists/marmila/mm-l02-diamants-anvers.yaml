@@ -1,0 +1,252 @@
+# MarMila — Casses célèbres, vidéo longue 2 : le casse du Centre du diamant d'Anvers (15-16 février 2003).
+# Condamnés (tribunal d'Anvers, 2005) : Leonardo Notarbartolo (10 ans) et trois complices (5 ans).
+# Aucune technique de contournement n'est décrite : seulement « des systèmes de sécurité contournés ».
+id: mm-l02-diamants-anvers
+format: long
+channel: marmila
+language: fr
+title: "Le casse du siècle à Anvers : 100 millions de diamants… trahis par un sandwich"
+description: |
+  Anvers, février 2003. Sous le Centre du diamant, une chambre forte protégée par dix couches de sécurité. Un lundi matin, 123 coffres sont vidés et le sol est couvert de pierres précieuses. Le butin : environ 100 millions de dollars.
+  Bix raconte le plus grand vol de diamants de l'histoire, le sac poubelle abandonné au bord d'une route, le sandwich qui a trahi le cerveau de l'équipe… puis imagine : et si le sac n'avait jamais été jeté ? Et si les diamants réapparaissaient ?
+hashtags: ["#casse", "#diamants", "#anvers", "#histoirevraie", "#etsi"]
+tags: [casse anvers 2003, centre du diamant anvers, notarbartolo, plus grand vol de diamants, casses célèbres, histoire vraie, marmila, et si]
+pinnedQuestion: "À ton avis, où sont passés les diamants ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2003 }
+introAfter: cold-open
+outro:
+  narration: "Dix couches de sécurité, cent millions de dollars, et un sandwich à moitié mangé. Si tu as aimé cette enquête, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: vaultroom }
+
+scenes:
+  - id: cold-open
+    chapter: "Lundi matin"
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 8, rows: 4, openAt: "@ouverts", openCount: 24 }
+      - { type: gem, x: 1650, y: 740, s: 0.4, float: true, at: "@sol" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@ouverts", action: shock }
+    chips:
+      - { at: 0.3, label: "Anvers, 17 février 2003", icon: calendar }
+    narration: "Anvers, en Belgique, un lundi matin de février 2003. Un gardien descend dans la chambre forte du Centre du diamant. Les coffres sont *ouverts*. Et sur le *sol*, il y a des diamants, des bijoux, de l'or, éparpillés partout."
+
+  - id: number
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1100, y: 420, r: 130, text: "123", sub: "COFFRES", color: "#ffd447", at: "@123" }
+      - { type: badge, x: 1550, y: 420, r: 130, text: "≈ 100 M$", sub: "BUTIN", color: "#3fcf6e", at: "@millions" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Pendant le week-end, des voleurs ont vidé {123|cent vingt-trois} coffres sur environ cent soixante. Le butin est estimé à environ cent *millions* de dollars. C'est le plus grand vol de diamants de l'histoire. Les journaux l'appellent tout de suite : le casse du siècle."
+
+  # ------------------------------------------------------------------ anvers
+  - id: city
+    chapter: "La capitale du diamant"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 450, s: 1.0, float: true }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@monde", action: point }
+    narration: "Pour comprendre, il faut savoir une chose : Anvers est la capitale mondiale du diamant. Une grande partie des diamants bruts du *monde* passe par quelques rues de cette ville. Des marchands du monde entier y achètent, vendent et taillent des pierres tous les jours. Dans ce quartier, on croise des millions d'euros sur le trottoir, dans des petites enveloppes de papier."
+
+  - id: why-diamonds
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1150, y: 480, s: 0.6, float: true }
+      - { type: cash, x: 1550, y: 820, kind: stack, count: 3 }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@poche", action: point }
+    narration: "Pourquoi les diamants attirent autant les voleurs ? Parce qu'une fortune entière tient dans une *poche*. Un million en billets pèse plusieurs kilos. Un million en diamants peut tenir dans le creux d'une main. Et une pierre retaillée devient très difficile à reconnaître."
+
+  - id: vault
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1300, y: 470, s: 0.9, label: "LA CHAMBRE FORTE" }
+      - { type: badge, x: 1700, y: 760, r: 90, text: "10", sub: "COUCHES", color: "#ff4d5e", at: "@couches" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Sous le Centre du diamant, deux étages sous terre, se trouve une chambre forte. Elle est réputée imprenable : porte blindée, serrures, caméras, détecteurs… On parle de dix *couches* de sécurité. Les marchands y louent des coffres pour ranger leurs pierres."
+
+  # ------------------------------------------------------------------ le locataire
+  - id: tenant
+    chapter: "Le locataire"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 520, h: 560, color: "#8b93ad" }
+      - { type: pal, x: 1700, y: 820, s: 0.85, facing: -1, seed: 121, color: "#1b1e33", actions: [{ at: 0, action: present }] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@bureau", action: point }
+    narration: "Le point de départ, selon la justice belge, c'est un Italien, Leonardo Notarbartolo. Il loue un petit *bureau* dans le bâtiment, en se présentant comme marchand de pierres. Comme locataire, il a même son propre coffre dans la chambre forte."
+
+  - id: years
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, from: 2001, to: 2003, at: 0.3, dur: 2, label: "PRÉPARATION" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Pendant des mois, il va et vient. Il observe, il note, il se fait connaître. La préparation aurait pris plus de *deux* ans. Le moment choisi : un week-end, quand le quartier est calme."
+
+  # ------------------------------------------------------------------ le week-end
+  - id: weekend
+    chapter: "Le week-end"
+    transition: iris
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 8, rows: 4, openAt: "@un", openCount: 24 }
+      - { type: clock, x: 1700, y: 760, r: 90, time: "1:00", speed: 3 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Dans la nuit du samedi au dimanche, l'équipe entre dans la chambre forte. Les systèmes de sécurité sont contournés, et on ne racontera pas comment, ce n'est pas un tuto. Les coffres sont ouverts un par *un*. Pendant des heures, personne en haut ne se doute de rien."
+
+  - id: too-much
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1100, y: 820, kind: bag, count: 2 }
+      - { type: gem, x: 1550, y: 480, s: 0.7, float: true }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@trop", action: laugh }
+    narration: "Il y en a tellement qu'ils ne peuvent pas tout emporter. Ils laissent par terre des bijoux, des pierres, de l'argent. Il y a *trop* de trésor pour leurs sacs. Avant le lever du jour, ils repartent, et la chambre forte retombe dans le silence jusqu'au lundi."
+
+  # ------------------------------------------------------------------ le sandwich
+  - id: road
+    chapter: "Le sac au bord de la route"
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: tree, x: 1500, y: 820, s: 0.9 }
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 1, label: "DÉCHETS" }
+      - { type: pal, x: 1700, y: 820, s: 0.8, facing: -1, seed: 123, actions: [{ at: 0, action: think }, { at: "@police", action: point }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "Le lendemain, près d'une autoroute, un habitant trouve des sacs poubelle jetés dans un bois. Dedans : des papiers du Centre du diamant, des enveloppes, du matériel. Il prévient la *police*. Pour les enquêteurs, c'est un cadeau tombé du ciel : la première vraie piste de l'affaire."
+
+  - id: sandwich
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: sandwich, x: 1250, y: 520, s: 3.0, float: true }
+      - { type: badge, x: 1650, y: 330, r: 100, text: "ADN", sub: "TROUVÉ", color: "#2f8cff", at: "@ADN" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@ADN", action: point }
+    narration: "Et parmi les déchets, il y a un sandwich à moitié mangé. Les enquêteurs y trouvent de l'*ADN*. Cet indice, avec d'autres, mène jusqu'à Notarbartolo. Quelques jours après le casse, il est arrêté. Pour l'équipe, c'est le début de la fin : les enquêteurs remontent peu à peu jusqu'à ses complices italiens."
+
+  - id: verdict
+    chapter: "Le procès"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@dix", label: "10 ANS" }
+    bix:
+      - { at: 0, action: point }
+    narration: "La justice belge le condamne à *dix* ans de prison comme cerveau du casse. Trois complices prennent cinq ans chacun. Selon les récits du procès, un autre homme de l'équipe n'a jamais été identifié."
+
+  - id: missing
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Mais les diamants, eux, n'ont pratiquement jamais été retrouvés. Notarbartolo a même raconté plus tard une autre version, selon laquelle le butin aurait été bien plus *petit*. La justice, elle, n'a jamais retrouvé la plus grande partie des pierres."
+
+  - id: his-version
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "L'INTERVIEW", headline: "« CE N'EST PAS\nCE QUE VOUS CROYEZ »", date: "2009" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@prouvée", action: shrug }
+    narration: "Des années plus tard, dans une interview à un magazine américain, Notarbartolo affirme qu'un marchand de diamants l'aurait engagé, et que le vol aurait servi à toucher l'assurance. C'est sa version à lui. Elle n'a jamais été *prouvée* par la justice, et il faut la prendre avec beaucoup de prudence."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-bag
+    chapter: "Et si le sac n'avait pas été jeté ?"
+    transition: pop
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 1 }
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.0, at: "@piste" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si les voleurs avaient brûlé leurs déchets au lieu de les jeter dans un bois ? Dans notre version imaginaire, pas de sandwich, pas d'ADN, pas de *piste* évidente. L'enquête aurait été beaucoup plus longue, et peut-être sans fin. Le plus grand vol de diamants de l'histoire a peut-être été trahi par un simple pique-nique."
+
+  - id: whatif-diamonds
+    chapter: "Et si les diamants réapparaissaient ?"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 0.9, float: true }
+      - { type: icon, icon: question, x: 1650, y: 400, s: 1.0, at: "@prouver" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Autre et si. Imagine qu'un jour, quelqu'un tente de vendre un sac de diamants anciens à Anvers. Problème : un diamant brut, ça ressemble beaucoup à un autre. Comment *prouver* qu'il vient du casse de 2003 ? C'est justement pour ça que les diamants sont le butin préféré des voleurs, et le cauchemar des enquêteurs."
+
+  - id: whatif-sunday
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 125, color: "#2b3a7a", actions: [{ at: 0, action: walk }, { at: "@dimanche", action: shock }] }
+      - { type: clock, x: 1700, y: 330, r: 100, time: "10:00" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si un gardien était descendu faire une ronde le *dimanche* matin ? Dans notre version imaginaire, l'alarme part pendant que l'équipe est encore dans le bâtiment, la police boucle le quartier, et le casse du siècle devient la tentative ratée du siècle. Tout le plan reposait sur une idée simple : que personne ne regarde pendant deux jours."
+
+  - id: lesson
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["la sécurité parfaite", "n'existe pas"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Dix couches de sécurité, des caméras, des serrures, et pourtant. Le casse d'Anvers montre qu'un système n'est jamais plus solide que les personnes qui l'utilisent. Et qu'un détail, même un sandwich, peut faire tomber le plan le plus *préparé* du monde. L'histoire a d'ailleurs inspiré des livres, des documentaires et même des films de cinéma."
+
+thumbnail:
+  title: ["100 MILLIONS", "DE DIAMANTS"]
+  accent: 0
+  subtitle: "TRAHIS PAR UN SANDWICH"
+  background: { type: vaultroom }
+  props:
+    - { type: safeboxes, x: 1250, y: 430, cols: 6, rows: 4, openAt: 0, openCount: 14 }
+    - { type: gem, x: 1250, y: 800, s: 0.6 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "National Geographic — le casse d'Anvers, 123 des 160 coffres vidés, sandwich et ADN : https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief"
+  - "IDEX Online — A Belgian court hands out sentences of five to ten years (2005) : https://www.idexonline.com/m/FullArticle?Id=24061"
+  - "JCK — Four Italians sentenced for the 2003 Antwerp robbery : https://www.jckonline.com/?p=36228"
+  - "Guinness World Records — Largest diamond heist (10 couches de sécurité, 10 ans de prison) : https://www.guinnessworldrecords.com/world-records/112164-largest-diamond-heist"
+  - "TIME — Top 10 crimes : le casse d'Anvers, environ 100 millions d'euros jamais retrouvés : https://content.time.com/time/specials/packages/article/0,28804,1865132_1865133_1865220,00.html"
+  - "Seattle Times / AP — 4 held in 'incredible' diamond heist (mars 2003) : https://archive.seattletimes.com/archive/20030304/heist04/4-held-in-incredible-diamond-heist"

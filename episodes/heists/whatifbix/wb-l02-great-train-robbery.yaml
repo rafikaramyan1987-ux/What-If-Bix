@@ -1,0 +1,286 @@
+# What If Bix — Heists season, long video 2: the Great Train Robbery, 8 August 1963.
+# Convictions: 1964 trial, most sentenced to 30 years (National Archives, BTP, Britannica).
+# The driver was injured: mentioned plainly, not glamorised. No method detail beyond "the signals were tampered with".
+id: wb-l02-great-train-robbery
+format: long
+channel: whatifbix
+language: en
+title: "The Great Train Robbery: £2.6 Million… Ruined by a Game of Monopoly"
+description: |
+  8 August 1963, just after 3 a.m.: a Royal Mail train from Glasgow to London stops at a red signal in the Buckinghamshire countryside. Within minutes, a gang of fifteen has taken 120 sacks of banknotes, about £2.6 million.
+  Bix follows the most famous robbery in British history: the hideout at Leatherslade Farm, the fingerprints on a Monopoly board and a ketchup bottle, the 30-year sentences, the escapes… and the "what ifs": what if they had burned the farm, and what if the train had been carrying the usual amount?
+hashtags: ["#heist", "#greattrainrobbery", "#truecrime", "#history", "#whatif"]
+tags: [great train robbery 1963, leatherslade farm, monopoly fingerprints, royal mail train robbery, famous heists, british history, true crime, what if bix]
+pinnedQuestion: "Which mistake would YOU have spotted first: the farm, the Monopoly board, or the ketchup bottle?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1963 }
+introAfter: cold-open
+outro:
+  narration: "A red light, a quiet farm, and a board game that sent a gang to prison. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: land, mood: night }
+
+scenes:
+  - id: cold-open
+    chapter: "The red light"
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: train, x: 1500, y: 820, cars: 3, label: "MAIL", from: [2600, 820], to: [1500, 820], moveAt: 0.2, dur: 3 }
+      - { type: icon, icon: warning, x: 1700, y: 380, s: 1.0, at: "@red" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@red", action: shock }
+    chips:
+      - { at: 0.3, label: "8 August 1963, 3:00 AM", icon: clock }
+    narration: "Just after three in the morning, a mail train is racing through the English countryside towards London. Suddenly, the signal ahead turns *red*. The driver brakes. [beat] He has no idea that the light has been tampered with."
+
+  - id: open-2
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 3, at: "@sacks" }
+      - { type: badge, x: 1650, y: 330, r: 120, text: "£2.6M", sub: "IN 1963", color: "#ffd447", at: "@million" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@million", action: shock }
+    narration: "Within minutes, a gang of fifteen men unloads one hundred and twenty *sacks* of banknotes. About two point six *million* pounds, worth around fifty million in today's money. Britain will call it the Great Train Robbery."
+
+  - id: train-explained
+    chapter: "The travelling post office"
+    transition: whip
+    background: { type: land, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: train, x: 1550, y: 820, cars: 3, label: "HIGH VALUE" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@sorted", action: point }
+    narration: "This was no ordinary train. It was a travelling post office, a train where mail was *sorted* on the move, all night long, between Glasgow and London. One carriage carried high-value packages: used banknotes on their way to be destroyed or exchanged by the banks. Old notes, small notes, hard to trace. For a robber, that is the dream cargo."
+
+  - id: bank-holiday
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: bars, x: 1200, y: 760, w: 700, h: 380, values: [0.3, 2.6], labels: ["a normal night", "8 August 1963"], display: ["≈ £0.3M", "£2.6M"], at: "@holiday" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@holiday", action: point }
+    narration: "And that night, the carriage was unusually full. After a bank *holiday* weekend in Scotland, there was far more cash on board than usual."
+
+  - id: insider
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 34, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: icon, icon: question, x: 1300, y: 330, s: 1.1, at: "@insider" }
+    bix:
+      - { at: 0, action: think }
+    narration: "How did they know which train, which night and which carriage? Historians say the gang was helped by an *insider*, someone who passed on information about the schedule and the cargo. That person was never publicly identified."
+
+  - id: stop
+    chapter: "Bridego Bridge"
+    transition: iris
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: train, x: 1500, y: 820, cars: 2, label: "MAIL" }
+      - { type: icon, icon: warning, x: 1100, y: 420, s: 1.0, at: "@hurt" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@hurt", action: facepalm }
+    narration: "When the train stops, the gang takes over the engine. The driver, Jack Mills, is hit on the head and badly *hurt*. People often tell this story like a clever adventure, but for him it was a night of real violence."
+
+  - id: chain
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 860, w: 900, count: 9, rows: 1, s: 0.5, seed: 31 }
+      - { type: cash, x: 1650, y: 820, kind: bag, count: 2 }
+      - { type: vehicle, kind: car, from: [1800, 870], to: [1801, 870], at: 0, dur: 0.1, s: 0.7 }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@chain", action: point }
+    narration: "The train is moved a little further, to Bridego Bridge. There, the robbers form a human *chain*, passing sack after sack down the embankment to their trucks. Two and a half tons of money. Then they disappear into the dark. By the time anyone could raise the alarm, the gang and the money were long gone."
+
+  # ------------------------------------------------------------------ the farm
+  - id: farm
+    chapter: "Leatherslade Farm"
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.3 }
+      - { type: tree, x: 1700, y: 820, s: 0.9 }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@hide", action: point }
+    narration: "Their plan was to *hide* at a quiet farm about twenty-seven miles away, called Leatherslade Farm, and wait there until the police search calmed down. They had food, sleeping bags and games, enough to stay hidden for days. On paper, it was a perfect plan."
+
+  - id: monopoly
+    background: { type: bedroom, mood: day, bed: false }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1250, y: 300, w: 640, h: 260, size: 46, step: 0.6, at: "@Monopoly", title: "THE GAME", lines: ["real banknotes", "as play money"] }
+      - { type: item, item: coin, x: 1600, y: 700, s: 2.0, float: true }
+    bix:
+      - { at: 0, action: laugh }
+      - { at: "@Monopoly", action: point }
+    narration: "And while they waited, they did something unbelievable. They played *Monopoly*. Reports say they even used real stolen banknotes as play money. Imagine buying Mayfair with cash from the biggest robbery in the country."
+
+  - id: tipoff
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.3 }
+      - { type: pal, x: 1700, y: 820, s: 0.8, facing: -1, seed: 33, actions: [{ at: 0, action: think }, { at: "@suspicious", action: point }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "But a farm full of strangers, with covered windows and lorries in the yard, looks *suspicious*. A local man tipped off the police. By the time officers arrived, the gang had left in a hurry, and left a lot behind them."
+
+  - id: prints
+    chapter: "The fingerprints"
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1250, y: 260, w: 700, h: 300, size: 46, step: 0.8, at: 0.4, title: "EVIDENCE", lines: ["Monopoly board", "ketchup bottle", "beer bottles"] }
+      - { type: icon, icon: check, x: 1700, y: 650, s: 1.0, at: "@fingerprints" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@fingerprints", action: point }
+    narration: "And they had made a huge mistake. They were supposed to destroy the farm and everything in it. They didn't. Police found *fingerprints* on the Monopoly board, on a ketchup bottle and on beer bottles. One by one, the names started to appear."
+
+  - id: reward
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "£250K", sub: "REWARD", color: "#3fcf6e", at: "@reward" }
+      - { type: phone, x: 1700, y: 500, s: 0.8, screen: chat, at: "@phones" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@reward", action: shock }
+    narration: "The banks offered a *reward* of a quarter of a million pounds, an enormous sum in 1963. Suddenly, everyone in the country was a detective, and police *phones* never stopped ringing."
+
+  - id: arrests
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.4 }
+      - { type: newspaper, x: 1300, y: 300, s: 0.4, name: "THE DAILY BIX", headline: "TRAIN GANG\nARRESTED", date: "1963" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Within weeks, the arrests began. The police had rarely faced a case this big, and the whole country followed every *step* in the newspapers."
+
+  - id: sentences
+    chapter: "Thirty years"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@thirty", label: "30 YEARS" }
+    bix:
+      - { at: 0, action: shock }
+    chips:
+      - { at: 0.3, label: "1964", icon: calendar }
+    narration: "In 1964, the trial ended with some of the heaviest sentences Britain had seen for robbery. Several of the men got *thirty* years in prison. Some people thought that was fair. Others argued it was harsher than for many violent crimes. The debate lasted for years."
+
+  - id: escapes
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: prison, x: 1300, y: 820, s: 0.9 }
+      - { type: icon, icon: warning, x: 1300, y: 260, s: 1.0, at: "@escaped" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "And the story wasn't over. Two of the convicted robbers later *escaped* from prison. One of them, Ronnie Biggs, spent decades abroad, mostly in Brazil, before coming back to Britain in 2001 and returning to prison."
+
+  - id: last
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, from: 1963, to: 1968, at: 0.3, dur: 2, label: "THE HUNT" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@1968", action: point }
+    narration: "Not everyone was caught quickly. Some of the main suspects stayed on the run for years. The man described as the leader of the gang, Bruce Reynolds, was the last to be arrested, in {1968|nineteen sixty-eight}, five years after the robbery."
+
+  - id: money
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1200, y: 820, count: 3, fly: true, at: 0.2 }
+      - { type: icon, icon: question, x: 1600, y: 420, s: 1.0, at: "@never" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "As for the money, most of it was *never* recovered. Millions in old banknotes simply melted into the economy of the nineteen sixties."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-farm
+    chapter: "What if they burned the farm?"
+    transition: pop
+    background: { type: land, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.3 }
+      - { type: icon, icon: question, x: 1300, y: 330, s: 1.1, at: "@clues" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "So, what if the farm had been cleaned perfectly? In our imaginary version, no Monopoly board, no bottles, no *clues*. The police would still have had witnesses, informants and a massive search. But the case could have taken years longer, and some names might never have been found at all."
+
+  - id: whatif-normal
+    chapter: "What if it was a normal night?"
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 1 }
+      - { type: badge, x: 1650, y: 350, r: 110, text: "SMALL", sub: "NEWS", color: "#8b93ad", at: "@forgotten" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if they had picked any normal night, without the bank holiday? A much smaller haul. Maybe a few headlines, and then *forgotten*. Funny, right? The thing that made this robbery legendary was partly just the calendar. A few days earlier or later, and we might never have heard the words Great Train Robbery at all."
+
+  - id: whatif-today
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1750, y: 140, facing: -1 }
+      - { type: phone, x: 1300, y: 470, s: 1.0, screen: map, at: "@phones" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@phones", action: point }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if the same gang tried this today? In our imaginary version, they hit a wall at every step: cameras on the tracks, trains tracked in real time, *phones* that leave a trail, and banknotes that are much easier to trace. A heist like this one belongs to its time, a world with no internet and no cameras on every corner."
+
+  - id: lesson
+    chapter: "The real lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 640, h: 220, size: 46, step: 0.7, at: 0.5, title: "WHAT CHANGED", lines: ["safer trains", "better forensics"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "After 1963, the way money moved by train in Britain changed for good, and so did the way police used fingerprints and forensic teams. The Great Train Robbery is remembered as the crime of the century. But the people who solved it were the ones who paid *attention* to a board game on a dusty table."
+
+thumbnail:
+  title: ["£2.6 MILLION", "TRAIN HEIST"]
+  accent: 0
+  subtitle: "RUINED BY MONOPOLY"
+  background: { type: land, mood: night }
+  props:
+    - { type: train, x: 1350, y: 820, cars: 2, label: "MAIL" }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "The National Archives (UK) blog — The Great Train Robbery: https://blog.nationalarchives.gov.uk/the-great-train-robbery"
+  - "British Transport Police — Crime history: the Great Train Robbery (120 sacks, fingerprints on the Monopoly board and ketchup bottle): https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/great-train-robbery/"
+  - "Google Arts & Culture / The Postal Museum — The Travelling Post Office (£2,595,997 stolen, £250,000 reward, 30-year sentences): https://artsandculture.google.com/story/aAWRARcgrhkA8A"
+  - "Encyclopaedia Britannica — Great Train Robbery: https://www.britannica.com/event/Great-Train-Robbery"
+  - "Crime+Investigation UK — The Great Train Robbery: https://www.crimeandinvestigation.co.uk/crime-files/great-train-robbery"
+  - "HowStuffWorks — How the Great Train Robbery worked (bank holiday, Monopoly at the farm): https://history.howstuffworks.com/historical-events/great-train-robbery.htm"

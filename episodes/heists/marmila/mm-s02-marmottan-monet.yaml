@@ -1,0 +1,75 @@
+# Vol du musée Marmottan, Paris, 27 octobre 1985. Tableaux retrouvés en Corse en décembre 1990.
+id: mm-s02-marmottan-monet
+format: short
+channel: marmila
+language: fr
+title: "Ils ont volé le tableau qui a donné son nom à l'impressionnisme 🌅"
+hook: "ILS ONT VOLÉ LE SOLEIL LEVANT"
+question: "Tu l'aurais cherché où, toi ?"
+description: |
+  Paris, un dimanche matin d'octobre 1985 : des hommes masqués entrent au musée Marmottan et repartent avec neuf tableaux, dont « Impression, soleil levant » de Monet. Il faudra cinq ans pour le retrouver.
+hashtags: ["#casse", "#monet", "#paris", "#histoire", "#etsi"]
+tags: [musée marmottan 1985, impression soleil levant volé, monet, vol de tableau, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1985 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 320, h: 250, art: sea, stolenAt: "@volé" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Le tableau qui a donné son nom à l'impressionnisme a été *volé*. En plein jour."
+  - id: sunday
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 81, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 82, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "27 octobre 1985", icon: calendar }
+    narration: "Un dimanche matin, au musée Marmottan, à Paris. Des hommes armés et *masqués* entrent avec les visiteurs."
+  - id: nine
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 950, y: 380, w: 220, h: 180, art: flowers, stolenAt: "@neuf" }
+      - { type: painting, x: 1350, y: 380, w: 260, h: 200, art: sea, stolenAt: "@neuf+0.3" }
+      - { type: badge, x: 1150, y: 700, r: 100, text: "9", sub: "TABLEAUX", color: "#ffd447", at: "@neuf" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Gardiens et visiteurs sont tenus à l'écart, et les voleurs repartent avec *neuf* tableaux, dont « Impression, soleil levant » de Monet."
+  - id: years
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, s: 0.8, from: 1985, to: 1990, at: 0.2, dur: 2, label: "5 ANS" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Ensuite ? Plus rien. Pendant *cinq* ans, le soleil levant a disparu. Pas de rançon, pas de piste, le mystère complet."
+  - id: corse
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 320, h: 250, art: sea }
+      - { type: confetti, at: "@Corse", dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En décembre 1990, la police retrouve enfin les tableaux, dans une petite villa en *Corse*. Et le chef-d'œuvre est revenu au musée."
+sources:
+  - "Seattle Times / AP — Stolen Monet painting is back (avril 1991) : https://archive.seattletimes.com/archive/19910417/1278019/stolen-monet-painting-is-back-and-better-than-ever"
+  - "Deseret News / AP — Corsican charged with receiving stolen masterpieces (décembre 1990) : https://www.deseret.com/1990/12/8/18895051/corsican-charged-with-receiving-stolen-masterpieces/"
+  - "Christian Science Monitor — Baffling art theft at Paris museum (novembre 1985) : https://csmonitor.com/1985/1105/ltheft.html"
+  - "Bonjour Paris — The infamous art heist at the Musée Marmottan Monet : https://bonjourparis.com/art/the-infamous-art-heist-at-the-musee-marmottan-monet/"

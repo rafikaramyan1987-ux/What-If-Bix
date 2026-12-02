@@ -48,7 +48,7 @@ scenes:
       - { at: "@phrase", action: point }
     texts:
       - { at: "@siècle", text: "LE CASSE DU SIÈCLE", style: title, x: 960, y: 120 }
-    narration: "Sur le mur, les cambrioleurs ont laissé une *phrase*, devenue célèbre. Les journaux trouvent tout de suite un nom à l'affaire : le casse du *siècle*."
+    narration: "Sur le mur, les cambrioleurs ont laissé une *phrase*, devenue célèbre. Une phrase qui veut dire : on n'a blessé personne. Les journaux trouvent tout de suite un nom à l'affaire : le casse du *siècle*. Et ce nom, il ne l'a jamais perdu."
 
   # ------------------------------------------------------------------ la banque
   - id: bank
@@ -124,6 +124,17 @@ scenes:
       - { at: 0, action: shock }
     narration: "Le butin ? Des billets, de l'or, des bijoux. On parle d'environ quarante-six *millions* de francs de l'époque, des dizaines de millions d'euros d'aujourd'hui. Et une bonne partie, personne ne saura jamais exactement ce que c'était, parce que tout le monde ne déclare pas ce qu'il met dans son coffre."
 
+  - id: customers
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 900, w: 1100, count: 18, rows: 2, s: 0.45, seed: 12, panicAt: "@inquiets" }
+      - { type: icon, icon: warning, x: 1250, y: 330, s: 1.1, at: "@inquiets" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@souvenirs", action: facepalm }
+    narration: "Dès que la nouvelle tombe, les clients accourent devant la banque, *inquiets*. Certains ont perdu des économies, d'autres des bijoux de famille, des lettres, des *souvenirs* impossibles à remplacer. Pour eux, ce n'est pas un film. C'est un vrai cauchemar."
+
   # ------------------------------------------------------------------ l'enquête
   - id: investigation
     chapter: "L'enquête"
@@ -193,6 +204,19 @@ scenes:
       - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
     narration: "Maintenant, imaginons. Un tunnel qui part des égouts, ça a un gros point faible : l'eau. Et si, ce week-end-là, une énorme *pluie* d'orage était tombée sur Nice ? Dans notre version imaginaire, l'eau monte, le tunnel devient un piège, et l'équipe doit tout abandonner en catastrophe."
 
+  - id: whatif-sewer
+    background: { type: plain, color: "#2a3a3a" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 41, color: "#ff7a1a", actions: [{ at: 0, action: walk }, { at: "@bruit", action: shock }] }
+      - { type: icon, icon: question, x: 1250, y: 330, s: 1.1, at: "@bruit" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@bruit", action: scared }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si, pendant ces semaines de travaux, un employé des égouts était passé juste à côté ? Imagine : il entend un drôle de *bruit* sous la ville, il prévient ses chefs, la police descend jeter un œil. Dans notre version imaginaire, le casse du siècle se termine avant même d'avoir commencé, et devient juste une petite ligne dans le journal local."
+
   - id: whatif-rain-2
     background: { type: bank }
     bixStart: [380, 820]
@@ -203,6 +227,21 @@ scenes:
       - { at: 0, action: present }
       - { at: "@normal", action: laugh }
     narration: "Le lundi matin, le directeur ouvre la salle des coffres, et tout est *normal*. Personne n'aurait jamais entendu parler du casse du siècle. Parfois, l'histoire tient à une simple météo."
+
+  - id: whatif-window
+    chapter: "Et si… la fenêtre était restée fermée ?"
+    transition: pop
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1250, y: 820, w: 520, h: 600, color: "#d9c7a8" }
+      - { type: gavel, x: 1250, y: 300, s: 0.8, hitAt: "@procès", label: "PROCÈS" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@procès", action: point }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si ce jour-là, la fenêtre du juge avait été fermée à clé ? Dans notre version imaginaire, l'instigateur reste en prison, il y a un vrai *procès*, et peut-être des réponses : qui a creusé, où est parti l'argent, ce qu'il y avait dans chaque coffre. Au lieu de ça, l'histoire s'est arrêtée net, sur un saut de sept mètres. Et une grande partie du mystère est restée en l'air avec lui."
 
   - id: whatif-loot
     chapter: "Et si le butin réapparaissait ?"

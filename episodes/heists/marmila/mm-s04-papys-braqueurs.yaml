@@ -1,0 +1,72 @@
+# Braquage de Kim Kardashian, Paris, nuit du 2 au 3 octobre 2016. Huit condamnés, deux acquittés (cour d'assises de Paris, 23 mai 2025).
+id: mm-s04-papys-braqueurs
+format: short
+channel: marmila
+language: fr
+title: "Le braquage à 9 millions… jugé 9 ans plus tard : les « papys braqueurs » 👴💍"
+hook: "LES PAPYS BRAQUEURS"
+question: "La peine était juste, selon toi ?"
+description: |
+  Paris, Fashion Week 2016 : la star américaine Kim Kardashian est braquée dans sa résidence. Le butin : environ 9 millions d'euros de bijoux. Le procès n'a lieu qu'en 2025… et les accusés ont presque tous dépassé 60 ans.
+hashtags: ["#casse", "#paris", "#proces", "#faitdivers", "#etsi"]
+tags: [braquage kim kardashian, papys braqueurs, procès 2025, paris fashion week 2016, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2016 }
+scenes:
+  - id: open
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1200, y: 520, s: 1.0, hitAt: "@papys", label: "COUPABLES" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ils ont volé neuf millions d'euros de bijoux. Au procès, la presse les surnomme les *papys* braqueurs."
+  - id: night
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1200, y: 820, w: 520, h: 560, color: "#d9c7a8" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Octobre 2016", icon: calendar }
+    narration: "Paris, pendant la *Fashion* Week de 2016. En pleine nuit, des hommes armés entrent dans la résidence où dort Kim Kardashian."
+  - id: jewels
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1200, y: 460, s: 0.9, float: true }
+      - { type: badge, x: 1550, y: 330, r: 100, text: "≈ 9 M€", sub: "DE BIJOUX", color: "#ffd447", at: "@bijoux" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Ils la menacent, l'attachent, et repartent avec ses *bijoux*. Elle dira plus tard que ce fut l'expérience la plus terrifiante de sa vie."
+  - id: trial
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, s: 0.8, from: 2016, to: 2025, at: 0.2, dur: 2, label: "PROCÈS" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Le procès n'a lieu qu'en *2025*. Les accusés ont presque tous plus de soixante ans."
+  - id: verdict
+    transition: pop
+    background: { type: city, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1200, y: 480, s: 1.0, hitAt: "@huit", label: "8 COUPABLES" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Verdict : *huit* coupables, deux acquittés. Mais des peines en partie avec sursis, et personne ne retourne en prison."
+sources:
+  - "Euronews — Braquage de Kim Kardashian : les « papys braqueurs » reconnus coupables (24 mai 2025) : https://fr.euronews.com/2025/05/24/braquage-de-kim-kardashian-a-paris-les-papys-voleurs-reconnus-coupables"
+  - "Europe 1 / AFP — Procès Kardashian : les peines sont définitives (juin 2025) : https://www.europe1.fr/node/756728"
+  - "NPR — 'Grandpa robbers' guilty: 8 convicted in Kim Kardashian Paris heist trial : https://npr.org/2025/05/23/nx-s1-5408561/kim-kardashian-robbery-trial-verdict-paris"
+  - "CBS News — 8 found guilty, 2 acquitted (déclaration de Kim Kardashian) : https://www.cbsnews.com/news/verdict-expected-in-kim-kardashian-jewelry-heist-trial-in-paris"

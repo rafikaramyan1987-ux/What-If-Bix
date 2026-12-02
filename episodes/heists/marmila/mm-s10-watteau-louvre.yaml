@@ -1,0 +1,73 @@
+# Vol de « L'Indifférent » de Watteau, Louvre, juin 1939 ; l'auteur se présente lui-même au palais de justice en août 1939. Pas de nom.
+id: mm-s10-watteau-louvre
+format: short
+channel: marmila
+language: fr
+title: "Il vole un tableau au Louvre… puis le rapporte lui-même aux journalistes 🖼️"
+hook: "IL A VOLÉ… PUIS IL L'A RENDU"
+question: "Pourquoi il l'a rendu, à ton avis ?"
+description: |
+  Juin 1939 : en plein jour, un petit tableau de Watteau disparaît du Louvre. Deux mois plus tard, un jeune homme entre au palais de justice avec un paquet sous le bras.
+hashtags: ["#casse", "#louvre", "#watteau", "#histoire", "#etsi"]
+tags: [l'indifférent watteau, vol louvre 1939, vol de tableau, casses célèbres, histoire de l'art, marmila]
+character: bix2
+music: { style: curious, seed: 1939 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 200, h: 260, art: portrait }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Il a volé un tableau au Louvre. Puis il l'a *rendu* lui-même, devant la presse."
+  - id: june
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 200, h: 260, art: portrait, stolenAt: "@jour" }
+      - { type: crowd, x: 1250, y: 900, w: 900, count: 10, rows: 2, s: 0.4, seed: 231 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Louvre, juin 1939", icon: calendar }
+    narration: "Juin 1939. « L'Indifférent », un petit tableau d'Antoine Watteau, disparaît en plein *jour*, dans une salle pleine de visiteurs. Le gardien n'a rien vu."
+  - id: panic
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: newspaper, x: 1250, y: 430, s: 0.7, name: "PARIS-SOIR", headline: "ENCORE\nUN VOL !", date: "1939" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Après la Joconde en 1911, c'est un nouveau choc pour le *Louvre*. La presse demande comment protéger les chefs-d'œuvre."
+  - id: courts
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 233, actions: [{ at: 0, action: present }] }
+      - { type: painting, x: 1550, y: 450, w: 160, h: 210, art: portrait, s: 0.8, at: "@paquet" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "En août, un jeune peintre de vingt-quatre ans entre au palais de justice, appelle les journalistes, et sort le tableau de son *paquet*."
+  - id: today
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: vase, label: "SOUS VERRE" }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "Il est arrêté sur place. Et aujourd'hui, au Louvre, « L'Indifférent » est exposé sous *verre*, aussi protégé que la Joconde."
+sources:
+  - "Musée du Louvre — Le diabolo de L'Indifférent (volé en 1939 en plein jour ; aujourd'hui sous verre) : https://www.louvre.fr/en/explore/visitor-trails/my-louvre-by-antoine-compagnon/the-diabolo-of-l-indifferent"
+  - "Papers Past (New Zealand Herald, 22 août 1939) — Stolen painting : https://paperspast.natlib.govt.nz/newspapers/NZH19390822.2.91"
+  - "Papers Past (Wairarapa Times-Age, 2 août 1939) — Stolen Watteau, protection of masterpieces : https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19390802.2.129"
+  - "Paris History podcast — The Louvre and the stolen Watteau (11 juin 1939, 24 ans, arrêté sur place) : https://claudinehemingway.squarespace.com/paris-history-avec-a-hemingway-podcast-1/2024/6/23/episode-20-the-muse-du-louvre-and-the-stolen-watteau"

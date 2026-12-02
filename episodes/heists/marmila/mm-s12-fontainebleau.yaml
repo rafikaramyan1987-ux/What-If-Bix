@@ -1,0 +1,74 @@
+# Vol au musée chinois du château de Fontainebleau, 1er mars 2015. Aucun nom.
+id: mm-s12-fontainebleau
+format: short
+channel: marmila
+language: fr
+title: "15 trésors volés dans un château en 7 minutes 👑"
+hook: "7 MINUTES, 15 TRÉSORS"
+question: "Tu crois que c'était une commande ?"
+description: |
+  Fontainebleau, mars 2015, avant l'aube : des voleurs entrent dans le musée chinois de l'impératrice Eugénie et repartent avec une quinzaine d'objets « inestimables ». Sept minutes, montre en main.
+hashtags: ["#casse", "#fontainebleau", "#chateau", "#histoire", "#etsi"]
+tags: [vol fontainebleau 2015, musée chinois impératrice eugénie, couronne du roi de siam, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2015 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night, wall: "#7a2f2f" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 420, r: 140, text: "7 MIN", sub: "15 OBJETS", color: "#ff4d5e" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Sept *minutes*. C'est le temps qu'il a fallu pour vider une salle entière d'un château."
+  - id: museum
+    transition: whip
+    background: { type: museum, wall: "#7a2f2f" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1050, y: 820, item: crown }
+      - { type: vitrine, x: 1450, y: 820, item: vase }
+    bix:
+      - { at: 0, action: present }
+    narration: "Au château de Fontainebleau, l'impératrice Eugénie, épouse de Napoléon III, avait créé en 1863 un musée *chinois*."
+  - id: crown
+    transition: whip
+    background: { type: museum, wall: "#7a2f2f" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: crown, label: "SIAM, 1861" }
+    bix:
+      - { at: 0, action: think }
+    narration: "On y trouve des trésors venus de Chine et du Siam, comme une couronne offerte à l'empereur par les ambassadeurs du *Siam*."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night, wall: "#7a2f2f" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1050, y: 820, item: crown, emptyAt: "@quinzaine" }
+      - { type: vitrine, x: 1450, y: 820, item: vase, emptyAt: "@quinzaine+0.3" }
+      - { type: cctv, x: 1750, y: 140, facing: -1 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "1er mars 2015", icon: calendar }
+    narration: "Un dimanche de mars 2015, avant l'aube, des voleurs entrent dans l'une des salles les mieux protégées et emportent une *quinzaine* d'objets."
+  - id: pros
+    transition: pop
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Pour le directeur du château, ils savaient exactement ce qu'ils cherchaient. Des objets « *inestimables* », que personne ne peut vendre au grand jour."
+sources:
+  - "Reuters via Yahoo — Rare objects stolen from Fontainebleau palace's Chinese museum (sept minutes, couronne du roi de Siam) : https://ca.news.yahoo.com/rare-objects-stolen-fontainebleau-palaces-chinese-museum-164850053.html"
+  - "ABC7 / AP — le cambriolage avant l'aube a duré moins de sept minutes ; musée créé par l'impératrice Eugénie en 1863 : https://abc7news.com/news/541012/"
+  - "China Daily / agences — déclaration de Jean-François Hébert, directeur du château : https://covid-19.chinadaily.com.cn/usa/culture/2015-03/03/content_19709068.htm"
+  - "Euronews — Rare works of art stolen from Fontainebleau Castle museum : https://www.euronews.com/2015/03/02/rare-works-of-art-stolen-from-fontainebleau-castle-museum"

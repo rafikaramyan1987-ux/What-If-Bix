@@ -1,0 +1,262 @@
+# What If Bix — Heists season, long video 4: Hatton Garden safe deposit burglary, Easter 2015.
+# All named people were convicted (Woolwich Crown Court 2016; Michael Seed 2019).
+# Entry described only at headline level (lift shaft, wall drilled) as widely reported; no method detail.
+id: wb-l04-hatton-garden
+format: long
+channel: whatifbix
+language: en
+title: "The Grandpa Gang: Pensioners Who Pulled Off England's Biggest Burglary"
+description: |
+  Easter weekend 2015, London's jewellery quarter. A gang of mostly retired career criminals, some in their sixties and seventies, breaks into the Hatton Garden Safe Deposit vault and empties 73 boxes. Up to £14 million in gold, diamonds and jewellery.
+  Bix follows the "grandpa gang": the failed first night, the boasting in a pub, the hidden microphones, the mystery man called "Basil" who stayed free for years… and asks what if they had simply stayed quiet.
+hashtags: ["#heist", "#london", "#truecrime", "#hattongarden", "#whatif"]
+tags: [hatton garden heist, grandpa gang, biggest burglary england, hatton garden safe deposit, basil, famous heists, true crime, what if bix]
+pinnedQuestion: "Which was the gang's biggest mistake: the bragging, the cars, or the old phones?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2015 }
+introAfter: cold-open
+outro:
+  narration: "Decades of experience, one Easter weekend, and a gang that couldn't stop talking. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: vaultroom }
+
+scenes:
+  - id: cold-open
+    chapter: "Easter weekend"
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 8, rows: 4, openAt: "@opened", openCount: 22 }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@opened", action: shock }
+    chips:
+      - { at: 0.3, label: "London, Easter 2015", icon: calendar }
+    narration: "London, Easter 2015. When the staff of a safe deposit company come back after the long holiday weekend, they find their vault broken into, and seventy-three boxes *opened*."
+
+  - id: grandpas
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 800, count: 6, rows: 1, s: 0.55, seed: 201 }
+      - { type: badge, x: 1650, y: 330, r: 120, text: "60–77", sub: "YEARS OLD", color: "#ffd447", at: "@grandpa" }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@grandpa", action: laugh }
+    narration: "Valuables worth up to fourteen million pounds are gone. And when the police finally catch the gang, the newspapers can hardly believe it. Several of the burglars are pensioners. The press names them the *grandpa* gang."
+
+  # ------------------------------------------------------------------ hatton garden
+  - id: district
+    chapter: "London's jewellery quarter"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 450, s: 0.6, float: true }
+      - { type: gem, x: 1500, y: 420, s: 0.5, color: "#ffd447", float: true }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@jewellers", action: point }
+    narration: "Hatton Garden is London's jewellery quarter: a street full of diamond dealers, gold traders and *jewellers*. Many of them don't keep their stock in their own shops overnight. They rent a box in a secure vault nearby."
+
+  - id: vault
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1300, y: 470, s: 0.9, label: "THE VAULT" }
+      - { type: badge, x: 1700, y: 760, r: 90, text: "996", sub: "BOXES", color: "#2f8cff", at: "@boxes" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Under one of the buildings, Hatton Garden Safe Deposit had a basement vault with almost a thousand deposit *boxes*. About five hundred were rented, mostly by local jewellers. To them, it was the safest place on the street."
+
+  - id: team
+    chapter: "The old team"
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 800, count: 6, rows: 1, s: 0.55, seed: 201 }
+      - { type: calendar, x: 1650, y: 330, s: 0.8, from: 2012, to: 2015, at: 0.4, dur: 2, label: "PLANNING" }
+    bix:
+      - { at: 0, action: think }
+    narration: "The gang was made of men who had spent their whole lives in crime, plus a few younger helpers. Police later said the plan had taken around three years to prepare. One last big job, before retirement. And they chose the perfect moment: a four-day Easter weekend, when the building would be closed and the street almost empty."
+
+  # ------------------------------------------------------------------ the break-in
+  - id: night-one
+    chapter: "Night one: failure"
+    transition: iris
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: crack, x: 1250, y: 600, w: 300, at: 0.4 }
+      - { type: icon, icon: cross, x: 1250, y: 330, s: 1.1, at: "@failed" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@failed", action: facepalm }
+    chips:
+      - { at: 0.3, label: "Thursday night", icon: clock }
+    narration: "On the Thursday night before Easter, the gang gets inside the building and breaks through the vault wall. But behind it stands a heavy metal cabinet, bolted to the floor and ceiling. Their equipment *failed*. They had to go home empty-handed."
+
+  - id: night-two
+    chapter: "Night two"
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 8, rows: 4, openAt: "@opened", openCount: 22 }
+      - { type: clock, x: 1700, y: 760, r: 90, time: "21:00", speed: 3 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Most gangs would have given up. These men came back the next night with new equipment, got into the vault, and spent hours there. Box after box was *opened*: gold, diamonds, sapphires, cash."
+
+  - id: basil
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 205, color: "#1b1e33", actions: [{ at: 0, action: walk }] }
+      - { type: icon, icon: question, x: 1300, y: 330, s: 1.1, at: "@Basil" }
+    bix:
+      - { at: 0, action: think }
+    narration: "And one member of the team was a mystery, even to investigators. A man who, the court later heard, was responsible for getting the team into the building and past its alarms. The others called him *Basil*. On camera, he walks away with a big bag over his shoulder… and disappears. For years, nobody could put a name to that face."
+
+  # ------------------------------------------------------------------ the mistakes
+  - id: mistakes
+    chapter: "The mistakes"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1700, y: 140, facing: -1 }
+      - { type: vehicle, kind: car, from: [800, 870], to: [1700, 870], at: 0.4, dur: 3, s: 0.9 }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@car", action: point }
+    narration: "But the grandpa gang was old-fashioned in a world that had changed. Detectives went through hours of camera footage from the street. They spotted a white van, and then a very distinctive *car* belonging to one of the gang. That car led them straight to the men. From then on, detectives didn't rush. They watched, listened and waited, to catch the whole gang at once."
+
+  - id: pub
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 520, h: 420, color: "#8a5a2a" }
+      - { type: icon, icon: warning, x: 1300, y: 300, s: 1.0, at: "@bragged" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Then came the classic mistake. Police hid microphones in their cars and listened. The men met in a pub, and they *bragged*. They talked about the job, the loot, and how clever they had been. Police said some of them even boasted in old Cockney slang."
+
+  - id: arrests
+    chapter: "The arrests"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.3 }
+      - { type: newspaper, x: 1300, y: 300, s: 0.45, name: "THE DAILY BIX", headline: "GRANDPA\nGANG CAUGHT", date: "2015" }
+    bix:
+      - { at: 0, action: point }
+    narration: "In May 2015, about six weeks after the burglary, police raided the gang's homes on the same morning. Most of the gang were arrested, and several pleaded guilty. It was over for the grandpas *fast*. Their perfect retirement plan lasted about as long as a summer holiday."
+
+  - id: sentences
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@seven", label: "UP TO 7 YEARS" }
+    bix:
+      - { at: 0, action: present }
+    narration: "In 2016, the men were sentenced. Several got *seven* years in prison. For men in their sixties and seventies, that was a heavy sentence. The judge noted that, whether or not it really was the biggest burglary in English legal history, it had been planned and carried out with great care."
+
+  - id: basil-caught
+    chapter: "Basil"
+    transition: whip
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, from: 2015, to: 2019, at: 0.3, dur: 2, label: "BASIL" }
+      - { type: gavel, x: 1650, y: 620, s: 0.7, hitAt: "@ten", label: "10 YEARS" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@ten", action: point }
+    narration: "And Basil? For three years, he lived quietly only a couple of miles away. In 2018, police finally raided his flat and found gold, gems and jewellery in his bedroom. He was Michael Seed, an alarm specialist. In 2019 he was convicted and jailed for *ten* years."
+
+  - id: payback
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "≈ £6M", sub: "PAY BACK", color: "#3fcf6e", at: "@pay" }
+    bix:
+      - { at: 0, action: point }
+    narration: "And the courts didn't stop at prison. In later hearings, gang members were ordered to *pay* back millions of pounds, or spend extra years behind bars if they didn't. Basil alone was ordered to repay nearly six million."
+
+  - id: loot
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "But much of the treasure is still *missing*. When the men were sentenced, reports said around two-thirds of the stolen valuables had never been recovered. For the jewellers who lost their stock and savings, this was never a funny story."
+
+  - id: victims
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1150, y: 820, s: 0.85, facing: -1, seed: 207, actions: [{ at: 0, action: facepalm }] }
+      - { type: pal, x: 1450, y: 820, s: 0.85, facing: -1, seed: 208, actions: [{ at: 0, action: scared }] }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@savings", action: think }
+    narration: "Remember who rented those boxes. Small jewellers, family businesses, people storing heirlooms. At the trial of the last gang member, the prosecution said that for many victims, those boxes held their life *savings*. Behind the funny nickname, real people lost everything."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-quiet
+    chapter: "What if they had stayed quiet?"
+    transition: pop
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 520, h: 420, color: "#8a5a2a" }
+      - { type: icon, icon: question, x: 1300, y: 300, s: 1.0, at: "@silence" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "So, what if the gang had simply kept their mouths shut? In our imaginary version, the cameras still spot the car, but without the recordings, police have a much harder time proving who did what. Of all the tools they used that weekend, the one they forgot was *silence*."
+
+  - id: whatif-young
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1150, y: 470, s: 0.9, screen: map }
+      - { type: cctv, x: 1650, y: 200, facing: -1 }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if they were young in 2015, instead of trained in the nineteen seventies? Funny thing: the modern world would have been even harder for them. Cameras on every street, phones that record where you've been, number plate readers. Their old-school skills worked inside the vault. It was the world *outside* that caught them."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["quiet beats clever", "crime doesn't retire"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Hatton Garden burglary inspired films and TV series, including a movie starring Michael Caine, and the grandpa gang became strangely famous. But the real ending was simple. Men who could open a vault couldn't open a new life. They spent their last years in prison, and the jewellers spent years trying to rebuild. Crime, it turns out, does not *retire*."
+
+thumbnail:
+  title: ["GRANDPA", "GANG"]
+  accent: 0
+  subtitle: "£14 MILLION BURGLARY"
+  background: { type: vaultroom }
+  props:
+    - { type: safeboxes, x: 1250, y: 430, cols: 6, rows: 4, openAt: 0, openCount: 14 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Judiciary of England and Wales — R v Collins and others, sentencing remarks (2016): https://www.judiciary.uk/wp-content/uploads/2016/03/r-v-collinsothers.pdf"
+  - "IBTimes UK — Hatton Garden raiders sentenced (ages 49 to 77, 73 boxes, three years of planning): https://www.ibtimes.co.uk/hatton-garden-raiders-sentenced-34-years-14m-jewellery-heist-1548522"
+  - "NPR — Seven British men guilty of massive Easter gem heist (boasting in Cockney rhyming slang): https://www.npr.org/sections/thetwo-way/2016/01/14/463081162/seven-british-men-guilty-of-massive-easter-gem-heist"
+  - "The Scotsman / PA — Five of the gang jailed; two-thirds unrecovered: https://www.scotsman.com/news/uk-news/five-hatton-garden-safety-deposit-raid-gang-jailed-1480928"
+  - "Westminster Extra — Ten years for 'Basil' (2019): https://www.westminsterextra.co.uk/article/ten-years-for-the-last-of-the-hatton-garden-gang"
+  - "Reuters via Investing.com — 'Basil' the alarm specialist jailed: https://uk.investing.com/news/commodities-news/basil-the-alarm-specialist-convicted-over-huge-uk-diamond-heist-1468430"

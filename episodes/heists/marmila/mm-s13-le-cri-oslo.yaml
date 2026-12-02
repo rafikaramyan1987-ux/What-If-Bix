@@ -1,0 +1,73 @@
+# Vol du « Cri » et de « La Madone », musée Munch, Oslo, 22 août 2004. Retrouvés le 31 août 2006 ; condamnations à Oslo.
+id: mm-s13-le-cri-oslo
+format: short
+channel: marmila
+language: fr
+title: "Ils ont volé « Le Cri » en plein jour, devant les touristes 😱"
+hook: "ILS ONT VOLÉ LE CRI"
+question: "Tu aurais osé prendre une photo ?"
+description: |
+  Oslo, un dimanche d'août 2004 : deux hommes armés entrent au musée Munch et arrachent du mur « Le Cri » et « La Madone » devant des visiteurs terrifiés. On a craint qu'ils soient détruits.
+hashtags: ["#casse", "#lecri", "#munch", "#art", "#etsi"]
+tags: [vol le cri munch 2004, musée munch oslo, la madone, vol de tableaux, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2004 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#c95b4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 220, h: 280, art: abstract, stolenAt: "@jour" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ils ont volé « Le Cri », l'un des tableaux les plus célèbres du monde. En plein *jour*."
+  - id: sunday
+    transition: whip
+    background: { type: museum, wall: "#c95b4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: crowd, x: 1250, y: 900, w: 900, count: 10, rows: 2, s: 0.4, seed: 251, panicAt: "@sol" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Oslo, 22 août 2004", icon: calendar }
+    narration: "Oslo, musée Munch, un dimanche matin. Deux hommes masqués et armés entrent. Les touristes doivent se coucher au *sol*."
+  - id: two
+    transition: whip
+    background: { type: museum, wall: "#c95b4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1000, y: 400, w: 200, h: 260, art: abstract, stolenAt: "@Madone" }
+      - { type: painting, x: 1450, y: 400, w: 200, h: 260, art: portrait, stolenAt: "@Madone+0.3" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Ils arrachent du mur « Le Cri » et « La *Madone* », puis s'enfuient dans une voiture qui les attend."
+  - id: fear
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, s: 0.8, from: 2004, to: 2006, at: 0.2, dur: 2, label: "DISPARUS" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Pendant deux ans, rien. Des rumeurs disent même que les tableaux ont été *brûlés* pour effacer les preuves."
+  - id: found
+    transition: pop
+    background: { type: museum, wall: "#c95b4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 220, h: 280, art: abstract }
+      - { type: confetti, at: "@retrouvés", dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Le 31 août 2006, la police norvégienne les a *retrouvés*, abîmés mais sauvables. Plusieurs hommes ont été condamnés pour le vol."
+sources:
+  - "La Libre Belgique — Le « Cri » de Munch de retour à Oslo (22 août 2004, hommes armés et masqués) : https://www.lalibre.be/culture/arts/2008/05/23/le-cri-de-munch-de-retour-a-oslo-44X24C2GTJG2VLSZAOSUH7W7V4/"
+  - "Euronews — Culture Re-View: The Scream is stolen in broad daylight (rumeurs de tableaux brûlés, retrouvés le 31 août 2006) : https://www.euronews.com/2023/08/22/culture-re-view-edvard-munch-the-scream-is-stolen-in-broad-daylight"
+  - "Al Jazeera — Three found guilty over Scream theft (2006) : https://www.aljazeera.com/news/2006/5/2/three-found-guilty-over-scream-theft"
+  - "Deseret News / AP — Norwegian police recover Munch masterpieces (31 août 2006) : https://www.deseret.com/2006/8/31/19971650/norwegian-police-recover-munch-masterpieces-the-scream-and-madonna"

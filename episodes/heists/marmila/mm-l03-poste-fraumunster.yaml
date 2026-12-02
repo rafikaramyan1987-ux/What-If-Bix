@@ -1,0 +1,252 @@
+# MarMila — Casses célèbres, vidéo longue 3 : le braquage de la poste du Fraumünster, Zurich, 1er septembre 1997.
+# Tous les auteurs ont avoué et ont été condamnés (La Poste suisse ; Blick : peines de 2 à 6 ans et demi en 2000).
+# Aucun nom n'est cité ; armes mentionnées sans détail.
+id: mm-l03-poste-fraumunster
+format: long
+channel: marmila
+language: fr
+title: "53 millions volés en 4 minutes à Zurich… et 2 caisses oubliées car le coffre était trop petit"
+description: |
+  Zurich, 1er septembre 1997, 10 h 30. Dans la cour de la poste du Fraumünster, plus de 70 millions de francs attendent d'être emmenés à la Banque nationale. Une camionnette arrive. Quatre minutes plus tard, 53 millions ont disparu. Le plus gros braquage de l'histoire suisse.
+  Bix raconte un casse « record »… mené par une bande d'amateurs, les tasses d'espresso qui les ont trahis, les arrestations jusqu'à Miami… puis imagine : et si la camionnette avait été plus grande ?
+hashtags: ["#casse", "#zurich", "#suisse", "#histoirevraie", "#etsi"]
+tags: [braquage fraumünster 1997, poste zurich 53 millions, plus gros braquage suisse, posträuber, casses célèbres, histoire vraie, marmila, et si]
+pinnedQuestion: "Tu aurais deviné que c'étaient des amateurs ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1997 }
+introAfter: cold-open
+outro:
+  narration: "Quatre minutes, cinquante-trois millions, et des années de prison. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: city, mood: day }
+
+scenes:
+  - id: cold-open
+    chapter: "10 h 30"
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 620, h: 520, color: "#d9c7a8" }
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 3 }
+      - { type: clock, x: 1720, y: 300, r: 100, time: "10:30" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@millions", action: shock }
+    chips:
+      - { at: 0.3, label: "Zurich, 1er septembre 1997", icon: calendar }
+    narration: "Zurich, un lundi matin, dix heures et demie. Dans la cour de la poste du Fraumünster, des caisses attendent d'être chargées. À l'intérieur : plus de soixante-dix *millions* de francs, en route pour la Banque nationale."
+
+  - id: four-minutes
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1300, y: 820, s: 0.9, facing: -1, label: "TELECOM", from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.5 }
+      - { type: badge, x: 1700, y: 330, r: 110, text: "4 MIN", sub: "CHRONO", color: "#ff4d5e", at: "@minutes" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@millions", action: shock }
+    narration: "Une camionnette entre dans la cour. Des hommes en sortent. Quatre *minutes* plus tard, elle repart avec cinquante-trois *millions* de francs. C'est le plus gros braquage de l'histoire de la Suisse."
+
+  # ------------------------------------------------------------------ le plan
+  - id: insider
+    chapter: "L'information"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 131, color: "#ffd447", actions: [{ at: 0, action: present }] }
+      - { type: icon, icon: warning, x: 1300, y: 330, s: 1.0, at: "@intérimaire" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Comment savaient-ils que l'argent serait là, ce jour-là, à cette heure-là ? Ce n'était pas écrit sur la porte. Grâce à un complice : un employé *intérimaire* de la Poste, qui leur a parlé des transports d'argent. Encore une fois, le point faible n'était pas une serrure, mais une information."
+
+  - id: van
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1300, y: 820, s: 0.9, facing: -1, label: "TELECOM" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@camionnette", action: point }
+    narration: "Pour entrer sans attirer l'attention, la bande utilise une *camionnette* volée, maquillée en véhicule de service de Telecom, la compagnie de téléphone de l'époque. Dans une cour de poste, une camionnette de plus, personne ne la remarque. Les gens voient ce qu'ils s'attendent à voir, et c'est exactement sur ça que comptait la bande."
+
+  - id: gang
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 880, w: 700, count: 5, rows: 1, s: 0.55, seed: 133 }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@amateurs", action: shrug }
+    narration: "Et qui sont ces braqueurs ? Pas des génies du crime, mais cinq jeunes hommes, des *amateurs*. Certains avaient des dettes, d'autres rêvaient d'argent facile. Aucun n'imaginait voler une somme pareille. Et c'est justement ce qui va les perdre : ils ne savent pas du tout comment cacher autant d'argent."
+
+  # ------------------------------------------------------------------ le braquage
+  - id: robbery
+    chapter: "Quatre minutes"
+    transition: iris
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1150, y: 820, kind: bag, count: 3 }
+      - { type: armoredtruck, x: 1550, y: 820, s: 0.8, facing: -1, label: "TELECOM" }
+      - { type: clock, x: 1720, y: 300, r: 90, time: "10:30", speed: 0.02 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Les hommes sont armés. Les employés de la cour n'ont pas le choix. Les braqueurs chargent les caisses de billets dans la camionnette, le plus vite possible. Personne n'est blessé. Et en quatre minutes, *c'est* fini. Le temps de lire cette phrase deux ou trois fois."
+
+  - id: two-boxes
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1200, y: 820, kind: bag, count: 2, label: "OUBLIÉES" }
+      - { type: armoredtruck, x: 1650, y: 820, s: 0.8, facing: -1, label: "TELECOM", from: [1650, 820], to: [2500, 820], moveAt: "@repart", dur: 1.5 }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@petit", action: laugh }
+    narration: "Mais il y a un détail incroyable. Le coffre de la camionnette est trop *petit*. Les braqueurs doivent laisser deux caisses derrière eux, environ dix-sept millions de francs, posées dans la cour. Puis la camionnette *repart*."
+
+  - id: garage
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, count: 4, fly: true, at: 0.2 }
+      - { type: icon, icon: question, x: 1650, y: 400, s: 1.0, at: "@faire" }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@faire", action: think }
+    narration: "Dans un garage de Zurich, les braqueurs comptent le butin et se le partagent à toute vitesse. Ils ont voulu voler un peu d'argent pour régler leurs problèmes. Ils se retrouvent avec des dizaines de millions, et une question énorme : qu'est-ce qu'on va en *faire* ?"
+
+  - id: public
+    chapter: "La Suisse rit"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "ZÜRI-NEWS", headline: "53 MILLIONS\nEN 4 MINUTES", date: "SEPTEMBRE 1997" }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "Dans le pays, la réaction est surprenante. Beaucoup de gens trouvent ça presque *drôle*. Un grand journal zurichois écrit, en résumé, qu'enfin, il y a un crime que tout le monde peut comprendre. Même un ancien braqueur célèbre du train postal anglais félicite la bande… en disant qu'il aurait pris un plus grand véhicule."
+
+  - id: ad
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: car, from: [800, 870], to: [1700, 870], at: 0.3, dur: 2.5, s: 1.0 }
+      - { type: board, x: 1300, y: 260, w: 760, h: 200, size: 42, step: 0.6, at: "@publicité", lines: ["« Nos voitures sont assez grandes… »"] }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "Un constructeur automobile en profite même pour faire une *publicité* : ses voitures, elles, seraient assez grandes pour un braquage pareil. La Suisse entière se moque du coffre trop petit. Pendant quelques jours, les braqueurs deviennent presque des héros de comptoir. Mais pour la police, ce n'est pas une blague du tout."
+
+  # ------------------------------------------------------------------ l'enquête
+  - id: clues
+    chapter: "Les tasses d'espresso"
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: mug, x: 1150, y: 560, s: 2.4, float: true }
+      - { type: badge, x: 1600, y: 380, r: 100, text: "ADN", sub: "TROUVÉ", color: "#2f8cff", at: "@ADN" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@ADN", action: point }
+    narration: "Mais des amateurs laissent des traces. Avant le braquage, deux d'entre eux avaient bu un espresso dans un café du quartier. Le serveur se souvient d'eux, et il donne les tasses à la police, avec de l'*ADN* dessus. Un autre aurait même perdu une photo avec ses empreintes."
+
+  - id: arrests
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.3 }
+      - { type: routemap, x: 1300, y: 330, s: 0.5, at: 0.3, drawAt: 0.5, dur: 2.5, points: [[-0.7, 0.2], [0.0, 0.5], [0.7, -0.4]], labels: ["ZURICH", "ESPAGNE", "MIAMI"] }
+    bix:
+      - { at: 0, action: point }
+    narration: "Une dizaine de jours après le casse, l'enquête bascule. Les suspects sont arrêtés un par un : l'un en Espagne, quelques semaines plus tard, et le dernier jusqu'à *Miami*, en 1998. Partir à l'autre bout du monde n'a servi à rien : le dossier les attendait partout."
+
+  - id: verdict
+    chapter: "Le prix à payer"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@avouent", label: "COUPABLES" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Tous *avouent*. En l'an 2000, ils sont condamnés à des peines de prison allant d'environ deux à six ans et demi. Pour certains, la vie d'après sera difficile : un casier judiciaire, et une étiquette de « braqueur de la poste » qui ne s'efface jamais."
+
+  - id: post
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1300, y: 470, s: 0.85 }
+      - { type: icon, icon: check, x: 1700, y: 330, s: 1.0, at: "@sécurité" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Et la Poste suisse ? Elle tire la leçon. Elle renforce et professionnalise toute sa *sécurité*, et confie les transports les plus risqués à des spécialistes. Plus jamais soixante-dix millions de francs ne devaient attendre tranquillement dans une cour, à la vue de tous. Le braquage du siècle a, d'une certaine façon, rendu tout le système plus sûr."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-van
+    chapter: "Et si la camionnette avait été plus grande ?"
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1300, y: 820, s: 1.15, facing: -1, label: "XXL" }
+      - { type: badge, x: 1700, y: 330, r: 100, text: "70 M", sub: "?", color: "#ffd447", at: "@soixante-dix" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Alors, imaginons. Et si la camionnette avait été plus grande ? Dans notre version imaginaire, les braqueurs prennent les *soixante-dix* millions. Plus d'argent… mais aussi plus de poids, plus de temps passé dans la cour, et encore plus d'enquêteurs aux trousses. Plus le butin est gros, plus il est dur à cacher."
+
+  - id: whatif-coffee
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: mug, x: 1300, y: 560, s: 2.2 }
+      - { type: icon, icon: cross, x: 1650, y: 420, s: 1.0, at: "@café" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si, ce matin-là, ils n'avaient pas pris de *café* ? Pas de tasses, pas d'ADN. L'enquête aurait sûrement trouvé d'autres pistes, car ils ont fait beaucoup d'erreurs. Mais une chose est sûre : un simple espresso a coûté très cher à cette bande."
+
+  - id: whatif-today
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1750, y: 140, facing: -1 }
+      - { type: phone, x: 1300, y: 470, s: 1.0, screen: map, at: "@téléphones" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si la même bande tentait le coup aujourd'hui ? Dans notre version imaginaire, les caméras filment la plaque de la camionnette, les *téléphones* des suspects laissent des traces partout, et l'argent liquide circule beaucoup moins qu'avant. La bande serait sans doute arrêtée avant même d'avoir fini de compter les billets."
+
+  - id: lesson
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["le crime parfait", "n'existe pas"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le casse du Fraumünster est resté une légende suisse, au point d'avoir inspiré un docu-fiction de la télévision suisse en 2020. Mais derrière la blague du coffre trop petit, il y a une vraie leçon : on peut voler des millions en quatre minutes… et passer des *années* à le payer."
+
+thumbnail:
+  title: ["53 MILLIONS", "EN 4 MINUTES"]
+  accent: 0
+  subtitle: "LE COFFRE ÉTAIT TROP PETIT"
+  background: { type: city, mood: day }
+  props:
+    - { type: armoredtruck, x: 1250, y: 820, s: 1.2, facing: -1, label: "TELECOM" }
+    - { type: cash, x: 850, y: 820, kind: bag, count: 2 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "La Poste suisse — 1997, le braquage de la poste du Fraumünster (5 hommes, 4 minutes, 53 millions, 2 caisses laissées, dernier arrêté à Miami en 1998) : https://www2.post.ch/en/about-us/profile/the-history-of-swiss-post/1997-the-fraumuenster-post-office-robbery"
+  - "Swissinfo — The Great Swiss Post heist of 1997 (réaction du public, Tages-Anzeiger) : https://www.swissinfo.ch/eng/historic-holdup_the-great-swiss-post-heist-of-1997/43484034"
+  - "Swissinfo — Vor zwanzig Jahren: Das grosse Ding (17 millions laissés, information interne) : https://www.swissinfo.ch/ger/vor-zwanzig-jahren-_das-grosse-ding-teil-1/43480598"
+  - "Swissinfo (ES) — El robo del siglo (message de Ronnie Biggs) : https://www.swissinfo.ch/spa/economia/atraco-a-un-banco-en-z%c3%barich_-el-robo-del-siglo/43484216"
+  - "Swissinfo (RU) — tasses d'espresso et ADN, photo avec empreintes : https://www.swissinfo.ch/rus/%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%B8-%D0%BA%D1%80%D0%B8%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB_%D0%BE%D0%B3%D1%80%D0%B0%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2%D0%B5%D0%BA%D0%B0-%D0%B2-%D1%86%D1%8E%D1%80%D0%B8%D1%85%D0%B5/43480794"
+  - "Blick — Der Posträuber (publicité automobile ; peines de 2 à 6 ans et demi en 2000) : https://www.blick.ch/news/der-postraeuber-id140365.html"
+  - "SRF — Jahrhundertpostraub (arrestation en Espagne) : https://www.srf.ch/radio-srf-1/jahrhundertpostraub-andrea-pfalzgraf-ich-dachte-das-darf-ja-wohl-nicht-wahr-sein"

@@ -1,0 +1,74 @@
+# Vol de l'exposition Leviev, hôtel Carlton, Cannes, 28 juillet 2013. Non élucidé : aucun nom.
+id: mm-s05-carlton-cannes
+format: short
+channel: marmila
+language: fr
+title: "103 millions de bijoux volés par UN seul homme à Cannes 💎"
+hook: "UN HOMME, 103 MILLIONS"
+question: "Il est où, ce butin, à ton avis ?"
+description: |
+  Cannes, 28 juillet 2013, à l'heure du déjeuner : un homme seul, masqué, entre dans une exposition de diamants à l'hôtel Carlton. Il repart avec l'un des plus gros butins de bijoux jamais volés en France.
+hashtags: ["#casse", "#cannes", "#diamants", "#faitdivers", "#etsi"]
+tags: [vol carlton cannes 2013, exposition leviev, plus gros vol de bijoux, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2013 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1200, y: 820, s: 0.9, facing: -1, seed: 101, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: badge, x: 1550, y: 330, r: 110, text: "103 M€", sub: "DE BIJOUX", color: "#ffd447" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Un seul homme. Une seule mallette. Cent trois *millions* d'euros de bijoux."
+  - id: expo
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1000, y: 820, item: gem }
+      - { type: vitrine, x: 1400, y: 820, item: gem, color: "#ffd447" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Cannes, juillet 2013", icon: calendar }
+    narration: "Cannes, juillet 2013. À l'hôtel Carlton, un grand diamantaire présente une exposition de pièces *exceptionnelles*."
+  - id: noon
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1000, y: 820, item: gem, emptyAt: "@mallette" }
+      - { type: clock, x: 1550, y: 330, r: 100, time: "12:00" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "À midi, en plein jour, un homme masqué et armé surgit, attrape une *mallette* de bijoux et s'enfuit."
+  - id: value
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: bars, x: 1200, y: 760, w: 600, h: 360, values: [40, 103], labels: ["1re estimation", "au final"], display: ["40 M€", "103 M€"], at: 0.2 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "On parle d'abord de quarante millions. Puis le parquet annonce le vrai chiffre : cent trois *millions*."
+  - id: never
+    transition: pop
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1200, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Les assureurs offrent un million d'euros de récompense. Mais l'homme n'a jamais été *identifié* par la justice, et les bijoux restent introuvables."
+sources:
+  - "Capital FM / AFP — Cannes jewellery heist worth about $136 million (103 M€) : https://www.capitalfm.co.ke/news/2013/07/cannes-jewellery-heist-worth-about-136-million/"
+  - "DH Net / AFP — 40 millions d'euros de bijoux volés au Carlton de Cannes (première estimation) : https://www.dhnet.be/actu/monde/2013/07/28/40-millions-deuros-de-bijoux-voles-au-carlton-de-cannes-3BFADDOM4ZBC3JHMFUBAXM64T4/"
+  - "Rappler / AFP — Lloyd's offre jusqu'à un million d'euros de récompense : https://www.rappler.com/?p=35748"
+  - "Guinness World Records — Greatest robbery of jewels (28 juillet 2013) : https://www.guinnessworldrecords.com/world-records/65621-greatest-robbery-of-jewels"

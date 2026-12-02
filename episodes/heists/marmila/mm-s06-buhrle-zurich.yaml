@@ -1,0 +1,75 @@
+# Vol de la collection Bührle, Zurich, 10 février 2008. Auteurs arrêtés en Serbie (2012), tableaux tous restitués.
+id: mm-s06-buhrle-zurich
+format: short
+channel: marmila
+language: fr
+title: "Zurich : 4 chefs-d'œuvre volés… 2 retrouvés dans la voiture garée 🇨🇭"
+hook: "4 CHEFS-D'ŒUVRE VOLÉS À ZURICH"
+question: "Tu aurais vérifié la voiture ?"
+description: |
+  Zurich, février 2008 : trois hommes masqués entrent dans la collection Bührle et repartent avec un Cézanne, un Degas, un Monet et un Van Gogh. Quelques jours plus tard, deux tableaux réapparaissent… sur la banquette d'une voiture.
+hashtags: ["#casse", "#zurich", "#suisse", "#art", "#etsi"]
+tags: [vol collection bührle 2008, cézanne garçon au gilet rouge, zurich, vol de tableaux, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2008 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 950, y: 380, w: 200, h: 240, art: portrait, stolenAt: "@quatre" }
+      - { type: painting, x: 1350, y: 380, w: 240, h: 190, art: flowers, stolenAt: "@quatre+0.3" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "À Zurich, des voleurs ont pris *quatre* chefs-d'œuvre en quelques minutes."
+  - id: sunday
+    transition: whip
+    background: { type: museum, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 111, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 112, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "10 février 2008", icon: calendar }
+    narration: "Février 2008, juste avant la fermeture. Des hommes armés et *masqués* entrent dans la collection Bührle."
+  - id: list
+    transition: whip
+    background: { type: museum, mood: night, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: board, x: 1200, y: 260, w: 720, h: 330, size: 46, step: 0.6, at: 0.3, title: "VOLÉS", lines: ["Cézanne", "Degas", "Monet", "Van Gogh"] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Ils emportent un *Cézanne*, un Degas, un Monet et un Van Gogh. Le Cézanne, « Le Garçon au gilet rouge », vaut à lui seul environ cent millions de francs."
+  - id: car
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [1200, 860], to: [1201, 860], at: 0, dur: 0.1, s: 1.0 }
+      - { type: painting, x: 1200, y: 420, w: 220, h: 170, art: flowers, s: 0.8, at: "@voiture" }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "Quelques jours plus tard, le Monet et le Van Gogh sont retrouvés, laissés dans une *voiture* garée."
+  - id: serbia
+    transition: pop
+    background: { type: museum, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 220, h: 270, art: portrait }
+      - { type: confetti, at: "@retrouvé", dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Et le Cézanne ? Quatre ans d'enquête. En 2012, il est *retrouvé* en Serbie, avec l'arrestation des voleurs. Les quatre tableaux sont rentrés à Zurich."
+sources:
+  - "Ministère public du canton de Zurich — communiqué du 27 avril 2012 (les quatre tableaux restitués, auteurs arrêtés en Serbie) : https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2012/04/27042012.html"
+  - "Swissinfo / Keystone-ATS — Les quatre tableaux dérobés chez Bührle en 2008 ont été retrouvés : https://www.swissinfo.ch/fre/les-quatre-tableaux-d%c3%a9rob%c3%a9s-chez-buehrle-en-2008-ont-%c3%a9t%c3%a9-retrouv%c3%a9s/32566572"
+  - "Washington Times / AP — Police find stolen Cézanne painting in Serbia (12 avril 2012) : https://www.washingtontimes.com/news/2012/apr/12/police-find-stolen-cezanne-painting-in-serbia/"
+  - "Swissinfo — Stolen Degas recovered damaged : https://swissinfo.ch/eng/culture/stolen-degas-recovered-damaged/32566670"

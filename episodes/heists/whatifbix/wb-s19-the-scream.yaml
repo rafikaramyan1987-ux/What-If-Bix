@@ -1,0 +1,73 @@
+# The Scream stolen from the National Gallery, Oslo, 12 February 1994. Recovered 7 May 1994. No names.
+id: wb-s19-the-scream
+format: short
+channel: whatifbix
+language: en
+title: "They stole The Scream… and left a THANK-YOU note 😱"
+hook: "\"THANKS FOR THE POOR SECURITY\""
+question: "Would you have paid the ransom?"
+description: |
+  Oslo, 1994: on the opening day of the Winter Olympics, thieves steal Munch's The Scream in under a minute, and leave a cheeky note behind.
+hashtags: ["#heist", "#thescream", "#arttheft", "#truecrime", "#whatif"]
+tags: [the scream stolen 1994, munch theft, oslo national gallery, art heist, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1994 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 480, s: 0.9, art: portrait, stolenAt: 1.6 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "They stole the world's most famous scream, and left the museum a *note*."
+  - id: olympics
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 700, count: 10, rows: 2, s: 0.45, seed: 199 }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Oslo, 12 Feb 1994", icon: calendar }
+    narration: "February 1994. Norway is opening the Winter *Olympics*, and the whole world is watching."
+  - id: ladder
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 1.8 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 480, s: 0.8, art: portrait, stolenAt: "@gone" }
+      - { type: clock, x: 1250, y: 820, r: 90, time: "6:30", speed: 2 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "At dawn, two men climb a ladder to a window of the National Gallery. In under a minute, The Scream is *gone*."
+  - id: note
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: board, x: 1250, y: 420, w: 660, h: 240, size: 46, step: 0.6, at: 0.3, title: "THE NOTE", lines: ["thanks for the", "poor security"] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "They leave a note: thanks for the poor *security*. Then a ransom demand arrives. The gallery refuses to pay."
+  - id: found
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 480, s: 0.9, art: portrait }
+      - { type: confetti, at: 1.0, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "In May, Norwegian police, helped by British detectives, find the painting in a hotel, *undamaged*."
+sources:
+  - "History.com — The Scream recovered (stolen in 50 seconds on the Olympics' opening day; note left behind): https://www.history.com/this-day-in-history/may-7/the-scream-recovered"
+  - "Euronews — Culture Re-View: The Scream stolen (ransom refused; recovered undamaged 7 May 1994): https://www.euronews.com/2023/08/22/culture-re-view-edvard-munch-the-scream-is-stolen-in-broad-daylight"
+  - "FutureLearn / University of Glasgow — Stealing The Scream: 1994 theft: https://www.futurelearn.com/info/courses/art-crime/0/steps/11878"
+  - "Smithsonian Magazine — The mysterious motives behind the theft of The Scream: https://www.smithsonianmag.com/smart-news/mysterious-motives-behind-theft-scream-180964531/"

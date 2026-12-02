@@ -1,0 +1,314 @@
+# What If Bix — Heists season, long video 6: the D.B. Cooper hijacking, 24 November 1971 (unsolved).
+# No suspect is named. The hijacking is told at headline level only (as in FBI public material); no method detail.
+id: wb-l06-db-cooper
+format: long
+channel: whatifbix
+language: en
+title: "D.B. Cooper: The Man Who Jumped Out of a Plane With $200,000… and Vanished"
+description: |
+  November 24, 1971. A quiet man in a dark suit buys a one-way ticket from Portland to Seattle under the name "Dan Cooper". A few hours later he jumps from the back of a Boeing 727 into a stormy night with $200,000 in cash, and is never seen again.
+  Bix follows America's only unsolved airline hijacking: the note, the parachutes, the night jump, the boy who found rotting $20 bills on a riverbank nine years later, and the FBI case that stayed open for 45 years. Plus: what if the money had never washed up?
+hashtags: ["#heist", "#dbcooper", "#unsolved", "#truecrime", "#whatif"]
+tags: [db cooper, dan cooper hijacking, flight 305, unsolved mystery, norjak, fbi cold case, famous heists, what if bix]
+pinnedQuestion: "Do you think he survived the jump?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1971 }
+introAfter: cold-open
+outro:
+  narration: "A name that wasn't his, a jump into the dark, and a mystery that outlived the investigation. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: sky }
+
+scenes:
+  - id: cold-open
+    chapter: "A night jump"
+    background: { type: sky }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [-300, 300], to: [2300, 260], at: 0.2, dur: 6, s: 1.1 }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@vanished", action: shock }
+    chips:
+      - { at: 0.3, label: "24 November 1971", icon: calendar }
+    narration: "On a stormy night in 1971, somewhere above the forests of the American Northwest, a man stepped out of the back of a passenger jet with two hundred thousand dollars strapped to his body. Then he *vanished*. More than fifty years later, nobody can say for sure who he was."
+
+  - id: only
+    background: { type: sky }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "ONLY ONE", sub: "UNSOLVED", color: "#ffd447", at: "@unsolved" }
+    bix:
+      - { at: 0, action: point }
+    narration: "The FBI investigated for forty-five years. It's still described as the only *unsolved* hijacking in the history of American commercial aviation. Today, let's walk through what is actually known, and where the legend begins."
+
+  # ------------------------------------------------------------------ boarding
+  - id: ticket
+    chapter: "The man in the dark suit"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.9, facing: -1, seed: 305, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.3, label: "Portland, Oregon", icon: globe }
+    narration: "It's the afternoon before *Thanksgiving*. At Portland airport, a calm, middle-aged man in a dark suit and tie walks up to the Northwest Orient counter. He pays cash for a one-way ticket to Seattle, a short flight of about half an hour. The name he gives is Dan Cooper."
+
+  - id: no-id
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.1, at: "@identity" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Back then, nobody checks your *identity* before a domestic flight. No metal detectors, no bag scanners, no ID. You buy a ticket, you walk to the plane. That detail matters, because it means nobody will ever know if Dan Cooper was even his real name."
+
+  - id: drink
+    background: { type: sky }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [1300, 380], to: [1301, 380], at: 0, dur: 1, s: 1.3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Flight three-oh-five takes off with thirty-six passengers and six crew. The man sits near the back, lights a cigarette, which was allowed back then, and orders a bourbon and *soda*. Nothing about him looks unusual."
+
+  # ------------------------------------------------------------------ the note
+  - id: note
+    chapter: "The note"
+    transition: pop
+    background: { type: sky }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 306, color: "#c0392b", actions: [{ at: 0, action: idle }, { at: "@bomb", action: shock }] }
+      - { type: board, x: 1300, y: 300, w: 560, h: 200, size: 44, step: 0.6, at: 0.6, title: "THE NOTE", lines: ["I have a bomb"] }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Shortly after takeoff, he hands a note to a young flight attendant. She thinks it's a phone number, and slips it into her pocket. He leans in and tells her she'd better read it. The note says he has a *bomb*."
+
+  - id: briefcase
+    background: { type: sky }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: warning, x: 1300, y: 420, s: 1.2, at: "@briefcase" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "He opens his *briefcase* just enough for her to see wires and red cylinders. Whether it was a real bomb, nobody knows. But nobody on that plane is going to take the risk."
+
+  - id: demands
+    background: { type: sky }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1100, y: 820, kind: stack, count: 4 }
+      - { type: badge, x: 1550, y: 420, r: 120, text: "$200K", sub: "+ 4 PARACHUTES", color: "#ffd447", at: "@parachutes" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "His demands are simple. Two hundred thousand dollars in twenty-dollar bills. And four *parachutes*. All delivered when the plane lands in Seattle."
+
+  # ------------------------------------------------------------------ seattle
+  - id: circling
+    chapter: "Circling Seattle"
+    transition: whip
+    background: { type: sky, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [400, 300], to: [1800, 300], at: 0.2, dur: 8, s: 0.9 }
+      - { type: clock, x: 1650, y: 650, r: 90, time: "5:00", speed: 4 }
+    bix:
+      - { at: 0, action: think }
+    narration: "While the money and parachutes are gathered on the ground, the jet circles above Puget Sound for about two *hours*. Most passengers have no idea anything is wrong. They're told there's a small technical delay."
+
+  - id: serial
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: stack, count: 6 }
+      - { type: icon, icon: check, x: 1650, y: 400, s: 1.0, at: "@photographed" }
+    bix:
+      - { at: 0, action: point }
+    narration: "On the ground, the FBI prepares the ransom. And here's a smart move: the serial numbers of all ten thousand bills are recorded, and the bills are *photographed*. Remember that, because it will matter nine years later."
+
+  - id: landing
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 880, w: 900, count: 12, rows: 2, s: 0.45, seed: 307 }
+      - { type: cash, x: 1700, y: 820, kind: bag, count: 1 }
+    bix:
+      - { at: 0, action: present }
+    narration: "The plane lands in Seattle. The money and parachutes are brought aboard. In exchange, the hijacker lets all thirty-six *passengers* go, along with some of the crew. Only the cockpit crew and one flight attendant stay with him."
+
+  # ------------------------------------------------------------------ the jump
+  - id: southward
+    chapter: "Into the storm"
+    transition: whip
+    background: { type: sky, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [2200, 280], to: [-300, 340], at: 0.2, dur: 7, s: 1.0 }
+      - { type: routemap, x: 1350, y: 520, s: 0.7, points: [[0, -150], [20, 0], [60, 160]], labels: ["SEATTLE", "", "RENO"], drawAt: 1, dur: 2 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "After refueling, the jet takes off again, heading south toward *Mexico*, at a slow speed and low altitude that he demanded. The weather is terrible: rain, wind, total darkness over the forest below."
+
+  - id: jump
+    background: { type: sky, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [1300, 300], to: [1301, 300], at: 0, dur: 1, s: 1.2 }
+      - { type: icon, icon: question, x: 1300, y: 560, s: 0.9, at: "@gone" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Somewhere over southwest Washington, the crew feels a strange bump in the tail. When the plane lands in Reno, Nevada, the cabin is empty. The hijacker, the money and two of the parachutes are *gone*."
+
+  - id: search
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: helicopter, x: 1300, y: 300, s: 0.8, light: true }
+      - { type: crowd, x: 1300, y: 900, w: 900, count: 10, rows: 1, s: 0.45, seed: 308 }
+    bix:
+      - { at: 0, action: think }
+    narration: "What follows is one of the biggest *manhunts* in the Northwest. Soldiers, police and FBI agents search the woods for weeks. They find no body, no parachute, no money. Nothing."
+
+  # ------------------------------------------------------------------ the name
+  - id: name
+    chapter: "A name made by mistake"
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "DAILY NEWS", headline: "D.B. COOPER\nVANISHES", date: "NOV 1971" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "And the famous name, D.B. Cooper? It was a *mistake*. Early in the case, police questioned a local man with those initials, who was quickly cleared. A reporter mixed the names up, and the legend got a name that the hijacker never used."
+
+  - id: suspects
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 300, w: 640, h: 220, size: 46, step: 0.6, at: 0.4, title: "SUSPECTS", lines: ["hundreds checked", "none proven"] }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Over the years, the FBI looks at hundreds of *suspects*. Some people even claimed a dead relative was Cooper. But no theory has ever been proven, and no one has ever been charged and convicted as the hijacker."
+
+  # ------------------------------------------------------------------ the money
+  - id: river
+    chapter: "The money in the sand"
+    transition: whip
+    background: { type: ocean, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.6, facing: -1, seed: 309, color: "#2f8cff", actions: [{ at: 0, action: idle }, { at: "@bills", action: shock }] }
+      - { type: cash, x: 1650, y: 860, kind: stack, count: 3, at: "@bills" }
+    chips:
+      - { at: 0.3, label: "Columbia River, 1980", icon: calendar }
+    bix:
+      - { at: 0, action: present }
+    narration: "Then, in February 1980, an eight-year-old boy is camping with his family on a sandy bank of the Columbia River. Digging in the sand to make a campfire, he finds three rotting packets of twenty-dollar *bills*."
+
+  - id: match
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "$5,800", sub: "MATCH!", color: "#2f9e5a", at: "@match" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Remember those recorded serial numbers? The FBI checks them. It's a *match*. Five thousand eight hundred dollars of Cooper's ransom. It's the first real clue since the jump, and still one of the best."
+
+  - id: puzzle
+    background: { type: ocean, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.1, at: "@river" }
+    bix:
+      - { at: 0, action: think }
+    narration: "But it creates a new puzzle. How did the money end up on that *river* bank, many kilometers from where he was thought to have landed? Did it wash down a stream? Did someone bury it? Scientists have studied sand and diatoms on the bills for years, and they still argue about it."
+
+  - id: closed
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, s: 0.9, from: 1971, to: 2016, at: 0.3, dur: 1.6, label: "CASE PAUSED" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "In July 2016, after forty-five years, the FBI announced it was moving its resources to other *priorities*. The evidence is kept. The case can come back to life if someone ever finds a parachute, or more of the money."
+
+  # ------------------------------------------------------------------ what changed
+  - id: changed
+    chapter: "How one man changed flying"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 880, w: 900, count: 10, rows: 2, s: 0.45, seed: 310 }
+      - { type: icon, icon: check, x: 1650, y: 400, s: 1.0, at: "@screening" }
+    bix:
+      - { at: 0, action: present }
+    narration: "The story didn't end with the jump. Within a year, more than a dozen *copycat* hijackers tried similar plans. Almost all of them were caught. And the United States responded: the 727's rear stairs got a simple safety lock nicknamed the Cooper vane, and from January 1973, every passenger had to go through security *screening*."
+
+  - id: today
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1650, y: 360, s: 0.8 }
+    bix:
+      - { at: 0, action: point }
+    narration: "So the next time you stand in line at an airport checkpoint, taking off your shoes and emptying your pockets, you're partly living in the world that *Cooper* helped create."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-money
+    chapter: "What if the money never washed up?"
+    transition: pop
+    background: { type: ocean, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.0, at: "@sand" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Let's imagine. What if that boy had built his campfire just a few meters away, and the money had stayed buried in the *sand* forever? In our imaginary version, there's not a single physical clue left. Cooper becomes pure legend, a ghost with no trail at all."
+
+  - id: whatif-alive
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.9, facing: -1, seed: 311, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if he survived? Many investigators doubt it: a night jump into a storm, over forest, in a business suit and loafers. But in our what-if world, a quiet old man watches the documentaries on television, smiles, and says *nothing*. We will probably never know which version is true."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["one clue can", "change everything"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "D.B. Cooper is remembered as a folk legend, but it's worth remembering the real people on that plane: a crew who stayed calm for hours with a man claiming to have a bomb. The mystery survives because of one small thing: a few rotting bills in the sand. Sometimes, a single clue is all a story *needs*."
+
+thumbnail:
+  title: ["HE JUMPED", "AND VANISHED"]
+  accent: 1
+  subtitle: "$200,000 · 1971"
+  background: { type: sky, mood: night }
+  props:
+    - { type: vehicle, kind: plane, from: [1150, 420], to: [1151, 420], at: 0, dur: 1, s: 1.6 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "FBI — A Byte Out of History: The D.B. Cooper Mystery (and 2016 update): https://www.fbi.gov/news/stories/2006/november/dbcooper_112406"
+  - "NPR (2016) — FBI is giving up on solving the mystery of D.B. Cooper: https://www.npr.org/sections/thetwo-way/2016/07/13/485839902/fbi-is-giving-up-on-solving-the-mystery-of-d-b-cooper"
+  - "HistoryLink — $5,800 of Cooper's ransom money found near the Columbia River, 10 February 1980: https://www.historylink.org/file/23059"
+  - "History.com — Who was the mysterious hijacker D.B. Cooper?: https://www.history.com/news/who-was-d-b-cooper"
+  - "The Conversation — D.B. Cooper and the foundation for today's airport security: https://theconversation.com/d-b-cooper-the-changing-nature-of-hijackings-and-the-foundation-for-todays-airport-security-185562"
+  - "Wikipedia — D. B. Cooper (flight timeline, note, briefcase, Reno landing): https://en.wikipedia.org/wiki/D._B._Cooper"
+  - "Wikipedia — Cooper vane; D. B. Cooper copycat hijackings: https://en.wikipedia.org/wiki/Cooper_vane"

@@ -1,0 +1,74 @@
+# Vol de deux Turner de la Tate, Schirn Kunsthalle, Francfort, 28 juillet 1994. Trois hommes condamnés (1999). Retrouvés en 2000 et 2002. Aucun nom.
+id: mm-s19-turner-francfort
+format: short
+channel: marmila
+language: fr
+title: "Le musée volé a fini par GAGNER de l'argent 🤯"
+hook: "VOLÉS… ET LE MUSÉE GAGNE ?"
+question: "C'est malin ou c'est choquant, selon toi ?"
+description: |
+  Francfort, 1994 : deux tableaux de Turner prêtés par la Tate disparaissent. Huit ans plus tard, ils rentrent à Londres… et le musée se retrouve plus riche qu'avant.
+hashtags: ["#casse", "#turner", "#art", "#argent", "#etsi"]
+tags: [turner volés francfort 1994, tate turner, schirn kunsthalle, tableaux volés, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1995 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: stack, count: 5 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "On lui a volé deux chefs-d'œuvre. Et à la fin, ce musée s'est retrouvé plus *riche*."
+  - id: vol
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 2.0 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.7, art: sea, stolenAt: "@Turner" }
+      - { type: painting, x: 1450, y: 470, s: 0.7, art: landscape, stolenAt: "@Turner+0.4" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Francfort, 28 juillet 1994", icon: calendar }
+    narration: "Francfort, 1994. La nuit, des voleurs maîtrisent un gardien et emportent deux tableaux de *Turner*, prêtés par la Tate de Londres."
+  - id: assurance
+    transition: whip
+    background: { type: bank }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 450, r: 150, text: "24 M£", sub: "ASSURANCE", color: "#ffd447" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Les voleurs sont condamnés, mais les tableaux restent introuvables. L'assurance verse vingt-quatre millions de *livres* au musée."
+  - id: rachat
+    transition: whip
+    background: { type: bank }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: bars, x: 1250, y: 760, w: 600, h: 380, values: [24, 11.5], labels: ["reçu", "dépensé"], display: ["24 M£", "11,5 M£"], at: 0.4 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Puis la Tate rachète les droits sur les toiles pour huit millions, et paie trois millions et demi pour des *informations* menant à leur retour."
+  - id: retour
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.7, art: sea }
+      - { type: painting, x: 1450, y: 470, s: 0.7, art: landscape }
+      - { type: confetti, at: 1.5, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En 2000, puis en 2002, les deux Turner rentrent à Londres. Résultat : les tableaux, plus des millions en *bonus*."
+sources:
+  - "Tate — Tate's stolen Turners are recovered (vol du 28 juillet 1994 ; retours 2000 et 2002) : https://www.tate.org.uk/press/press-releases/tates-stolen-turners-are-recovered"
+  - "Tate — Consent order : 8 M£ aux assureurs, 3,5 M£ pour la récupération : https://www.tate.org.uk/press/press-releases/consent-order-enables-tate-put-documents-relating-stolen-turners-public-domain"
+  - "The Art Newspaper (1999) — Tate Turner thieves convicted : https://www.theartnewspaper.com/archive/tate-turner-thieves-convicted"
+  - "The Art Newspaper — Insurance deal for £24 million stolen Turners : https://www.theartnewspaper.com/2000/12/01/insurance-deal-for-pound24-million-stolen-turners"

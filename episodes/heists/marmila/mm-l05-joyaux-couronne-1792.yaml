@@ -1,0 +1,255 @@
+# MarMila — Casses célèbres, vidéo longue 5 : le vol des joyaux de la Couronne au Garde-Meuble, Paris, septembre 1792.
+# Sources : Hérodote, Louvre (podcast Le Régent), National Geographic, Paris Zigzag, Archives parlementaires (Persée).
+# Contexte révolutionnaire raconté sans parti pris ; aucune méthode détaillée.
+id: mm-l05-joyaux-couronne-1792
+format: long
+channel: marmila
+language: fr
+title: "Le plus grand cambriolage de l'histoire de France : les joyaux de la Couronne (1792)"
+description: |
+  Paris, septembre 1792. La monarchie vient de tomber, la ville est en pleine tempête révolutionnaire. Pendant plusieurs nuits, une bande de voleurs entre dans le Garde-Meuble, place de la Concorde, et emporte presque tous les joyaux de la Couronne de France : le Régent, le Sancy, le grand diamant bleu…
+  Bix raconte le plus grand cambriolage de l'histoire de France, la folle chasse aux diamants, le Régent retrouvé, et le mystère du diamant bleu qui réapparaît des années plus tard… sous une autre forme. Et si les voleurs avaient tout gardé ?
+hashtags: ["#casse", "#histoiredefrance", "#revolution", "#diamants", "#etsi"]
+tags: [vol du garde-meuble 1792, joyaux de la couronne, diamant régent, diamant bleu, hôtel de la marine, casses célèbres, histoire de france, marmila]
+pinnedQuestion: "Si tu pouvais voir un seul de ces diamants, ce serait lequel ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1792 }
+introAfter: cold-open
+outro:
+  narration: "Une révolution, une bande de voleurs et les plus beaux diamants du royaume. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: night-city }
+
+scenes:
+  - id: cold-open
+    chapter: "Des chants dans la nuit"
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 520, color: "#e9dfcc" }
+      - { type: pal, x: 1700, y: 820, s: 0.8, facing: -1, seed: 281, color: "#2b3a7a", actions: [{ at: 0, action: idle }, { at: "@chants", action: shock }] }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@chants", action: think }
+    chips:
+      - { at: 0.3, label: "Paris, 16 septembre 1792", icon: calendar }
+    narration: "Paris, la nuit du seize septembre 1792. Une patrouille passe devant un grand bâtiment au bord de la place qu'on appelle aujourd'hui la Concorde. Et elle entend quelque chose de très étrange : des *chants* d'ivrognes. À l'intérieur d'un bâtiment fermé à clé depuis des semaines."
+
+  - id: inside
+    background: { type: museum, mood: night, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: crown, empty: true }
+      - { type: vitrine, x: 1450, y: 820, item: gem, empty: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce bâtiment, c'est le Garde-Meuble. Et dans une salle, il y a les joyaux de la Couronne de France : les plus beaux *diamants* du royaume. Quand les gardes entrent, ils comprennent vite. Les vitrines sont presque vides."
+
+  - id: biggest
+    background: { type: museum, mood: night, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "LE PLUS", sub: "GRAND VOL", color: "#ffd447", at: "@histoire" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce vol est souvent présenté comme le plus grand cambriolage de toute l'*histoire* de France. Et pour le comprendre, il faut d'abord comprendre l'époque."
+
+  # ------------------------------------------------------------------ l'époque
+  - id: revolution
+    chapter: "Un royaume qui s'effondre"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 1000, count: 16, rows: 2, s: 0.45, seed: 283 }
+      - { type: calendar, x: 1650, y: 330, s: 0.8, from: 1789, to: 1792, at: 0.3, dur: 1.5, label: "RÉVOLUTION" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@roi", action: point }
+    narration: "En 1792, la France est en pleine Révolution. Au mois d'août, le *roi* Louis XVI a été arrêté, et la monarchie s'effondre. Paris est agité, tendu, parfois violent. En septembre, la ville vit des jours très sombres de son histoire."
+
+  - id: locked
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 520, color: "#e9dfcc" }
+      - { type: icon, icon: warning, x: 1300, y: 330, s: 1.0, at: "@gardé" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Depuis l'arrestation du roi, le Garde-Meuble est cadenassé. Mais avec le chaos dans la ville, il est très mal *gardé*. Le plus grand trésor de France dort derrière quelques portes, pendant que tout le monde regarde ailleurs."
+
+  - id: building-today
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 520, color: "#e9dfcc" }
+      - { type: badge, x: 1700, y: 330, r: 100, text: "AUJOURD'HUI", sub: "HÔTEL DE LA MARINE", color: "#2f8cff", at: "@Marine" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Ce bâtiment existe toujours. Il se trouve à l'angle de la place de la Concorde et de la rue Saint-Florentin, et on l'appelle aujourd'hui l'Hôtel de la *Marine*. Tu peux même le visiter, et marcher dans les salons où dormaient autrefois les trésors des rois."
+
+  # ------------------------------------------------------------------ les trésors
+  - id: treasures
+    chapter: "Les trésors"
+    transition: whip
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1050, y: 450, s: 0.8, float: true, label: "LE RÉGENT" }
+      - { type: gem, x: 1500, y: 450, s: 0.7, color: "#2f8cff", float: true, label: "LE BLEU" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@Régent", action: point }
+    narration: "Qu'y avait-il dans ces vitrines ? Des milliers de pierres précieuses. Parmi elles, des stars : le *Régent*, considéré comme l'un des plus purs diamants du monde, estimé à douze millions de livres ; le Sancy, un diamant blanc légendaire ; et le grand diamant bleu de la Couronne, le plus gros diamant bleu connu."
+
+  - id: value
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3 }
+      - { type: icon, icon: question, x: 1650, y: 420, s: 1.0, at: "@prix" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Leur valeur ? Impossible à mettre en euros d'aujourd'hui. Certaines de ces pierres n'ont tout simplement pas de *prix* : elles sont uniques au monde, et chacune a son histoire, ses rois, ses guerres."
+
+  # ------------------------------------------------------------------ les nuits
+  - id: nights
+    chapter: "Plusieurs nuits de pillage"
+    transition: iris
+    background: { type: museum, mood: night, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: crown, emptyAt: "@deuxième" }
+      - { type: vitrine, x: 1450, y: 820, item: gem, emptyAt: "@deuxième+0.5" }
+      - { type: clock, x: 1750, y: 330, r: 90, time: "1:00", speed: 3 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Le plus fou, c'est que le vol ne se fait pas en une seule fois. Selon le musée du Louvre, les voleurs reviennent plusieurs nuits de suite. Et c'est pendant la *deuxième* nuit que le Régent disparaît."
+
+  - id: gang
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 800, count: 8, rows: 1, s: 0.5, seed: 285 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Qui sont ces voleurs ? Une *bande* de malfaiteurs parisiens. Certains, selon les récits, venaient même de sortir de prison dans la confusion de septembre. Nuit après nuit, ils grossissent leur butin, et le groupe s'agrandit. Jusqu'à cette dernière nuit où, trop sûrs d'eux, ils font la fête sur place. C'est ce bruit-là, ces chants dans la nuit, qui va tout faire basculer."
+
+  - id: why-steal
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1250, y: 460, s: 0.7, float: true }
+      - { type: icon, icon: warning, x: 1650, y: 400, s: 1.0, at: "@cacher" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Mais voler le trésor d'un royaume pose le même problème que tous les grands casses : comment le *cacher* et le revendre ? Les plus grosses pierres sont célèbres dans toute l'Europe. Les voleurs essaient d'en écouler une partie à Paris, d'autres partent vers l'étranger. Et chaque vente, chaque bavardage, laisse une trace que les enquêteurs peuvent suivre."
+
+  # ------------------------------------------------------------------ la chasse
+  - id: hunt
+    chapter: "La chasse aux diamants"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "LE MONITEUR", headline: "LES DIAMANTS\nDE LA NATION", date: "SEPTEMBRE 1792" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le scandale est énorme. Ces diamants n'appartiennent plus au roi, mais à la *nation*. Les nouvelles autorités lancent une grande enquête. Des voleurs sont arrêtés, des receleurs aussi, et des pierres commencent à réapparaître, cachées un peu partout. Pendant des mois, la police de la Révolution remonte la piste, pierre après pierre, témoin après témoin."
+
+  - id: regent-found
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1250, y: 460, s: 1.0, float: true, label: "LE RÉGENT" }
+      - { type: confetti, at: "@retrouvé", dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Et le plus précieux de tous, le Régent, est finalement *retrouvé*. Les archives de l'Assemblée racontent sa découverte. Aujourd'hui, il brille au musée du Louvre, avec ce qui reste des joyaux de la Couronne. Tu peux aller le voir, et imaginer tout le chemin qu'il a parcouru."
+
+  - id: partial
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 480, s: 0.6, float: true }
+      - { type: icon, icon: question, x: 1500, y: 430, s: 1.1, at: "@jamais" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Mais beaucoup d'autres pierres ne reviennent *jamais*. Une partie du trésor est retrouvée, une autre a disparu pour toujours, sans doute retaillée, vendue, dispersée à travers l'Europe."
+
+  # ------------------------------------------------------------------ le bleu
+  - id: blue
+    chapter: "Le mystère du diamant bleu"
+    transition: whip
+    background: { type: museum, mood: night, wall: "#2b3a7a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1250, y: 460, s: 1.0, color: "#2f8cff", float: true }
+      - { type: icon, icon: question, x: 1650, y: 330, s: 1.0, at: "@disparaît" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Et puis il y a le grand diamant bleu. Il *disparaît* complètement après le vol. Pendant des années, plus aucune trace. Comme s'il s'était volatilisé."
+
+  - id: hope
+    background: { type: museum, wall: "#2b3a7a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1250, y: 460, s: 0.75, color: "#2f8cff", float: true, label: "RETAILLÉ ?" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Des années plus tard, un énorme diamant bleu réapparaît… mais plus petit, avec une autre forme. Les spécialistes ont fini par le démontrer avec la science : c'est le diamant bleu de la Couronne, *retaillé* pour qu'on ne le reconnaisse pas. Aujourd'hui, on le connaît sous le nom de diamant Hope, et il est exposé à Washington."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-patrol
+    chapter: "Et si la patrouille n'était pas passée ?"
+    transition: pop
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 520, color: "#e9dfcc" }
+      - { type: icon, icon: question, x: 1300, y: 300, s: 1.0, at: "@silence" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si les voleurs n'avaient pas fait la fête, et que la patrouille n'avait rien entendu ? Dans notre version imaginaire, ils continuent dans le *silence* encore quelques nuits, vident tout, et disparaissent. Le Régent ne serait peut-être jamais revenu, et le Louvre aurait aujourd'hui une salle bien plus vide."
+
+  - id: whatif-kept
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 480, s: 0.6, float: true }
+      - { type: gem, x: 1450, y: 450, s: 0.5, color: "#2f8cff", float: true }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si, à l'inverse, le vol n'avait jamais eu lieu ? Les joyaux auraient sans doute été vendus un jour quand même : quelques années plus tard, l'État en a vendu une partie. L'histoire des diamants de la Couronne, c'est l'histoire de la France elle-même : des rois, une *révolution*, des voleurs, et des trésors qui changent de mains."
+
+  - id: lesson
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["le chaos", "attire les voleurs"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le vol du Garde-Meuble nous rappelle une chose : quand tout un pays est dans la tourmente, même les trésors les plus précieux deviennent fragiles. La prochaine fois que tu passes place de la Concorde, regarde l'Hôtel de la Marine. Derrière ces fenêtres s'est joué le plus grand *cambriolage* de l'histoire de France."
+
+thumbnail:
+  title: ["LES JOYAUX", "DE LA COURONNE"]
+  accent: 1
+  subtitle: "VOLÉS EN 1792"
+  background: { type: museum, mood: night, wall: "#5a3d5a" }
+  props:
+    - { type: gem, x: 1250, y: 520, s: 1.3, color: "#2f8cff" }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Hérodote — 11-17 septembre 1792, le vol du Garde-Meuble (patrouille, chants d'ivrognes, Régent estimé 12 millions de livres) : https://www.herodote.net/11_17_septembre_1792-evenement-17920917.php"
+  - "Musée du Louvre — podcast « Les enquêtes du Louvre : le Régent » (plusieurs nuits successives ; le Régent volé la deuxième nuit) : https://api-www.louvre.fr/sites/default/files/2022-06/TRANSCRIPTION-podcast-les-enquetes-du-louvre-le-regent.pdf"
+  - "National Geographic — What happened the last time the French crown jewels were stolen (le diamant bleu) : https://www.nationalgeographic.com/history/history-magazine/article/science-solved-mystery-stolen-french-blue-diamond"
+  - "Paris Zigzag — Le plus grand cambriolage de l'histoire de France (bande libérée de prison en septembre 1792) : https://www.pariszigzag.fr/secret/histoire-insolite-paris/1792-cambriolage-garde-meuble"
+  - "Archives parlementaires (Persée) — découverte du diamant « Pitt ou Régent » : https://iiif.persee.fr/b0e2cf11-597c-427d-8ac7-68bcc0acf13b/4580e99a-0d3d-46e1-b389-f3689d778910/res/pdf"
+  - "Sortir à Paris — 16 septembre : l'incroyable cambriolage des joyaux de la Couronne (aujourd'hui Hôtel de la Marine) : https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/351397-ephemeris-for-september-16-in-paris-the-incredible-burglary-of-the-crown-jewels"

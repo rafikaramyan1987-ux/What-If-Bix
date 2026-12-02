@@ -1,0 +1,72 @@
+# Vol de la Coupe Jules Rimet au siège de la CBF, Rio de Janeiro, nuit du 19 au 20 décembre 1983. Jamais retrouvée. Aucun nom.
+id: mm-s07-coupe-rio
+format: short
+channel: marmila
+language: fr
+title: "La première Coupe du monde a été volée… et jamais retrouvée 🏆🇧🇷"
+hook: "LA COUPE A DISPARU POUR TOUJOURS"
+question: "Tu crois qu'elle existe encore ?"
+description: |
+  Rio de Janeiro, décembre 1983 : la Coupe Jules Rimet, gagnée pour toujours par le Brésil en 1970, est volée au siège de la fédération. Elle n'a jamais été retrouvée.
+hashtags: ["#casse", "#football", "#bresil", "#histoire", "#etsi"]
+tags: [coupe jules rimet volée 1983, cbf rio, trophée coupe du monde, casses célèbres, histoire du football, marmila]
+character: bix2
+music: { style: tense, seed: 1983 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#2f7a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1200, y: 820, item: cup, emptyAt: "@jamais" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Le premier trophée de la Coupe du monde a été volé. Et on ne l'a *jamais* retrouvé."
+  - id: brazil
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: trophy, x: 1200, y: 760, s: 0.9 }
+      - { type: badge, x: 1550, y: 330, r: 100, text: "×3", sub: "BRÉSIL", color: "#3fcf6e", at: "@toujours" }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En 1970, le Brésil gagne sa troisième Coupe du monde. Récompense : il garde la Coupe Jules Rimet pour *toujours*."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night, wall: "#2f7a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1200, y: 820, item: cup, emptyAt: "@disparu" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Rio, décembre 1983", icon: calendar }
+    narration: "Décembre 1983, au siège de la fédération brésilienne, à Rio. Pendant la nuit, des voleurs maîtrisent le gardien. Au matin, la coupe a *disparu*."
+  - id: melted
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: warning, x: 1200, y: 420, s: 1.3, at: "@fondue" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Selon la police, elle aurait été *fondue* pour son or. Mais ça n'a jamais été prouvé."
+  - id: replica
+    transition: pop
+    background: { type: museum, wall: "#2f7a4a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: trophy, x: 1200, y: 760, s: 0.9, label: "RÉPLIQUE" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Aujourd'hui, le Brésil expose une *réplique*. Et l'originale reste l'un des grands mystères du football."
+sources:
+  - "Estado de Minas — O troféu virou lenda (juillet 2026) : https://www.em.com.br/especiais/2026/07/7454109-o-trofeu-virou-lenda.html"
+  - "Fox News — The mystery of the Jules Rimet trophy (nuit du 19 au 20 décembre 1983) : https://www.foxnews.com/sports/world-cup-2014-the-mystery-of-the-jules-rimet-trophy"
+  - "Goal — What happened to the Jules Rimet trophy? (réplique offerte en 1984) : https://www.goal.com/en/news/what-happened-jules-rimet-world-cup-trophy/cafweq8qdlnb1tytcht1td5i2"
+  - "Agência Brasil — Les archives du TJRJ conservent le dossier du vol de la Coupe Jules Rimet (2026) : https://agenciabrasil.ebc.com.br/justica/noticia/2026-06/arquivos-da-justica-guarda-muitas-historias-envolvendo-o-futebol"

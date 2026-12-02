@@ -1,0 +1,74 @@
+# Vol des « Choristes » de Degas, musée Cantini, Marseille, nuit du 30 au 31 décembre 2009. Retrouvé par la douane le 16 février 2018. Voleurs jamais identifiés.
+id: mm-s21-degas-dans-un-bus
+format: short
+channel: marmila
+language: fr
+title: "Un Degas volé retrouvé… dans la soute d'un bus 🚌"
+hook: "UN DEGAS DANS UNE VALISE"
+question: "À qui crois-tu qu'appartenait cette valise ?"
+description: |
+  Marseille, nuit du Nouvel An 2009 : un pastel de Degas disparaît du musée Cantini. Neuf ans plus tard, des douaniers ouvrent une valise dans la soute d'un bus… et le retrouvent.
+hashtags: ["#casse", "#degas", "#marseille", "#art", "#etsi"]
+tags: [degas les choristes volé, musée cantini 2009, tableau retrouvé bus, douane, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2018 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: bus, from: [1250, 880], to: [1251, 880], at: 0, dur: 1, color: "#2f8cff" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Des douaniers ouvrent une valise dans un bus. Dedans : un tableau de *Degas*."
+  - id: cantini
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 220, h: 280, art: portrait, stolenAt: "@disparaît" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Marseille, 31 décembre 2009", icon: calendar }
+    narration: "Marseille, la nuit du Nouvel An 2009. Au musée Cantini, un pastel de Degas, « Les Choristes », prêté par le musée d'Orsay, *disparaît*."
+  - id: rien
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Il avait été dévissé du mur. Les enquêteurs cherchent pendant des années. Aucune *piste*."
+  - id: bus
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: bus, from: [1250, 880], to: [1251, 880], at: 0, dur: 1, color: "#2f8cff" }
+      - { type: icon, icon: check, x: 1250, y: 420, s: 1.0, at: "@valise" }
+    bix:
+      - { at: 0, action: point }
+    chips:
+      - { at: 0.1, label: "Seine-et-Marne, février 2018", icon: calendar }
+    narration: "En 2018, sur une aire d'autoroute près de Paris, des douaniers contrôlent un bus. Dans la soute, une *valise* : c'est le Degas."
+  - id: personne
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 220, h: 280, art: portrait }
+    bix:
+      - { at: 0, action: think }
+    narration: "Et le plus fou ? Aucun passager n'a dit que la valise était à lui. Les *voleurs* n'ont jamais été identifiés."
+sources:
+  - "Ministère de la Culture — Découverte par la douane d'une œuvre d'Edgar Degas volée en 2009 : https://www.culture.gouv.fr/presse/communiques-de-presse/Decouverte-par-la-douane-d-une-aeuvre-d-Edgar-Degas-volee-en-2009-et-appartenant-aux-collections-nationales"
+  - "Douane française — Découverte d'une œuvre d'Edgar Degas volée en 2009 : https://www.douane.gouv.fr/actualites/decouverte-par-la-douane-dune-oeuvre-dedgar-degas-volee-en-2009"
+  - "Smithsonian Magazine — Stolen Degas found in luggage compartment of French bus : https://www.smithsonianmag.com/smart-news/stolen-degas-found-luggage-compartment-french-bus-180968264/"
+  - "The Philadelphia Inquirer / Washington Post — le pastel avait été dévissé du mur : https://www.inquirer.com/philly/news/nation_world/french-customs-stumbled-upon-a-stolen-1-million-painting-in-an-unlikely-place-20180224.html"

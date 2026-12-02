@@ -1,0 +1,74 @@
+# Removal of the Stone of Scone from Westminster Abbey, Christmas 1950. Students not prosecuted.
+id: wb-s05-stone-of-destiny
+format: short
+channel: whatifbix
+language: en
+title: "4 students stole a 150 kg stone from Westminster Abbey 🪨👑"
+hook: "STUDENTS STOLE A ROYAL STONE"
+question: "Theft… or bringing it home?"
+description: |
+  Christmas 1950: four Glasgow students sneak into Westminster Abbey and take the Stone of Destiny, the ancient coronation stone of Scotland's kings. It even breaks in two.
+hashtags: ["#heist", "#scotland", "#history", "#truestory", "#whatif"]
+tags: [stone of destiny, stone of scone 1950, westminster abbey, arbroath abbey, scottish history, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1950 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night, wall: "#5a4a6a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: item, item: book, x: 1250, y: 700, s: 3.0, at: 0 }
+      - { type: crack, x: 1250, y: 700, w: 200, at: "@two" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Four students stole a royal stone from Westminster Abbey. [beat 0.2] And they broke it in *two*."
+  - id: history
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, from: 1296, to: 1950, at: 0.3, dur: 1.8, label: "IN LONDON" }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Stone of Destiny was where Scotland's kings were crowned. In {1296|twelve ninety-six}, an English king took it to London."
+  - id: christmas
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [700, 860], to: [2300, 860], at: "@Christmas", dur: 3, s: 0.8 }
+    bix:
+      - { at: 0, action: point }
+    chips:
+      - { at: 0.1, label: "25 December 1950", icon: calendar }
+    narration: "On *Christmas* night 1950, four Glasgow students slip into the Abbey and drive the stone back to Scotland."
+  - id: border
+    transition: whip
+    background: { type: land, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: policecar, x: 1250, y: 820, s: 0.85, facing: -1 }
+      - { type: icon, icon: cross, x: 1250, y: 380, s: 1.1, at: "@closed" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Police search everywhere. The border between England and Scotland is even *closed*."
+  - id: arbroath
+    transition: pop
+    background: { type: land, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 420, r: 130, text: "ARBROATH", sub: "APRIL 1951", color: "#2f8cff" }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "In April 1951, the repaired stone turns up at Arbroath Abbey, wrapped in a Scottish flag. The students were never *prosecuted*."
+sources:
+  - "University of Glasgow — The daring capture of the Stone of Destiny: https://gla.ac.uk/explore/avenue/ourpast/thedaringcaptureofthestoneofdestiny"
+  - "Historic Environment Scotland — 20 facts revealed about the Stone of Destiny: https://historicenvironment.scot/about-us/news/20-facts-revealed-about-the-stone-of-destiny"
+  - "The Scotsman — The audacious raid of Westminster Abbey to bring the Stone of Destiny home: https://www.scotsman.com/heritage-and-retro/heritage/audacious-raid-westminster-abbey-bring-stone-destiny-home-3077689"
+  - "Press and Journal — the Home Secretary said prosecution was not in the public interest: https://pressandjournal.co.uk/fp/past-times/3709848/when-the-stone-of-destiny-returned-to-scotland-25-years-ago"
+  - "Sunday Post — the border closed after the theft: https://sundaypost.com/fp/the-stone-of-destiny"

@@ -1,0 +1,75 @@
+# Baker Street robbery, Lloyds Bank, 11-12 September 1971. Four men convicted (National Archives).
+id: wb-s04-baker-street-radio
+format: short
+channel: whatifbix
+language: en
+title: "A man heard a bank robbery LIVE on his radio 📻"
+hook: "HE HEARD THE ROBBERS LIVE"
+question: "Would the police believe YOU?"
+description: |
+  London, 1971: a radio fan goes to bed, turns on his set… and hears robbers chatting from inside a bank vault. The police didn't believe him at first.
+hashtags: ["#heist", "#london", "#truestory", "#history", "#whatif"]
+tags: [baker street robbery, lloyds bank 1971, the bank job, radio ham, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1971 }
+scenes:
+  - id: open
+    background: { type: bedroom, mood: night, clock: "11:15" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: phone, x: 1200, y: 470, s: 1.0, screen: chat }
+    bix:
+      - { at: 0, action: shock }
+    narration: "In 1971, a man in London heard a bank robbery happening *live* on his radio."
+  - id: radio
+    transition: whip
+    background: { type: bedroom, mood: night, clock: "11:20", clockSpeed: 0.2 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: wifi, x: 1200, y: 400, s: 1.3 }
+      - { type: board, x: 1250, y: 620, w: 640, h: 160, size: 40, step: 0.5, at: "@coming", lines: ["\"...we'll let you know", "when we're coming out\""] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@coming", action: scared }
+    narration: "He's an amateur radio fan. Late at night, he picks up strangers on walkie-talkies, talking about money, and about when they're *coming* out. He grabs a tape recorder and calls the police."
+  - id: tunnel
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1000, y: 820, w: 300, h: 380, color: "#c9a07a" }
+      - { type: building, x: 1450, y: 820, w: 360, h: 460, color: "#8b93ad" }
+      - { type: arrow, from: [1000, 900], to: [1450, 900], at: "@doors", grow: 1.2, color: "#ff4d5e" }
+    bix:
+      - { at: 0, action: point }
+    narration: "The gang had rented a shop two *doors* from a bank on Baker Street, and dug their way into the vault."
+  - id: police
+    transition: whip
+    background: { type: bank, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vault, x: 1300, y: 470, s: 0.85 }
+      - { type: pal, x: 1650, y: 820, s: 0.8, facing: -1, seed: 61, color: "#1f4fbf", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Police checked bank after bank. Officers even stood at this vault door, saw nothing wrong, [beat 0.2] and moved *on*."
+  - id: caught
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 420, s: 0.9, at: "@convicted-0.4", hitAt: "@convicted", label: "CONVICTED" }
+      - { type: badge, x: 1650, y: 330, r: 100, text: "£1.25M", sub: "STOLEN", color: "#ffd447" }
+    bix:
+      - { at: 0, action: point }
+    narration: "The robbers got away that weekend. Loot worth more than a million pounds was gone. But four of them were later caught and *convicted*. All because of one man who couldn't sleep."
+sources:
+  - "The National Archives (UK) — Wolfe, Stephen, Tucker and Gavin convicted of aggravated burglary, Lloyds Bank, 185 Baker Street: https://discovery.nationalarchives.gov.uk/details/r/C12737947"
+  - "History.co.uk — The Baker Street bank burglary: https://www.history.co.uk/articles/the-baker-street-robbery"
+  - "HISTORY — Daring bank robbery heists (radio ham Robert Rowlands): https://www.history.com/articles/daring-bank-robbery-heists"
+  - "Camden New Journal — Policeman tells memories of the 1971 Baker Street bank burglary: https://www.camdennewjournal.co.uk/article/policeman-tells-memories-of-the-1971-baker-street-bank-burglary"

@@ -1,0 +1,73 @@
+# Vol au musée des Beaux-Arts Jules-Chéret de Nice, 5 août 2007. Tableaux retrouvés à Marseille en juin 2008 ; cinq condamnés (2 à 9 ans).
+id: mm-s11-beaux-arts-nice
+format: short
+channel: marmila
+language: fr
+title: "Ce Monet a été volé DEUX fois dans le même musée 😳"
+hook: "VOLÉ DEUX FOIS AU MÊME MUSÉE"
+question: "Tu le mettrais dans un coffre, toi ?"
+description: |
+  Nice, août 2007 : des hommes armés entrent au musée des Beaux-Arts et repartent avec un Monet, un Sisley et deux Brueghel. Le Monet et le Sisley avaient déjà été volés au même endroit, neuf ans plus tôt.
+hashtags: ["#casse", "#nice", "#monet", "#art", "#etsi"]
+tags: [vol musée beaux-arts nice 2007, monet falaises près de dieppe, sisley, brueghel, fbi, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2006 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 300, h: 220, art: sea, stolenAt: "@deux" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce tableau de Monet a été volé *deux* fois. Dans le même musée."
+  - id: sunday
+    transition: whip
+    background: { type: museum, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 241, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 242, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Nice, 5 août 2007", icon: calendar }
+    narration: "Nice, un dimanche d'août 2007, jour d'entrée *gratuite*. Des hommes masqués et armés font coucher les gardiens par terre."
+  - id: four
+    transition: whip
+    background: { type: museum, mood: night, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: board, x: 1250, y: 280, w: 680, h: 300, size: 46, step: 0.6, at: 0.3, title: "VOLÉS", lines: ["Monet", "Sisley", "2 × Brueghel"] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "En quelques minutes, ils emportent un Monet, un Sisley et deux tableaux de *Brueghel*."
+  - id: again
+    transition: whip
+    background: { type: museum, wall: "#3d5a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, s: 0.8, from: 1998, to: 2007, at: 0.2, dur: 1.5, label: "ENCORE" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Et le pire ? Le Monet et le Sisley avaient déjà été volés dans ce même musée, en *1998*."
+  - id: marseille
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [1250, 860], to: [1251, 860], at: 0, dur: 0.1, s: 0.9 }
+      - { type: painting, x: 1250, y: 430, w: 260, h: 190, art: sea, s: 0.8, at: "@Marseille" }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En 2008, grâce à une opération avec un agent infiltré du FBI, les tableaux sont retrouvés dans un véhicule à *Marseille*. Cinq hommes seront condamnés."
+sources:
+  - "U.S. Department of Justice — communiqué du 10 juillet 2008 (Monet, Sisley, deux Brueghel, Nice) : https://www.justice.gov/archive/opa/pr/2008/July/08-crm-597.html"
+  - "Naharnet / AFP — French court convicts art thieves stung by FBI (2 à 9 ans) : https://cdn.naharnet.com/stories/en/22058-french-court-convicts-art-thieves-stung-by-fbi"
+  - "Lawrence Journal-World / AP — Armed thieves steal 4 masterpieces (vol précédent il y a neuf ans) : https://www2.ljworld.com/news/2007/aug/07/armed_thieves_steal_4_masterpieces_french_museum/"
+  - "Artdaily — Paintings recovered in a vehicle in Marseille (dimanche, entrée gratuite) : https://artdaily.com/news/24598/images/close.gif"

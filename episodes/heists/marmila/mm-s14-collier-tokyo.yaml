@@ -1,0 +1,73 @@
+# Vol du collier « Comtesse de Vendôme », bijouterie de Ginza, Tokyo, 5 mars 2004. Trois condamnés en Serbie ; collier jamais retrouvé. Aucun nom.
+id: mm-s14-collier-tokyo
+format: short
+channel: marmila
+language: fr
+title: "Un collier de 116 diamants volé à Tokyo… jamais retrouvé 💎🇯🇵"
+hook: "116 DIAMANTS DISPARUS"
+question: "Il est où, ce collier, à ton avis ?"
+description: |
+  Tokyo, mars 2004 : en quelques secondes, deux hommes emportent le joyau d'une bijouterie de Ginza, un collier de 116 diamants. C'était le plus gros vol de bijoux de l'histoire du Japon.
+hashtags: ["#casse", "#tokyo", "#diamants", "#mystere", "#etsi"]
+tags: [comtesse de vendôme collier, vol ginza 2004, pink panthers tokyo, plus gros vol de bijoux japon, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2005 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem, emptyAt: "@jamais", label: "116 DIAMANTS" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Un collier de cent seize diamants a été volé à Tokyo. On ne l'a *jamais* revu."
+  - id: shop
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 450, s: 0.9, float: true, label: "125 CARATS" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Tokyo, 5 mars 2004", icon: calendar }
+    narration: "Il s'appelle la Comtesse de Vendôme. Au centre, un diamant de cent vingt-cinq *carats*. C'est la pièce star d'une bijouterie du quartier de Ginza."
+  - id: clients
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 261, color: "#1b1e33", actions: [{ at: 0, action: present }] }
+      - { type: vitrine, x: 1500, y: 820, item: gem }
+    bix:
+      - { at: 0, action: think }
+    narration: "Peu avant midi, deux hommes entrent, comme des *clients* fortunés. On leur montre le collier."
+  - id: seconds
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem, emptyAt: "@secondes" }
+      - { type: badge, x: 1650, y: 330, r: 100, text: "3,5 MDS", sub: "DE YENS", color: "#ffd447", at: "@yens" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "En quelques *secondes*, ils neutralisent une employée et s'enfuient avec douze bijoux, pour environ trois milliards et demi de *yens*."
+  - id: never
+    transition: pop
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@condamnés", label: "CONDAMNÉS" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Des années plus tard, trois membres du gang des Pink Panthers sont *condamnés* en Serbie. Mais le collier, lui, reste introuvable."
+sources:
+  - "The Japan Times — Jewel shop heist nets 3.5 billion yen (5 mars 2004) : https://www.japantimes.co.jp/news/2004/03/06/national/jewel-shop-heist-nets-3-5-billion-yen"
+  - "IDEX Online — Japan's biggest ever jewelry robbery, Comtesse de Vendôme (125 carats, 116 diamants) : https://www.idexonline.com/FullArticle?Id=22778"
+  - "The Scotsman — Interpol hot on heels of Pink Panther jewel thieves (trois condamnés en Serbie) : https://www.scotsman.com/news/interpol-hot-on-heels-of-pink-panther-jewel-thieves-1712159"
+  - "Taipei Times — the Comtesse de Vendôme has not been recovered : https://www.taipeitimes.com/News/editorials/archives/2008/12/16/2003431213"

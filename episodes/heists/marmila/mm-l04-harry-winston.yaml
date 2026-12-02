@@ -1,0 +1,260 @@
+# MarMila — Casses célèbres, vidéo longue 4 : les braquages de la joaillerie Harry Winston, Paris (6 octobre 2007 et 4 décembre 2008).
+# Huit hommes condamnés en 2015 (cour d'assises de Paris), de 9 mois à 15 ans ; un ancien vigile condamné pour avoir donné des informations.
+# Aucun nom cité. Pas de détail de méthode au-delà de ce que la presse a rapporté (déguisements, informations internes).
+id: mm-l04-harry-winston
+format: long
+channel: marmila
+language: fr
+title: "Déguisés en femmes, ils volent 85 millions de bijoux avenue Montaigne"
+description: |
+  Paris, 4 décembre 2008, avenue Montaigne. Quatre hommes, dont trois déguisés en femmes avec perruques, entrent chez le joaillier Harry Winston. Moins de vingt minutes plus tard, ils repartent avec des centaines de bijoux et de montres : le plus gros vol de bijoux de l'histoire de France à l'époque.
+  Bix raconte les deux braquages de la même boutique, le complice à l'intérieur, la longue enquête de la police judiciaire, le procès de 2015… et imagine : et si le vigile n'avait jamais parlé ?
+hashtags: ["#casse", "#paris", "#bijoux", "#histoirevraie", "#etsi"]
+tags: [braquage harry winston 2008, avenue montaigne, plus gros vol de bijoux france, braqueurs déguisés en femmes, casses célèbres, histoire vraie, marmila, et si]
+pinnedQuestion: "Tu penses que 279 bijoux retrouvés sur 900, c'est une victoire ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2008 }
+introAfter: cold-open
+outro:
+  narration: "Des perruques, une boutique de luxe et des centaines de bijoux envolés. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: city, mood: night }
+
+scenes:
+  - id: cold-open
+    chapter: "Avenue Montaigne"
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 600, h: 520, color: "#e9dfcc" }
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 271, color: "#ff6fb5", actions: [{ at: 0, action: walk }] }
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 272, color: "#ff6fb5", actions: [{ at: 0, action: walk }] }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@femmes", action: shock }
+    chips:
+      - { at: 0.3, label: "Paris, 4 décembre 2008", icon: calendar }
+    narration: "Paris, un jeudi de décembre 2008. Avenue Montaigne, l'une des rues les plus chics du monde. Plusieurs personnes entrent dans la boutique du joaillier Harry Winston. Elles ressemblent à des clientes élégantes, avec de longs cheveux. Sauf que ce ne sont pas des *femmes*."
+
+  - id: hold-up
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: gem, emptyAt: "@vitrines" }
+      - { type: vitrine, x: 1450, y: 820, item: crown, emptyAt: "@vitrines+0.4" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Ce sont des hommes armés, déguisés avec des perruques. Ils menacent les employés et vident les *vitrines* et les coffres. En moins de vingt minutes, ils repartent avec des centaines de bijoux et de montres."
+
+  - id: record
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "85 M€", sub: "DÉCLARÉS", color: "#ffd447", at: "@millions" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Le montant déclaré aux assurances donne le vertige : environ quatre-vingt-cinq *millions* d'euros. C'est, à l'époque, le plus gros vol de bijoux jamais commis en France."
+
+  - id: staff
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1150, y: 820, s: 0.85, facing: -1, seed: 276, actions: [{ at: 0, action: scared }] }
+      - { type: pal, x: 1450, y: 820, s: 0.85, facing: -1, seed: 277, actions: [{ at: 0, action: scared }] }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@peur", action: think }
+    narration: "On parle souvent des millions. Mais n'oublions pas les employés, menacés avec des armes, dans un endroit où ils venaient simplement travailler. Pour eux, ces minutes-là ont été une vraie *peur*, qui ne s'efface pas avec la fin de l'enquête."
+
+  # ------------------------------------------------------------------ la boutique
+  - id: boutique
+    chapter: "La boutique"
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 450, s: 0.7, float: true }
+      - { type: gem, x: 1500, y: 430, s: 0.6, color: "#ffd447", float: true }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@stars", action: point }
+    narration: "Harry Winston, c'est un joaillier américain légendaire, connu dans le monde entier pour ses diamants exceptionnels et ses clients célèbres, des *stars* aux têtes couronnées. Sa boutique parisienne est à deux pas des Champs-Élysées. Un écrin de luxe, et forcément, une cible."
+
+  - id: first
+    chapter: "Le premier braquage"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, from: 2007, to: 2008, at: 0.3, dur: 2, label: "DÉJÀ ?" }
+      - { type: badge, x: 1700, y: 700, r: 90, text: "20 M€+", sub: "2007", color: "#ff4d5e", at: "@premier" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Et le plus incroyable, c'est que ce n'était pas le *premier* braquage. Un an plus tôt, en octobre 2007, la même boutique avait déjà été attaquée, avec un butin de plus de vingt millions d'euros. Deux fois, au même endroit, en à peine plus d'un an. Pour une maison aussi prestigieuse, c'est un énorme choc."
+
+  - id: they-knew
+    background: { type: museum, mood: night, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 280, w: 760, h: 300, size: 44, step: 0.8, at: 0.4, title: "ILS SAVAIENT", lines: ["les noms des employés", "où étaient les coffres"] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@intérieur", action: point }
+    narration: "Ce qui frappe les enquêteurs, c'est que les braqueurs savaient tout. Le prénom de certains employés, l'endroit exact des coffres. Une seule explication possible : quelqu'un, à l'*intérieur*, les avait renseignés."
+
+  # ------------------------------------------------------------------ l'enquête
+  - id: brb
+    chapter: "L'enquête"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1200, y: 470, s: 0.9, screen: chat }
+      - { type: cctv, x: 1650, y: 200, facing: -1 }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@patience", action: point }
+    narration: "L'affaire est confiée à la brigade de répression du banditisme de la police judiciaire de Paris. Ses enquêteurs savent qu'un butin pareil est très difficile à revendre. Alors ils misent sur la *patience* : tôt ou tard, quelqu'un va essayer d'écouler les bijoux."
+
+  - id: hard-sell
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1200, y: 460, s: 0.8, float: true, label: "TROP CONNU" }
+      - { type: icon, icon: cross, x: 1600, y: 420, s: 1.0, at: "@vendre" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Car voler un bijou célèbre, c'est une chose. Le *vendre*, c'en est une autre. Chaque grande pièce est connue, photographiée, parfois même gravée. Aucun bijoutier honnête ne l'achètera. Les voleurs doivent passer par des receleurs, qui paient une petite partie de la valeur… et qui laissent des traces."
+
+  - id: june
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.3 }
+      - { type: badge, x: 1700, y: 330, r: 100, text: "25", sub: "ARRESTATIONS", color: "#2f8cff", at: "@vingt-cinq" }
+    bix:
+      - { at: 0, action: point }
+    chips:
+      - { at: 0.3, label: "Juin 2009", icon: calendar }
+    narration: "Et c'est ce qui arrive. En juin 2009, pendant une transaction autour de bijoux volés, la police passe à l'action. En deux jours, *vingt-cinq* personnes sont interpellées en région parisienne. On retrouve des bijoux, des armes et deux cent cinquante mille euros en liquide."
+
+  - id: garden
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1250, y: 650, s: 0.5 }
+      - { type: icon, icon: check, x: 1600, y: 420, s: 1.0, at: "@retrouvée" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Petit à petit, une partie du butin est *retrouvée*. Mais une grande partie a déjà disparu, probablement démontée, retaillée ou partie à l'étranger. Une bague célèbre peut devenir, en quelques heures, une poignée de pierres anonymes."
+
+  - id: joined
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 300, w: 720, h: 240, size: 44, step: 0.8, at: 0.4, title: "UN SEUL DOSSIER", lines: ["octobre 2007", "décembre 2008"] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@mêmes", action: point }
+    narration: "L'enquête montre que certains des *mêmes* hommes ont participé aux deux braquages. Les deux affaires sont donc réunies en un seul dossier. La même boutique, la même équipe en partie, et la même source d'information à l'intérieur."
+
+  # ------------------------------------------------------------------ le procès
+  - id: trial
+    chapter: "Le procès"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@huit", label: "9 MOIS À 15 ANS" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.3, label: "Février 2015", icon: calendar }
+    narration: "Le procès des deux braquages s'ouvre en 2015 devant la cour d'assises de Paris. Au bout, *huit* hommes sont condamnés, à des peines allant de neuf mois de prison à quinze ans de réclusion criminelle."
+
+  - id: guard
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 275, color: "#2b3a7a", actions: [{ at: 0, action: facepalm }] }
+      - { type: gavel, x: 1650, y: 520, s: 0.7, hitAt: "@vigile", label: "5 ANS" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Parmi eux, un ancien *vigile* de la boutique. Il a reconnu avoir donné des informations aux braqueurs. Il est condamné à cinq ans de prison, dont trois avec sursis. L'homme qui devait protéger les bijoux avait ouvert la porte aux voleurs. Le plus lourd, quinze ans de réclusion, est prononcé contre l'homme présenté comme l'organisateur."
+
+  - id: numbers
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: bars, x: 1250, y: 760, w: 600, h: 380, values: [900, 279], labels: ["volés", "retrouvés"], display: ["≈ 900", "279"], at: 0.4 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Et le bilan final ? Sur environ neuf cents bijoux volés lors des deux braquages, seuls deux cent soixante-dix-neuf ont été *retrouvés*. Les autres se sont évaporés. Des colliers, des bagues, des montres de collection, peut-être dispersés aux quatre coins du monde, ou dormant encore dans une cachette."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-guard
+    chapter: "Et si le vigile n'avait rien dit ?"
+    transition: pop
+    background: { type: museum, wall: "#2b3a7a", bench: false }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 275, color: "#2b3a7a", actions: [{ at: 0, action: idle }, { at: "@non", action: wave }] }
+      - { type: icon, icon: check, x: 1300, y: 330, s: 1.0, at: "@non" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@non", action: cheer }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si le vigile avait dit *non* ? Dans notre version imaginaire, les braqueurs ne connaissent ni les coffres ni les noms. Ils hésitent, ils tâtonnent, ils perdent du temps… et une alarme a le temps de sonner. Toute l'histoire repose sur une information donnée par quelqu'un de confiance."
+
+  - id: whatif-wigs
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1650, y: 150, facing: -1 }
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 271, color: "#ff6fb5", actions: [{ at: 0, action: walk }] }
+    bix:
+      - { at: 0, action: laugh }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et pourquoi des *perruques* ? Pour tromper les caméras et les témoins, et pour entrer sans attirer l'attention dans une rue de luxe. Mais aujourd'hui, avec les caméras partout et l'analyse des images, un déguisement ne suffit plus. Dans notre version moderne, les perruques auraient sans doute fait rire… les enquêteurs."
+
+  - id: whatif-today
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1250, y: 470, s: 1.0, screen: map, at: "@téléphone" }
+      - { type: cctv, x: 1700, y: 160, facing: -1 }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si les mêmes braqueurs tentaient leur chance aujourd'hui ? Dans notre version imaginaire, chaque *téléphone* garde la trace de ses déplacements, chaque rue est filmée, et les bijoux de luxe sont de plus en plus souvent marqués de façon invisible. Le casse serait peut-être possible… mais le plus dur commencerait juste après."
+
+  - id: lesson
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["la confiance", "vaut plus qu'un coffre"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le braquage d'Harry Winston montre une chose : les vitrines blindées et les coffres ne servent à rien si l'information fuit. Dans les grands casses, le maillon le plus fragile n'est presque jamais une *serrure*. C'est presque toujours une personne."
+
+thumbnail:
+  title: ["85 MILLIONS", "DE BIJOUX"]
+  accent: 0
+  subtitle: "DÉGUISÉS EN FEMMES"
+  background: { type: museum, wall: "#2b3a7a", bench: false }
+  props:
+    - { type: vitrine, x: 1250, y: 980, item: gem, s: 1.4, empty: true }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Tendance Ouest / AFP — Braquages Harry Winston : de 9 mois à 15 ans pour les huit accusés ; 900 bijoux volés, 279 récupérés ; ancien vigile condamné : https://www.tendanceouest.com/actualite-95933-paris-afp-braquages-de-la-joaillerie-harry-winston-de-9-mois-a-15-ans-pour-les-huit-accuses"
+  - "FashionUnited — Vol Harry Winston : 25 interpellations (juin 2009, 250 000 € en espèces ; les braqueurs connaissaient les noms des employés) : https://fashionunited.fr/actualite/mode/vol-harry-winston-25-interpellations/2009063017350"
+  - "FashionUnited — Les gros braquages de bijouteries de luxe en France (moins de vingt minutes, 2008 record) : https://fashionunited.fr/actualite/retail/les-gros-braquages-de-bijouteries-de-luxe-en-france-depuis-15-ans/2023080232779"
+  - "FashionNetwork — Les plus gros vols de bijoux (85 M€ en 2008 ; plus de 20 M€ le 6 octobre 2007) : https://fr.fashionnetwork.com/news/Les-plus-gros-vols-de-bijoux,64016.html"
+  - "Washington Times / AP — Robbers in drag steal $108 million in jewels (85 millions d'euros déclarés) : https://www.washingtontimes.com/news/2008/dec/6/robbers-in-drag-steal-108-million-in-jewels/"
+  - "Fox News / AP — 8 convicted over Paris heists by robbers in disguise : https://www.foxnews.com/world/8-convicted-over-paris-heists-by-robbers-in-disguise-and-drag-at-harry-winston-jewelry-shop"

@@ -1,0 +1,75 @@
+# Vol de la porte peinte par Banksy au Bataclan, nuit du 25 au 26 janvier 2019. Retrouvée en Italie (juin 2020) ; huit hommes condamnés (juin 2022). Aucun nom.
+id: mm-s15-banksy-bataclan
+format: short
+channel: marmila
+language: fr
+title: "Ils ont volé une PORTE… peinte par Banksy 🚪"
+hook: "ILS ONT VOLÉ UNE PORTE"
+question: "Tu penses qu'une œuvre de rue doit rester dans la rue ?"
+description: |
+  Paris, 2019 : une porte du Bataclan, peinte par Banksy en hommage aux victimes du 13-Novembre, disparaît en pleine nuit. Elle sera retrouvée un an et demi plus tard… dans un grenier en Italie.
+hashtags: ["#casse", "#banksy", "#paris", "#streetart", "#etsi"]
+tags: [banksy bataclan, porte banksy volée, vol oeuvre street art, paris 2019, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2019 }
+scenes:
+  - id: open
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 240, h: 380, art: portrait, stolenAt: 2.2 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Des voleurs ont emporté une *porte*. Pas n'importe laquelle : une porte peinte par Banksy."
+  - id: hommage
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 240, h: 380, art: portrait }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Paris, 2018", icon: calendar }
+    narration: "En 2018, l'artiste peint au pochoir une jeune fille triste sur une sortie de secours du Bataclan, en *hommage* aux victimes des attentats du 13 novembre 2015."
+  - id: nuit
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 240, h: 380, art: portrait, stolenAt: "@découpent" }
+      - { type: clock, x: 1650, y: 330, r: 80, time: "4:00", speed: 2 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Nuit du 25 au 26 janvier 2019", icon: clock }
+    narration: "Dans la nuit, des hommes cagoulés *découpent* la porte et l'emportent dans une camionnette. L'émotion est immense."
+  - id: italie
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: house, x: 1250, y: 820, s: 1.0 }
+      - { type: icon, icon: check, x: 1250, y: 380, s: 1.0, at: "@grenier" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Un an et demi plus tard, la police italienne, avec les enquêteurs français, la retrouve dans le *grenier* d'une ferme des Abruzzes."
+  - id: proces
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "COUPABLES" }
+    bix:
+      - { at: 0, action: present }
+    narration: "En 2022, huit hommes sont *condamnés* à Paris pour l'avoir volée ou transportée. L'œuvre, elle, est rentrée en France."
+sources:
+  - "Europe 1 — Vol d'un Banksy au Bataclan : huit hommes condamnés : https://www.europe1.fr/node/82243"
+  - "La Libre / AFP — L'Italie a restitué à la France un Banksy volé au Bataclan (retrouvé dans les Abruzzes) : https://www.lalibre.be/international/europe/2020/07/14/litalie-a-restitue-a-la-france-un-banksy-vole-au-bataclan-4ONTOPSFLFCP7JTZLRF2ZJ64E4/"
+  - "Numéro — L'œuvre retrouvée dans le grenier d'une maison italienne : https://numero.com/art/art-art/a-stolen-work-by-banksy-resurfaces-in-an-italian-loft/"
+  - "The Art Newspaper — Eight men found guilty of Banksy theft at Bataclan : https://www.theartnewspaper.com/2022/06/24/eight-men-found-guilty-of-banksy-theft-at-bataclan-in-paris"
