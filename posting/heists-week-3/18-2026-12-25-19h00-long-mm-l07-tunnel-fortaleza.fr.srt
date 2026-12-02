@@ -1,0 +1,859 @@
+1
+00:00:00,450 --> 00:00:02,370
+Fortaleza, au Brésil,
+
+2
+00:00:02,390 --> 00:00:04,926
+un lundi matin d’août 2005.
+
+3
+00:00:04,946 --> 00:00:06,415
+Les employés de la Banque
+
+4
+00:00:06,415 --> 00:00:08,150
+centrale ouvrent la salle forte.
+
+5
+00:00:08,170 --> 00:00:09,561
+Et ils découvrent un énorme
+
+6
+00:00:09,561 --> 00:00:10,684
+trou dans le sol.
+
+7
+00:00:13,684 --> 00:00:15,144
+Pendant le week-end,
+
+8
+00:00:15,164 --> 00:00:16,201
+quelqu’un est venu par en
+
+9
+00:00:16,201 --> 00:00:17,538
+dessous, et a emporté près
+
+10
+00:00:17,538 --> 00:00:18,713
+de cent soixante-cinq millions
+
+11
+00:00:18,713 --> 00:00:19,431
+de reais.
+
+12
+00:00:19,451 --> 00:00:20,241
+En billets,
+
+13
+00:00:20,261 --> 00:00:21,624
+ça pèse environ trois tonnes
+
+14
+00:00:21,624 --> 00:00:22,321
+et demie.
+
+15
+00:00:22,341 --> 00:00:23,325
+C’est le plus grand vol
+
+16
+00:00:23,325 --> 00:00:24,940
+de banque de l’histoire du Brésil.
+
+17
+00:00:24,960 --> 00:00:26,480
+Et le plus incroyable,
+
+18
+00:00:26,500 --> 00:00:27,604
+c’est la façon dont tout
+
+19
+00:00:27,604 --> 00:00:29,168
+a commencé.
+
+20
+00:00:29,188 --> 00:00:30,898
+Pour comprendre l’audace,
+
+21
+00:00:30,918 --> 00:00:31,874
+il faut savoir ce qu’est
+
+22
+00:00:31,874 --> 00:00:32,581
+cet endroit.
+
+23
+00:00:32,601 --> 00:00:34,031
+La Banque centrale,
+
+24
+00:00:34,051 --> 00:00:35,335
+c’est la banque des banques.
+
+25
+00:00:35,355 --> 00:00:36,828
+Elle ne reçoit pas de clients.
+
+26
+00:00:36,848 --> 00:00:37,919
+Elle stocke les billets de
+
+27
+00:00:37,919 --> 00:00:38,898
+toute une région,
+
+28
+00:00:38,918 --> 00:00:39,828
+les vérifie,
+
+29
+00:00:39,848 --> 00:00:40,929
+les remplace.
+
+30
+00:00:40,949 --> 00:00:42,081
+On la considérait comme l’un
+
+31
+00:00:42,081 --> 00:00:43,178
+des bâtiments les plus sûrs
+
+32
+00:00:43,178 --> 00:00:44,733
+de la ville.
+
+33
+00:00:44,753 --> 00:00:45,943
+Trois tonnes et demie,
+
+34
+00:00:45,963 --> 00:00:46,831
+c’est à peu près le
+
+35
+00:00:46,831 --> 00:00:48,270
+poids de deux ou trois voitures.
+
+36
+00:00:48,290 --> 00:00:49,861
+Imagine devoir déplacer tout
+
+37
+00:00:49,861 --> 00:00:51,210
+ça, en silence,
+
+38
+00:00:51,230 --> 00:00:52,351
+sans que personne dans la
+
+39
+00:00:52,351 --> 00:00:53,396
+rue ne remarque quoi que
+
+40
+00:00:53,396 --> 00:00:53,852
+ce soit.
+
+41
+00:00:54,853 --> 00:00:56,844
+Revenons quelques mois en arrière.
+
+42
+00:00:56,864 --> 00:00:58,164
+Au printemps 2005,
+
+43
+00:00:58,184 --> 00:00:59,694
+dans une rue du centre-ville,
+
+44
+00:00:59,714 --> 00:01:00,941
+à quelques dizaines de mètres
+
+45
+00:01:00,941 --> 00:01:02,244
+de la Banque centrale,
+
+46
+00:01:02,264 --> 00:01:04,258
+des hommes louent une petite maison.
+
+47
+00:01:04,278 --> 00:01:05,819
+Ils repeignent la façade en
+
+48
+00:01:05,819 --> 00:01:07,068
+vert, installent une enseigne,
+
+49
+00:01:07,088 --> 00:01:08,671
+et annoncent l’ouverture d’une
+
+50
+00:01:08,671 --> 00:01:10,723
+entreprise de gazon synthétique.
+
+51
+00:01:11,724 --> 00:01:13,788
+C’est une couverture parfaite.
+
+52
+00:01:13,808 --> 00:01:15,578
+Une entreprise de jardinage,
+
+53
+00:01:15,598 --> 00:01:17,055
+ça explique les allées et
+
+54
+00:01:17,055 --> 00:01:18,388
+venues, les camionnettes,
+
+55
+00:01:18,408 --> 00:01:19,531
+les sacs de terre qui
+
+56
+00:01:19,531 --> 00:01:20,852
+sortent de la maison.
+
+57
+00:01:20,872 --> 00:01:22,119
+Personne dans le quartier ne
+
+58
+00:01:22,119 --> 00:01:23,088
+trouve ça bizarre.
+
+59
+00:01:23,108 --> 00:01:23,858
+Après tout,
+
+60
+00:01:23,878 --> 00:01:25,113
+qui se méfierait d’un marchand
+
+61
+00:01:25,113 --> 00:01:25,622
+de pelouse ?
+
+62
+00:01:26,622 --> 00:01:27,838
+Selon l’un des hommes arrêtés
+
+63
+00:01:27,838 --> 00:01:28,532
+plus tard,
+
+64
+00:01:28,552 --> 00:01:29,412
+la police,
+
+65
+00:01:29,432 --> 00:01:30,889
+la compagnie d’électricité et
+
+66
+00:01:30,889 --> 00:01:32,125
+même les services d’hygiène
+
+67
+00:01:32,125 --> 00:01:33,516
+seraient passés dans la maison
+
+68
+00:01:33,516 --> 00:01:34,730
+pendant cette période.
+
+69
+00:01:34,750 --> 00:01:36,102
+Et ils n’auraient rien remarqué.
+
+70
+00:01:37,102 --> 00:01:38,092
+Car sous la maison,
+
+71
+00:01:38,112 --> 00:01:39,412
+pendant environ trois mois,
+
+72
+00:01:39,432 --> 00:01:40,889
+la bande creuse un tunnel.
+
+73
+00:01:40,909 --> 00:01:42,149
+Il passe sous une grande
+
+74
+00:01:42,149 --> 00:01:43,436
+avenue et mesure près de
+
+75
+00:01:43,436 --> 00:01:44,469
+quatre-vingts mètres,
+
+76
+00:01:44,489 --> 00:01:45,646
+jusque sous la salle forte
+
+77
+00:01:45,646 --> 00:01:46,357
+de la banque.
+
+78
+00:01:47,357 --> 00:01:48,498
+Les enquêteurs racontent qu’il
+
+79
+00:01:48,498 --> 00:01:49,957
+était étayé avec du bois,
+
+80
+00:01:49,977 --> 00:01:51,932
+équipé de lumière et de ventilation.
+
+81
+00:01:51,952 --> 00:01:53,392
+Un vrai chantier souterrain,
+
+82
+00:01:53,412 --> 00:01:55,305
+caché derrière une boutique de gazon.
+
+83
+00:01:55,325 --> 00:01:56,165
+Pendant ce temps,
+
+84
+00:01:56,185 --> 00:01:57,733
+au-dessus, la circulation
+
+85
+00:01:57,733 --> 00:01:58,715
+passe normalement,
+
+86
+00:01:58,735 --> 00:02:00,065
+les gens vont au travail,
+
+87
+00:02:00,085 --> 00:02:01,097
+et personne ne se doute
+
+88
+00:02:01,097 --> 00:02:02,536
+de rien.
+
+89
+00:02:02,556 --> 00:02:03,796
+Le vendredi soir,
+
+90
+00:02:03,816 --> 00:02:04,966
+la banque ferme.
+
+91
+00:02:04,986 --> 00:02:06,718
+Personne n’y travaille avant lundi.
+
+92
+00:02:06,738 --> 00:02:08,178
+Pendant tout le week-end,
+
+93
+00:02:08,198 --> 00:02:08,998
+sans un seul coup de
+
+94
+00:02:08,998 --> 00:02:10,488
+feu, sans alarme,
+
+95
+00:02:10,508 --> 00:02:11,693
+les billets quittent la salle
+
+96
+00:02:11,693 --> 00:02:14,128
+forte et passent par le tunnel.
+
+97
+00:02:14,148 --> 00:02:15,108
+Et ils ne prennent pas
+
+98
+00:02:15,108 --> 00:02:16,218
+n’importe quels billets :
+
+99
+00:02:16,238 --> 00:02:17,854
+des billets de cinquante reais
+
+100
+00:02:17,854 --> 00:02:18,728
+déjà usagés,
+
+101
+00:02:18,748 --> 00:02:19,975
+rapportés à la banque pour
+
+102
+00:02:19,975 --> 00:02:20,838
+être vérifiés.
+
+103
+00:02:20,858 --> 00:02:22,580
+Résultat, la banque n’a pas
+
+104
+00:02:22,580 --> 00:02:23,633
+noté leurs numéros.
+
+105
+00:02:23,653 --> 00:02:25,120
+Impossible de savoir lesquels
+
+106
+00:02:25,120 --> 00:02:26,928
+ont été volés.
+
+107
+00:02:26,948 --> 00:02:27,798
+Le lundi,
+
+108
+00:02:27,818 --> 00:02:29,562
+le choc est national.
+
+109
+00:02:29,582 --> 00:02:31,454
+La Banque centrale annonce le
+
+110
+00:02:31,454 --> 00:02:32,572
+chiffre exact :
+
+111
+00:02:32,592 --> 00:02:34,028
+cent soixante-quatre virgule
+
+112
+00:02:34,028 --> 00:02:35,659
+sept millions de reais.
+
+113
+00:02:35,679 --> 00:02:36,430
+Et pire encore,
+
+114
+00:02:36,430 --> 00:02:37,459
+selon la presse,
+
+115
+00:02:37,479 --> 00:02:39,201
+cet argent n’était même pas assuré.
+
+116
+00:02:40,201 --> 00:02:41,621
+Mais trois tonnes de billets,
+
+117
+00:02:41,641 --> 00:02:43,285
+c’est très difficile à cacher.
+
+118
+00:02:43,305 --> 00:02:44,645
+Quelques jours plus tard,
+
+119
+00:02:44,665 --> 00:02:45,934
+la police routière arrête un
+
+120
+00:02:45,934 --> 00:02:47,008
+camion porte-voitures dans
+
+121
+00:02:47,008 --> 00:02:48,204
+l’État du Minas Gerais.
+
+122
+00:02:48,224 --> 00:02:49,391
+Les voitures auraient été
+
+123
+00:02:49,391 --> 00:02:50,934
+achetées avec l’argent volé,
+
+124
+00:02:50,954 --> 00:02:52,236
+et des millions sont retrouvés
+
+125
+00:02:52,236 --> 00:02:54,662
+cachés à l’intérieur de véhicules.
+
+126
+00:02:54,682 --> 00:02:55,776
+Dans la fausse boutique de
+
+127
+00:02:55,776 --> 00:02:57,574
+gazon, la police fédérale
+
+128
+00:02:57,574 --> 00:02:58,742
+relève des empreintes
+
+129
+00:02:58,742 --> 00:03:00,502
+digitales, trouve des outils,
+
+130
+00:03:00,522 --> 00:03:01,302
+des vêtements,
+
+131
+00:03:01,322 --> 00:03:02,415
+de la nourriture.
+
+132
+00:03:02,435 --> 00:03:03,115
+Peu à peu,
+
+133
+00:03:03,135 --> 00:03:04,255
+les noms apparaissent,
+
+134
+00:03:04,275 --> 00:03:05,128
+et les arrestations
+
+135
+00:03:05,128 --> 00:03:07,486
+commencent, partout dans le pays.
+
+136
+00:03:07,506 --> 00:03:08,656
+Au fil des années,
+
+137
+00:03:08,676 --> 00:03:10,312
+la justice fédérale condamne
+
+138
+00:03:10,312 --> 00:03:11,996
+environ cent vingt personnes,
+
+139
+00:03:12,016 --> 00:03:13,225
+pour le vol lui-même ou
+
+140
+00:03:13,225 --> 00:03:14,760
+pour avoir blanchi l’argent.
+
+141
+00:03:14,780 --> 00:03:15,934
+Certains écopent de dizaines
+
+142
+00:03:15,934 --> 00:03:17,020
+d’années de prison,
+
+143
+00:03:17,040 --> 00:03:18,246
+même si beaucoup de peines
+
+144
+00:03:18,246 --> 00:03:20,500
+ont été réduites ensuite.
+
+145
+00:03:20,520 --> 00:03:21,423
+Et l’argent ?
+
+146
+00:03:21,443 --> 00:03:22,776
+Sur près de cent soixante-cinq
+
+147
+00:03:22,776 --> 00:03:24,142
+millions, un peu plus de
+
+148
+00:03:24,142 --> 00:03:25,089
+trente et un millions
+
+149
+00:03:25,089 --> 00:03:26,453
+seulement ont été retrouvés.
+
+150
+00:03:26,473 --> 00:03:27,780
+Le reste s’est dispersé dans
+
+151
+00:03:27,780 --> 00:03:28,623
+tout le pays :
+
+152
+00:03:28,643 --> 00:03:30,143
+caché, dépensé,
+
+153
+00:03:30,163 --> 00:03:31,231
+ou blanchi dans des achats
+
+154
+00:03:31,231 --> 00:03:31,795
+de voitures,
+
+155
+00:03:31,795 --> 00:03:32,983
+de maisons et de commerces.
+
+156
+00:03:33,983 --> 00:03:35,346
+La presse brésilienne parle
+
+157
+00:03:35,346 --> 00:03:36,498
+d’un butin maudit.
+
+158
+00:03:36,518 --> 00:03:37,892
+Cet argent a attiré d’autres
+
+159
+00:03:37,892 --> 00:03:39,768
+criminels : selon les médias,
+
+160
+00:03:39,788 --> 00:03:40,952
+plusieurs personnes liées à la
+
+161
+00:03:40,952 --> 00:03:42,009
+bande ont été enlevées par
+
+162
+00:03:42,009 --> 00:03:42,694
+la suite.
+
+163
+00:03:42,714 --> 00:03:44,034
+Et vingt ans plus tard,
+
+164
+00:03:44,054 --> 00:03:45,377
+la police arrête encore des
+
+165
+00:03:45,377 --> 00:03:47,471
+gens liés à cette affaire.
+
+166
+00:03:47,491 --> 00:03:48,873
+L’affaire a tellement marqué
+
+167
+00:03:48,873 --> 00:03:50,537
+le Brésil qu’elle a inspiré
+
+168
+00:03:50,537 --> 00:03:51,301
+un film,
+
+169
+00:03:51,321 --> 00:03:52,844
+puis une série documentaire.
+
+170
+00:03:52,864 --> 00:03:54,256
+Mais derrière l’image du casse
+
+171
+00:03:54,256 --> 00:03:55,719
+parfait, il y a surtout
+
+172
+00:03:55,719 --> 00:03:56,751
+l’histoire d’une bande qui a
+
+173
+00:03:56,751 --> 00:03:57,924
+vite perdu le contrôle de
+
+174
+00:03:57,924 --> 00:03:59,656
+son propre butin.
+
+175
+00:03:59,676 --> 00:04:00,930
+Imaginons.
+
+176
+00:04:00,950 --> 00:04:01,908
+Et si la banque avait
+
+177
+00:04:01,908 --> 00:04:03,615
+noté le numéro de chaque billet ?
+
+178
+00:04:03,635 --> 00:04:05,305
+Dans notre version imaginaire,
+
+179
+00:04:05,325 --> 00:04:06,990
+chaque billet dépensé devient
+
+180
+00:04:06,990 --> 00:04:07,930
+un indice.
+
+181
+00:04:07,950 --> 00:04:09,630
+Une voiture payée en liquide,
+
+182
+00:04:09,650 --> 00:04:10,550
+un appartement,
+
+183
+00:04:10,570 --> 00:04:11,550
+un repas :
+
+184
+00:04:11,570 --> 00:04:12,680
+tout mène aux voleurs.
+
+185
+00:04:12,700 --> 00:04:13,881
+Le casse du siècle se
+
+186
+00:04:13,881 --> 00:04:15,169
+transforme en piège géant.
+
+187
+00:04:16,170 --> 00:04:17,247
+Et si un simple voisin
+
+188
+00:04:17,247 --> 00:04:18,343
+s’était demandé pourquoi une
+
+189
+00:04:18,343 --> 00:04:19,534
+boutique de gazon ne vendait
+
+190
+00:04:19,534 --> 00:04:20,550
+jamais de gazon ?
+
+191
+00:04:20,570 --> 00:04:22,090
+Dans ce monde imaginaire,
+
+192
+00:04:22,110 --> 00:04:23,365
+une seule question curieuse
+
+193
+00:04:23,365 --> 00:04:24,123
+arrête tout.
+
+194
+00:04:24,143 --> 00:04:25,047
+La leçon ?
+
+195
+00:04:25,067 --> 00:04:26,070
+Les plus grands plans tiennent
+
+196
+00:04:26,070 --> 00:04:27,040
+souvent à ce que personne
+
+197
+00:04:27,040 --> 00:04:28,010
+ne se pose de questions.
+
+198
+00:04:29,010 --> 00:04:30,153
+Le casse de Fortaleza a
+
+199
+00:04:30,153 --> 00:04:31,690
+été préparé pendant des mois,
+
+200
+00:04:31,710 --> 00:04:32,836
+mais la bande n’a profité
+
+201
+00:04:32,836 --> 00:04:33,852
+de l’argent que très peu
+
+202
+00:04:33,852 --> 00:04:34,478
+de temps.
+
+203
+00:04:34,498 --> 00:04:36,058
+Arrestations, enlèvements,
+
+204
+00:04:36,078 --> 00:04:37,328
+prison : pour la plupart
+
+205
+00:04:37,328 --> 00:04:37,828
+d’entre eux,
+
+206
+00:04:37,848 --> 00:04:39,168
+ce butin a surtout apporté
+
+207
+00:04:39,168 --> 00:04:39,696
+des ennuis.
+
+208
+00:04:41,097 --> 00:04:42,557
+Une fausse boutique de gazon,
+
+209
+00:04:42,577 --> 00:04:43,908
+un tunnel et trois tonnes
+
+210
+00:04:43,908 --> 00:04:45,193
+et demie de billets.
+
+211
+00:04:45,213 --> 00:04:46,217
+Si tu as aimé cette
+
+212
+00:04:46,217 --> 00:04:47,808
+histoire, abonne-toi pour plus
+
+213
+00:04:47,808 --> 00:04:48,973
+de vidéos intéressantes,
+
+214
+00:04:48,993 --> 00:04:50,569
+et dis-moi en commentaire quel
+
+215
+00:04:50,569 --> 00:04:52,048
+casse tu veux voir ensuite.

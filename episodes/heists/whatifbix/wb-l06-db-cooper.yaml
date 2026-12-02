@@ -21,10 +21,10 @@ outro:
 scenes:
   - id: cold-open
     chapter: "A night jump"
-    background: { type: sky }
+    background: { type: sky, mood: night }
     bixStart: [380, 820]
     props:
-      - { type: vehicle, kind: plane, from: [-300, 300], to: [2300, 260], at: 0.2, dur: 6, s: 1.1 }
+      - { type: vehicle, kind: plane, from: [200, 320], to: [2300, 260], at: 0.2, dur: 14, s: 1.1 }
     bix:
       - { at: 0, action: idle }
       - { at: "@vanished", action: shock }
@@ -33,7 +33,7 @@ scenes:
     narration: "On a stormy night in 1971, somewhere above the forests of the American Northwest, a man stepped out of the back of a passenger jet with two hundred thousand dollars strapped to his body. Then he *vanished*. More than fifty years later, nobody can say for sure who he was."
 
   - id: only
-    background: { type: sky }
+    background: { type: sky, mood: night }
     bixStart: [380, 820]
     props:
       - { type: badge, x: 1300, y: 420, r: 150, text: "ONLY ONE", sub: "UNSOLVED", color: "#ffd447", at: "@unsolved" }
