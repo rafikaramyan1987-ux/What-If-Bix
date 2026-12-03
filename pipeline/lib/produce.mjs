@@ -109,10 +109,30 @@ export const openRenderer = async () => {
   /** Render a manifest (silent, CRF 18) and mux it with an audio mix. */
   const video = async (manifest, mixFile, out, tmp, onProgress) => {
     const comp = await selectComposition({ serveUrl, id: 'Episode', inputProps: manifest, browserExecutable });
-    await renderMedia({
-      composition: comp, serveUrl, codec: 'h264', outputLocation: tmp, inputProps: manifest,
-      browserExecutable, concurrency, crf: 18, muted: true, pixelFormat: 'yuv420p', onProgress,
-    });
+    // Resumable: render in ~60 s chunks keyed by a manifest hash, so an interrupted
+    // long render continues where it stopped instead of starting over.
+    const { createHash } = await import('node:crypto');
+    const key = createHash('sha1').update(JSON.stringify(manifest)).digest('hex').slice(0, 12);
+    const chunkDir = path.join(path.dirname(tmp), `chunks-${key}`);
+    fs.mkdirSync(chunkDir, { recursive: true });
+    const total = comp.durationInFrames;
+    const size = 1800;
+    const parts = [];
+    for (let start = 0, n = 0; start < total; start += size, n++) {
+      const end = Math.min(total - 1, start + size - 1);
+      const part = path.join(chunkDir, `part-${String(n).padStart(3, '0')}.mp4`);
+      parts.push(part);
+      if (fs.existsSync(part + '.ok')) continue;
+      await renderMedia({
+        composition: comp, serveUrl, codec: 'h264', outputLocation: part, inputProps: manifest, frameRange: [start, end],
+        browserExecutable, concurrency, crf: 18, muted: true, pixelFormat: 'yuv420p',
+        onProgress: onProgress ? ({ progress }) => onProgress({ progress: (start + progress * (end - start + 1)) / total }) : undefined,
+      });
+      fs.writeFileSync(part + '.ok', '');
+    }
+    const list = path.join(chunkDir, 'list.txt');
+    fs.writeFileSync(list, parts.map((f) => `file '${f}'`).join('\n'));
+    run('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', tmp]);
     run('ffmpeg', ['-y', '-v', 'error', '-i', tmp, '-i', mixFile, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
       '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out]);
   };
