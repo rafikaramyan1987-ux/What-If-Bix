@@ -1,0 +1,73 @@
+# Vol de 299 oiseaux naturalisés au Natural History Museum de Tring, 24 juin 2009. Auteur condamné (2011, prison avec sursis). Aucun nom.
+id: mm-s25-voleur-de-plumes
+format: short
+channel: marmila
+language: fr
+title: "Il a volé 299 oiseaux rares… pour faire des mouches de pêche 🪶"
+hook: "IL A VOLÉ 299 OISEAUX"
+question: "Tu trouves ça plus grave ou moins grave qu'un vol de tableau ?"
+description: |
+  Angleterre, 2009 : un jeune flûtiste entre de nuit dans un musée d'histoire naturelle et repart avec des centaines d'oiseaux rares, certains collectés il y a plus de 150 ans. Son but ? Leurs plumes.
+hashtags: ["#casse", "#oiseaux", "#musee", "#histoirevraie", "#etsi"]
+tags: [vol oiseaux tring 2009, voleur de plumes, natural history museum, mouches de pêche, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2009 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: bird, x: 1250, y: 450, s: 1.4 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Il a volé deux cent quatre-vingt-dix-neuf oiseaux. Pas pour l'argent… enfin, pas seulement. Pour leurs *plumes*."
+  - id: musee
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: bird, x: 1100, y: 450, s: 1.0 }
+      - { type: bird, x: 1450, y: 500, s: 0.9 }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Tring, Angleterre, juin 2009", icon: calendar }
+    narration: "À Tring, près de Londres, un musée d'histoire naturelle conserve des milliers d'oiseaux naturalisés, certains rapportés par de grands *explorateurs* du XIXe siècle."
+  - id: photographe
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: phone, x: 1250, y: 460, s: 0.9 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Un jeune flûtiste américain, étudiant à Londres, visite d'abord le musée en se faisant passer pour un *photographe*. En réalité, il repère les lieux."
+  - id: nuit
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: bird, x: 1250, y: 450, s: 1.0 }
+      - { type: icon, icon: warning, x: 1600, y: 330, s: 0.9, at: "@valise" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Une nuit de juin, il entre par effraction et remplit une *valise* d'oiseaux aux couleurs incroyables. Il veut revendre leurs plumes à des passionnés de mouches de pêche à l'ancienne."
+  - id: arrete
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "COUPABLE" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Il est arrêté en 2010 et plaide coupable. La police retrouve la plupart des oiseaux, mais certains ne sont jamais *revenus*."
+sources:
+  - "Heart (2011) — Man sentenced for bird thefts (299 oiseaux, 24 juin 2009, sursis) : https://www.heart.co.uk/dunstable/news/local/man-sentenced-bird-thefts/"
+  - "Heart (2011) — Bird skin thief ordered to pay £125,000 (visite sous un faux prétexte) : https://www.heart.co.uk/dunstable/news/local/bird-skin-thief-ordered-pay/"
+  - "Smithsonian Magazine — The great feather heist : https://www.smithsonianmag.com/science-nature/great-feather-heist-180968408/"
+  - "Yorkshire Post — La police a récupéré la majorité des oiseaux, certains manquent encore : https://www.yorkshirepost.co.uk/news/american-stole-rare-bird-skins-museum-1949105"

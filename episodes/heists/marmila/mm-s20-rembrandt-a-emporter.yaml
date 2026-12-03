@@ -1,0 +1,75 @@
+# Portrait de Jacob de Gheyn III (Rembrandt), Dulwich Picture Gallery : volé quatre fois entre 1966 et 1983, record Guinness. Aucun nom.
+id: mm-s20-rembrandt-a-emporter
+format: short
+channel: marmila
+language: fr
+title: "Le tableau le plus volé du monde : 4 FOIS ! 🖼️"
+hook: "VOLÉ 4 FOIS !"
+question: "Pourquoi crois-tu que les voleurs l'aiment autant ?"
+description: |
+  À Londres, un petit portrait peint par Rembrandt détient un record incroyable : il a été volé quatre fois, dans le même musée. On l'appelle le « Rembrandt à emporter ».
+hashtags: ["#casse", "#rembrandt", "#record", "#art", "#etsi"]
+tags: [rembrandt à emporter, jacob de gheyn iii, dulwich picture gallery, tableau le plus volé, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1632 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 200, h: 240, art: portrait }
+      - { type: badge, x: 1600, y: 300, r: 100, text: "X4", sub: "RECORD", color: "#ffd447", at: 1.2 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce petit tableau détient un record du monde : c'est le plus *volé* de l'histoire."
+  - id: portrait
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 200, h: 240, art: portrait }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Londres, Dulwich", icon: globe }
+    narration: "C'est un portrait peint par *Rembrandt* en 1632. Il mesure à peine trente centimètres. Assez petit pour tenir sous un manteau."
+  - id: fois
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 1.2 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 200, h: 240, art: portrait, stolenAt: 1.0 }
+      - { type: calendar, x: 1250, y: 820, s: 0.8, from: 1966, to: 1983, at: 1.4, dur: 2, label: "4 VOLS" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Entre 1966 et 1983, il est volé quatre fois dans la même galerie, à Dulwich. On le surnomme le Rembrandt *à emporter*."
+  - id: retours
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [2200, 880], to: [1300, 880], at: 0.2, dur: 1.4, color: "#ffd447" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Et chaque fois, il revient. Un jour, il est rendu de façon anonyme. Une autre fois, la police le retrouve dans un *taxi*. La dernière fois, dans une consigne à bagages en Allemagne."
+  - id: record
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, w: 200, h: 240, art: portrait }
+      - { type: confetti, at: 1.0, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Aujourd'hui, il est mieux protégé, et il figure au livre *Guinness* des records."
+sources:
+  - "Wikipedia — Portrait of Jacob de Gheyn III (volé quatre fois depuis 1966 ; « takeaway Rembrandt ») : https://en.wikipedia.org/wiki/Portrait_of_Jacob_de_Gheyn_III"
+  - "Wikipedia — Dulwich Picture Gallery (retrouvé en 1986 dans une consigne en Allemagne de l'Ouest) : https://en.wikipedia.org/wiki/Dulwich_Picture_Gallery"
+  - "UPI (1981) — A thief walked into the Dulwich Picture Gallery in broad daylight : https://www.upi.com/Archives/1981/08/14/A-thief-walked-into-the-Dulwich-Picture-Gallery-in/5891366609600/"
+  - "Artnet News — Why is this portrait dubbed the 'Takeaway Rembrandt'? (record Guinness) : https://news.artnet.com/art-world/art-bites-most-stolen-paintingtakeaway-rembrandt-2530757"
+  - "The Art Newspaper (2019) — Attempted robbery of Rembrandt paintings at Dulwich : https://www.theartnewspaper.com/2019/11/14/attempted-robbery-of-rembrandt-paintings-at-dulwich-picture-gallery"

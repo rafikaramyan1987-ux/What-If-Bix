@@ -1,0 +1,72 @@
+# Plymouth Mail robbery, Massachusetts, 14 August 1962. Defendants acquitted; unsolved. No names.
+id: wb-s13-plymouth-mail
+format: short
+channel: whatifbix
+language: en
+title: "The government spent MORE solving it than was stolen 🤯"
+hook: "$1.5 MILLION. NEVER FOUND."
+question: "Was it worth it to keep looking?"
+description: |
+  Massachusetts, 1962: a fake police officer stops a U.S. mail truck carrying $1.5 million. The investigation cost more than the loot, and nobody was ever convicted.
+hashtags: ["#heist", "#unsolved", "#truecrime", "#history", "#whatif"]
+tags: [plymouth mail robbery 1962, unsolved heist, mail truck robbery, cold case, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1962 }
+scenes:
+  - id: open
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: armoredtruck, x: 1250, y: 820, s: 0.9, facing: -1, label: "U.S. MAIL" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "The government spent more money investigating this robbery than the robbers actually *stole*."
+  - id: detour
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: armoredtruck, x: 1500, y: 820, s: 0.8, facing: -1, label: "U.S. MAIL", from: [2300, 820], to: [1500, 820], moveAt: 0.2, dur: 1.2 }
+      - { type: pal, x: 1050, y: 820, s: 0.85, facing: 1, seed: 181, color: "#1f4fbf", actions: [{ at: 0, action: wave }] }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Plymouth, 14 August 1962", icon: calendar }
+    narration: "1962, Massachusetts. A mail truck carrying one and a half million dollars is stopped by a man dressed as a *police* officer."
+  - id: gone
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Armed men tie up the two guards and take every *bag* of cash. At the time, the biggest cash robbery in U.S. history."
+  - id: cost
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: bars, x: 1250, y: 760, w: 600, h: 380, values: [1.5, 1.5], labels: ["stolen", "investigation"], display: ["$1.5M", "$1.5M+"], at: 0.3 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Investigators chase every lead for years. By 1968, the Post Office admits the search has cost *more* than the stolen cash."
+  - id: acquitted
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Just before the legal deadline, a few suspects were charged. One disappeared, and the rest were *acquitted*. The money has never been found."
+sources:
+  - "The Boston Globe (10 April 1968) — Detective costs now exceed $1.5 million Plymouth loot: https://www.newspapers.com/newspage/433667258/"
+  - "Real Time 1960s (NYT archive digest) — Mail truck robbery stuns Massachusetts officials: https://www.realtime1960s.com/post/mail-truck-robbery-of-2-million-in-stuns-massachusetts-officials"
+  - "Nevada Appeal (1963) — the biggest U.S. cash haul: $1,551,277 from a mail truck outside Plymouth: https://nnbw.com/news/2016/mar/26/nevada-appeal-at-150-aug-8-1963-bandits-pull-off-g"
+  - "Wikipedia — Plymouth Mail robbery (indictments, acquittals): https://en.wikipedia.org/wiki/Plymouth_Mail_robbery"

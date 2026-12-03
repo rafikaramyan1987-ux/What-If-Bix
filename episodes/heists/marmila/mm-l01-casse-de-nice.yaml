@@ -1,0 +1,288 @@
+# MarMila — Saison « Casses célèbres », vidéo longue 1 (échantillon)
+# Le « casse du siècle » de la Société Générale de Nice (juillet 1976). Albert Spaggiari a reconnu
+# devant le juge, le 30 octobre 1976, être l'instigateur du casse (Larousse, Journal de l'année 1977) ;
+# il s'est évadé le 10 mars 1977 et n'a jamais été repris. Aucun autre nom n'est cité.
+# Le tunnel est raconté au niveau d'un journal télévisé (aucune méthode, aucun outil, aucune mesure utile).
+# Les passages « Et si… » sont clairement présentés comme imaginaires.
+id: mm-l01-casse-de-nice
+format: long
+channel: marmila
+language: fr
+title: "Le casse du siècle : 317 coffres vidés par les égouts de Nice (et si ça avait raté ?)"
+description: |
+  Nice, juillet 1976. Un lundi matin, le directeur de la Société Générale ouvre la salle des coffres : des centaines de coffres sont vides, il reste des restes de repas… et une phrase écrite au mur. Les cambrioleurs sont arrivés par les égouts.
+  Bix raconte le plus célèbre casse de France, l'enquête, l'évasion spectaculaire de son instigateur par la fenêtre d'un juge… puis imagine : et si la pluie avait tout fait rater ? Et si le butin réapparaissait demain ?
+hashtags: ["#casse", "#nice", "#histoirevraie", "#faitdivers", "#etsi"]
+tags: [casse du siècle, casse de nice, société générale nice 1976, spaggiari, gang des égoutiers, casses célèbres, histoire vraie, marmila, et si]
+pinnedQuestion: "À ton avis, où est passé le butin ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1976 }
+introAfter: cold-open
+outro:
+  narration: "Un tunnel, un week-end, et un butin introuvable depuis presque cinquante ans. Si tu as aimé cette enquête, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: vaultroom }
+
+scenes:
+  # ------------------------------------------------------------------ ouverture
+  - id: cold-open
+    chapter: "Lundi matin"
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 7, rows: 4, openAt: "@vides", openCount: 20 }
+      - { type: pal, x: 1650, y: 820, s: 0.85, facing: -1, seed: 3, actions: [{ at: 0, action: idle }, { at: "@vides", action: shock }] }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@vides", action: shock }
+    chips:
+      - { at: 0.3, label: "Nice, juillet 1976", icon: calendar }
+    narration: "Nice, un lundi matin de juillet 1976. Le directeur de la Société Générale descend dans la salle des coffres. Et là, il découvre des centaines de coffres ouverts. Et *vides*."
+
+  - id: message
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1150, y: 260, w: 820, h: 220, size: 52, step: 0.6, at: "@phrase", title: "SUR LE MUR", lines: ["« Sans armes, ni haine,", "ni violence »"] }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@phrase", action: point }
+    texts:
+      - { at: "@siècle", text: "LE CASSE DU SIÈCLE", style: title, x: 960, y: 120 }
+    narration: "Sur le mur, les cambrioleurs ont laissé une *phrase*, devenue célèbre. Une phrase qui veut dire : on n'a blessé personne. Les journaux trouvent tout de suite un nom à l'affaire : le casse du *siècle*. Et ce nom, il ne l'a jamais perdu."
+
+  # ------------------------------------------------------------------ la banque
+  - id: bank
+    chapter: "La banque"
+    transition: whip
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1350, y: 460, s: 0.9, label: "SALLE DES COFFRES" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@sûr", action: point }
+    narration: "Remontons un peu le temps. La Société Générale de Nice est installée avenue Jean-Médecin, en plein centre-ville. Sous la banque, une salle des coffres protégée par une énorme porte blindée. Les clients y louent des coffres pour ranger leurs bijoux, leur or, leurs papiers. C'est l'endroit le plus *sûr* de la ville. En théorie."
+
+  - id: holidays
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: sun, x: 1550, y: 220, r: 120 }
+      - { type: vehicle, kind: car, from: [800, 860], to: [2300, 860], at: 0.5, dur: 3, s: 0.8 }
+      - { type: cash, x: 1150, y: 820, kind: bag, count: 2, at: "@vacances" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@vacances", action: laugh }
+    narration: "C'est l'été. Beaucoup de Niçois partent en *vacances*, et laissent ce qu'ils ont de plus précieux à la banque. Ironie de l'histoire : la banque fait même de la publicité pour ses coffres, pour partir l'esprit tranquille."
+
+  # ------------------------------------------------------------------ le week-end
+  - id: sewers
+    chapter: "Par les égouts"
+    transition: iris
+    background: { type: plain, color: "#2a3a3a" }
+    bixStart: [380, 820]
+    props:
+      - { type: routemap, x: 1200, y: 460, s: 0.9, at: 0.2, drawAt: "@égouts", dur: 2.5, points: [[-0.75, 0.6], [-0.1, 0.35], [0.65, -0.45]], labels: ["", "", "BANQUE"] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@égouts", action: point }
+    narration: "Mais les cambrioleurs ne passent pas par la porte. Ils arrivent par en dessous, par les *égouts* de la ville. Pendant des semaines, une équipe creuse un tunnel jusqu'au mur de la salle des coffres. Personne, à la surface, ne se doute de rien."
+
+  - id: weekend
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 7, rows: 4, openAt: "@week-end", openCount: 26 }
+      - { type: clock, x: 1700, y: 760, r: 90, time: "9:00", speed: 4 }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@week-end", action: shock }
+    texts:
+      - { at: "@317", text: "317 COFFRES", style: big, x: 1200, y: 150 }
+    narration: "Puis vient le *week-end*. La banque est fermée. Les cambrioleurs restent à l'intérieur pendant des heures et des heures, et ouvrent les coffres un par un. Au total : {317|trois cent dix-sept} coffres vidés."
+
+  - id: picnic
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: sandwich, x: 1100, y: 700, s: 1.6, float: true }
+      - { type: item, item: mug, x: 1350, y: 720, s: 1.5 }
+      - { type: icon, icon: question, x: 1650, y: 450, s: 1.0, at: "@pique-nique" }
+    bix:
+      - { at: 0, action: laugh, hold: sandwich }
+      - { at: "@pique-nique", action: shrug }
+    narration: "Et ils ne sont pas pressés. Quand les enquêteurs arrivent, ils trouvent des restes de repas sur place. Comme si on avait fait un *pique-nique* au milieu d'une montagne d'or."
+
+  - id: loot
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1000, y: 820, kind: stack, count: 3, fly: true, at: 0.2 }
+      - { type: gem, x: 1500, y: 450, s: 0.7, float: true }
+      - { type: badge, x: 1500, y: 750, r: 110, text: "≈ 46 M", sub: "DE FRANCS", color: "#ffd447", at: "@millions" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Le butin ? Des billets, de l'or, des bijoux. On parle d'environ quarante-six *millions* de francs de l'époque, des dizaines de millions d'euros d'aujourd'hui. Et une bonne partie, personne ne saura jamais exactement ce que c'était, parce que tout le monde ne déclare pas ce qu'il met dans son coffre."
+
+  - id: customers
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 900, w: 1100, count: 18, rows: 2, s: 0.45, seed: 12, panicAt: "@inquiets" }
+      - { type: icon, icon: warning, x: 1250, y: 330, s: 1.1, at: "@inquiets" }
+    bix:
+      - { at: 0, action: scared }
+      - { at: "@souvenirs", action: facepalm }
+    narration: "Dès que la nouvelle tombe, les clients accourent devant la banque, *inquiets*. Certains ont perdu des économies, d'autres des bijoux de famille, des lettres, des *souvenirs* impossibles à remplacer. Pour eux, ce n'est pas un film. C'est un vrai cauchemar."
+
+  # ------------------------------------------------------------------ l'enquête
+  - id: investigation
+    chapter: "L'enquête"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1 }
+      - { type: newspaper, x: 1300, y: 300, s: 0.45, name: "NICE-INFO", headline: "LE CASSE\nDU SIÈCLE", date: "JUILLET 1976" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@tunnel", action: point }
+    narration: "La police remonte le *tunnel*, fouille les égouts, interroge, recoupe. Pendant des semaines, elle piétine. Le casse fait la une de toute la France."
+
+  - id: confession
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 31, actions: [{ at: 0, action: present }] }
+      - { type: calendar, x: 1650, y: 330, s: 0.9, from: 28, to: 30, at: 0.3, dur: 1, label: "OCTOBRE" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@instigateur", action: shock }
+    narration: "En octobre 1976, un homme de Nice, Albert Spaggiari, est arrêté. Devant le juge, il reconnaît être l'*instigateur* du casse. Il dit qu'il y a pensé pendant plus d'un an."
+
+  # ------------------------------------------------------------------ l'évasion
+  - id: escape
+    chapter: "La fenêtre du juge"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1200, y: 820, w: 560, h: 620, color: "#d9c7a8" }
+      - { type: vehicle, kind: car, from: [1200, 860], to: [1201, 860], at: 0, dur: 0.1, s: 0.9 }
+      - { type: icon, icon: warning, x: 1200, y: 260, s: 1.2, at: "@saute" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@saute", action: shock }
+    chips:
+      - { at: 0.3, label: "10 mars 1977", icon: calendar }
+    texts:
+      - { at: "@saute", text: "7 MÈTRES !", style: shout, x: 1200, y: 160, rotate: -6 }
+    narration: "Et puis, le {10|dix} mars 1977, coup de théâtre. Pendant un interrogatoire dans le bureau du juge, Spaggiari s'approche de la fenêtre, l'ouvre… et *saute*. Sept mètres plus bas, il rebondit sur le toit d'une voiture garée, se relève, et disparaît."
+
+  - id: never
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 520, s: 0.9, hitAt: "@défaut", label: "PAR DÉFAUT" }
+    bix:
+      - { at: 0, action: facepalm }
+      - { at: "@jamais", action: shrug }
+    narration: "Il ne sera *jamais* repris. La justice le condamne par *défaut*, en son absence. Il meurt en 1989, sans avoir été arrêté de nouveau. Et le butin ? La justice ne l'a jamais retrouvé."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-rain
+    chapter: "Et si… la pluie ?"
+    transition: pop
+    background: { type: sky, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: gauge, x: 1350, y: 480, r: 150, from: 10, to: 90, max: 100, at: "@pluie", dur: 2.5, label: "EAU" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@pluie", action: scared }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Maintenant, imaginons. Un tunnel qui part des égouts, ça a un gros point faible : l'eau. Et si, ce week-end-là, une énorme *pluie* d'orage était tombée sur Nice ? Dans notre version imaginaire, l'eau monte, le tunnel devient un piège, et l'équipe doit tout abandonner en catastrophe."
+
+  - id: whatif-sewer
+    background: { type: plain, color: "#2a3a3a" }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 41, color: "#ff7a1a", actions: [{ at: 0, action: walk }, { at: "@bruit", action: shock }] }
+      - { type: icon, icon: question, x: 1250, y: 330, s: 1.1, at: "@bruit" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@bruit", action: scared }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si, pendant ces semaines de travaux, un employé des égouts était passé juste à côté ? Imagine : il entend un drôle de *bruit* sous la ville, il prévient ses chefs, la police descend jeter un œil. Dans notre version imaginaire, le casse du siècle se termine avant même d'avoir commencé, et devient juste une petite ligne dans le journal local."
+
+  - id: whatif-rain-2
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1350, y: 460, s: 0.9 }
+      - { type: cactus, x: 1700, y: 820, s: 1.0, mood: wink }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@normal", action: laugh }
+    narration: "Le lundi matin, le directeur ouvre la salle des coffres, et tout est *normal*. Personne n'aurait jamais entendu parler du casse du siècle. Parfois, l'histoire tient à une simple météo."
+
+  - id: whatif-window
+    chapter: "Et si… la fenêtre était restée fermée ?"
+    transition: pop
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1250, y: 820, w: 520, h: 600, color: "#d9c7a8" }
+      - { type: gavel, x: 1250, y: 300, s: 0.8, hitAt: "@procès", label: "PROCÈS" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@procès", action: point }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si ce jour-là, la fenêtre du juge avait été fermée à clé ? Dans notre version imaginaire, l'instigateur reste en prison, il y a un vrai *procès*, et peut-être des réponses : qui a creusé, où est parti l'argent, ce qu'il y avait dans chaque coffre. Au lieu de ça, l'histoire s'est arrêtée net, sur un saut de sept mètres. Et une grande partie du mystère est restée en l'air avec lui."
+
+  - id: whatif-loot
+    chapter: "Et si le butin réapparaissait ?"
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 1, at: "@valise" }
+      - { type: icon, icon: question, x: 1250, y: 450, s: 1.1, at: "@qui" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@valise", action: shock }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Autre et si. Imagine qu'un jour, en vidant une vieille cave, quelqu'un tombe sur une *valise* pleine de bijoux des années soixante-dix. Première question : à *qui* ça appartient ? Les victimes, leurs enfants, les assurances ? Retrouver le propriétaire de chaque bague, presque cinquante ans plus tard, serait une enquête presque aussi folle que le casse lui-même."
+
+  - id: legend
+    chapter: "Pourquoi c'est devenu une légende"
+    transition: iris
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1200, y: 900, w: 1100, count: 16, rows: 2, s: 0.4, seed: 5 }
+      - { type: board, x: 1200, y: 220, w: 700, h: 200, size: 46, step: 0.8, at: "@films", title: "UNE LÉGENDE", lines: ["livres", "films"] }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@films", action: point }
+    narration: "Pourquoi ce casse fascine encore autant ? Parce qu'il a tout d'un film : un tunnel secret, un message au mur, une évasion par la fenêtre. D'ailleurs, il a inspiré des livres et plusieurs *films*. Mais derrière la légende, il y a aussi des centaines de clients qui ont perdu les souvenirs de toute une vie."
+
+thumbnail:
+  title: ["317 COFFRES", "VIDÉS"]
+  accent: 0
+  subtitle: "PAR LES ÉGOUTS"
+  background: { type: vaultroom }
+  props:
+    - { type: safeboxes, x: 1250, y: 430, cols: 6, rows: 4, openAt: 0, openCount: 14 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Larousse, Journal de l'année 1977 — Faits divers (découverte des 317 coffres vides ; aveux du 30 octobre ; évasion du 10 mars 1977) : https://www.larousse.fr/archives/journaux_annee/1977/332/faits_divers et https://www.larousse.fr/archives/journaux_annee/1977/333/faits_divers"
+  - "Larousse, Journal de l'année 1978 — Faits divers (condamnation par défaut, 25 avril 1978) : https://www.larousse.fr/archives/journaux_annee/1978/359/faits_divers"
+  - "RTBF / AFP — 46 millions de francs, butin jamais retrouvé : https://www.rtbf.be/article/le-cerveau-du-casse-du-siecle-a-nice-condamne-a-30-mois-de-prison-9884065"
+  - "DH Net / Belga — le « gang des égoutiers » et le tunnel depuis les égouts : https://www.dhnet.be/actu/monde/2014/03/18/france-une-banque-devalisee-en-creusant-un-tunnel-6F3NTAEJXFHU5JNRUWK765FXWY/"
+  - "Papers Past (The Press, 22 mai 1978) — Fugitive sentenced : https://paperspast.natlib.govt.nz/newspapers/CHP19780522.2.103"

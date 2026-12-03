@@ -1,0 +1,239 @@
+# What If Bix — Heists season, long video 3: the Brink's-Mat robbery, Heathrow, 26 November 1983.
+# Convicted of the robbery: two of the six robbers (Wikipedia, Yahoo/The Gold); others convicted of handling/laundering.
+# Only convicted people are named. Violence against the guards mentioned plainly, not detailed.
+id: wb-l03-brinks-mat-gold
+format: long
+channel: whatifbix
+language: en
+title: "They Came for £3 Million… and Found 3 TONS of Gold (Brink's-Mat)"
+description: |
+  26 November 1983, a warehouse next to Heathrow Airport. Six armed robbers break in expecting about £3 million in cash. Instead they find around 6,800 gold bars, worth £26 million, the biggest robbery Britain had ever seen.
+  Bix follows the gold: the inside man, the furnace in a garden near Bath, the convictions, the money that vanished into the system… and asks what if they had found only the cash, and where three tons of gold can actually go.
+hashtags: ["#heist", "#gold", "#truecrime", "#london", "#whatif"]
+tags: [brinks mat robbery, heathrow gold robbery 1983, the gold bbc, gold bullion heist, famous heists, true crime, what if bix]
+pinnedQuestion: "Three tons of gold: where would YOU even hide it?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1983 }
+introAfter: cold-open
+outro:
+  narration: "They came for cash and left with a mountain of gold they could never really spend safely. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: vaultroom }
+
+scenes:
+  - id: cold-open
+    chapter: "Unit 7"
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 700, h: 360, color: "#8b93ad" }
+      - { type: vehicle, kind: bus, from: [2300, 870], to: [1500, 870], at: 0.3, dur: 2, s: 0.7 }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@cash", action: point }
+    chips:
+      - { at: 0.3, label: "Heathrow, 26 November 1983", icon: calendar }
+    narration: "Saturday morning, just after six thirty, near London's Heathrow Airport. A gang of six armed men breaks into a security warehouse called Unit 7. They are looking for *cash*. About three million pounds of it."
+
+  - id: gold
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, kind: stack, count: 4 }
+      - { type: badge, x: 1650, y: 330, r: 120, text: "£26M", sub: "IN GOLD", color: "#ffd447", at: "@gold" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "But when the vault opens, they find something much bigger. Not cash. *Gold*. Thousands of gold bars, about three tons of it, worth twenty-six million pounds at the time. They had just walked into the biggest robbery in British history, and they had not even planned it."
+
+  - id: warehouse
+    chapter: "The warehouse"
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1300, y: 470, s: 0.85, label: "UNIT 7" }
+      - { type: vehicle, kind: plane, from: [2200, 160], to: [-200, 120], at: 0.4, dur: 5, s: 0.8 }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@airport", action: point }
+    narration: "Unit 7 belonged to Brink's-Mat, a company that stored valuable cargo between flights: gold, cash, diamonds, anything small and precious that came in and out of the *airport*. It was supposed to be one of the safest buildings in London."
+
+  - id: insider
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 41, color: "#2b3a7a", actions: [{ at: 0, action: idle }] }
+      - { type: icon, icon: warning, x: 1300, y: 330, s: 1.0, at: "@inside" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@inside", action: facepalm }
+    narration: "So how did the gang get in so easily? The answer was *inside*. One of the security guards had been passing information to the robbers. He was later convicted for his part. The biggest weakness of a high-security building is often not a lock. It's a person."
+
+  - id: guards
+    chapter: "The morning"
+    transition: iris
+    background: { type: vaultroom, alarmAt: 99 }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 42, actions: [{ at: 0, action: scared }] }
+      - { type: pal, x: 1400, y: 820, s: 0.85, facing: -1, seed: 43, actions: [{ at: 0, action: scared }] }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Inside, the guards were tied up and threatened. It was a violent, frightening morning for them, and we will not pretend otherwise. The robbers wanted the codes to open the vault, and they *got* them."
+
+  - id: loading
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1150, y: 820, kind: stack, count: 4 }
+      - { type: vehicle, kind: car, from: [1650, 870], to: [1651, 870], at: 0, dur: 0.1, s: 0.8 }
+      - { type: badge, x: 1650, y: 330, r: 110, text: "76", sub: "BOXES", color: "#ffd447", at: "@boxes" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Then came the strange part: loading it. Gold is incredibly heavy. The robbers had to carry dozens of *boxes* of bars out to their van. By a little after eight, they were gone. The alarm was raised soon after."
+
+  # ------------------------------------------------------------------ the problem with gold
+  - id: problem
+    chapter: "The problem with gold"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, kind: stack, count: 3 }
+      - { type: icon, icon: cross, x: 1600, y: 420, s: 1.1, at: "@shop" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@shop", action: shrug }
+    narration: "Now the gang had a problem. You cannot walk into a *shop* and pay with a gold bar. And these bars had serial numbers and marks. To turn them into money, the gold had to be hidden, melted down and sold back into the system, a little at a time, without anyone noticing. For a gang of armed robbers, that meant finding a completely different kind of criminal: people who knew how gold and money really move."
+
+  - id: price
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gauge, x: 1300, y: 500, r: 160, from: 40, to: 60, max: 100, at: "@price", dur: 2, label: "GOLD PRICE" }
+    bix:
+      - { at: 0, action: think }
+    narration: "The robbery was so big that when the news broke, the gold *price* jumped. Insurers offered a reward of two million pounds for information. Every detective in London wanted to find those bars, and every criminal in London knew exactly who might have them."
+
+  - id: owner
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1250, y: 820, kind: stack, count: 3 }
+      - { type: badge, x: 1650, y: 330, r: 110, text: "RECORD", sub: "PAYOUT", color: "#2f8cff", at: "@record" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@record", action: shock }
+    narration: "The gold belonged to a bullion bank, Johnson Matthey, and it was insured with Lloyd's of London. The insurers ended up paying out around twenty-six million pounds, a *record* at the time. So in the end, the people who really lost money were not the robbers' targets in the vault, but everyone who paid for insurance."
+
+  - id: furnace
+    chapter: "The garden furnace"
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1350, y: 820, s: 1.1 }
+      - { type: burst, x: 1350, y: 520, text: "HOT!", r: 110, color: "#ff7a1a", at: "@hot" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Two days after the robbery, a couple living near Bath noticed something odd at a neighbour's house: a garden shed with a furnace glowing white *hot*. They suspected it might be linked to the gold, and they called the police. Investigators began to follow the trail of the melted gold."
+
+  - id: convictions
+    chapter: "The trials"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@convicted", label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "In the end, two of the six robbers, Micky McAvoy and Brian Robinson, were *convicted* of the armed robbery and given long sentences. The inside guard was convicted too. But four of the six robbers were never convicted of the robbery at all."
+
+  - id: laundering
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: arrow, from: [900, 500], to: [1600, 500], at: 0.4, grow: 1.5, color: "#ffd447", label: "GOLD → MONEY" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@laundering", action: point }
+    narration: "Over the following years, more people went on trial, not for the robbery itself, but for handling the gold and *laundering* the money. A lawyer, for example, was jailed for twelve years for helping to hide the proceeds. The case turned into one of the biggest money-laundering investigations Britain had ever seen."
+
+  - id: missing
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "And the gold itself? Most of it has never been *found*. Some people even joke that if you own gold jewellery bought in Britain after 1983, there is a tiny chance it contains a little bit of Brink's-Mat gold. Nobody can prove it, and nobody can rule it out. Through years of court cases, investigators did claw back around twenty-five million pounds in money and property by 2004. But the bars themselves? Mostly gone."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-cash
+    chapter: "What if it was only the cash?"
+    transition: pop
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 2 }
+      - { type: badge, x: 1650, y: 350, r: 110, text: "£3M", sub: "CASH", color: "#3fcf6e" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Let's imagine. What if the vault had held only the three million in cash the gang expected? In our imaginary version, the robbery is still serious news, but it is not the crime of the decade. No melted gold, no famous trials, no TV series. The gang's biggest stroke of luck was also what made them famous, and hunted, for decades."
+
+  - id: whatif-hide
+    chapter: "Where do you hide 3 tons of gold?"
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: bars, x: 1250, y: 760, w: 700, h: 380, values: [1, 3000], labels: ["you", "the gold"], display: ["70 kg", "≈ 3,000 kg"], at: 0.5 }
+    bix:
+      - { at: 0, action: shock }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And here is a fun way to picture it. Three tons of gold weighs about as much as two cars, or forty grown-ups. It would not fit in a backpack, a suitcase or even a normal car boot. Hiding it, moving it and selling it without anyone noticing was the real *challenge*, and that is exactly where the trail of clues began."
+
+  - id: whatif-guard
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1300, y: 820, s: 0.85, facing: -1, seed: 41, color: "#2b3a7a", actions: [{ at: 0, action: idle }, { at: "@no", action: wave }] }
+      - { type: icon, icon: check, x: 1300, y: 330, s: 1.0, at: "@no" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@no", action: cheer }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "One more what if. What if the inside man had simply said *no* when he was first approached? In our imaginary version, the gang never learns how the warehouse works, the plan never starts, and three tons of gold fly safely on to their next destination. Thousands of hours of police work, years of trials, and a lot of fear and violence would never have happened. Sometimes the biggest heist in history comes down to one person's choice."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LESSONS", lines: ["trust is a lock too", "follow the money"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Brink's-Mat changed how British police chase stolen money. Today, investigators follow the *money* just as hard as they follow the robbers. The story was even turned into a BBC drama, The Gold, forty years later. And the story is a reminder that the most dangerous door in any building is the one opened from the inside."
+
+thumbnail:
+  title: ["3 TONS", "OF GOLD"]
+  accent: 0
+  subtitle: "STOLEN IN ONE MORNING"
+  background: { type: vaultroom }
+  props:
+    - { type: cash, x: 1250, y: 820, kind: stack, count: 4, s: 1.3 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "World History Encyclopedia — The Brink's-Mat Robbery: Britain's biggest bullion heist (3 tons, gold price +7%, £2M reward): https://www.worldhistory.org/article/2778/the-brinks-mat-robbery/"
+  - "Crime+Investigation UK — Brink's-Mat bullion heist (expected £3M cash, 6,800 bars in 76 cases, timings): https://crimeandinvestigation.co.uk/crime-files/brinks-mat-bullion-heist"
+  - "CBC Archives — The 'fast and ruthless' Brink's-Mat gold robbery of 1983: https://www.cbc.ca/1.5359437"
+  - "History Hit — What was the Brink's-Mat robbery? (inside man): https://www.historyhit.com/what-was-the-brinks-mat-robbery/"
+  - "Yahoo / The Independent — The Gold: the true story (four of the six robbers never convicted): https://ca.news.yahoo.com/gold-astonishing-true-story-behind-164152970.html"
+  - "Wikipedia — Brink's-Mat robbery (convictions, garden furnace near Bath, laundering trials): https://en.wikipedia.org/wiki/Brink%27s-Mat_robbery"
+  - "Papers Past (The Press, 10 Dec 1983) — Gold heist charges: https://paperspast.natlib.govt.nz/newspapers/CHP19831210.2.85"

@@ -1,0 +1,75 @@
+# « Portrait de femme » de Klimt, galerie Ricci Oddi, Plaisance : disparu le 22 février 1997, retrouvé le 10 décembre 2019 dans une cavité du mur extérieur. Mystère non résolu. Aucun nom.
+id: mm-s29-klimt-dans-le-mur
+format: short
+channel: marmila
+language: fr
+title: "Un Klimt disparu pendant 22 ans… caché dans le MUR du musée 🧱"
+hook: "IL ÉTAIT DANS LE MUR"
+question: "Comment le tableau a-t-il pu atterrir là, selon toi ?"
+description: |
+  Plaisance, Italie : en 1997, un Klimt disparaît de sa galerie. En 2019, des jardiniers qui arrachent du lierre le retrouvent… dans le mur extérieur du même musée.
+hashtags: ["#casse", "#klimt", "#italie", "#mystere", "#etsi"]
+tags: [klimt portrait de femme, ricci oddi plaisance, tableau retrouvé dans un mur, mystère, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1997 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 700, h: 460, color: "#d9b38c" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce tableau a disparu pendant vingt-deux ans. Et il était caché dans le *mur* du musée."
+  - id: secret
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: portrait }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Plaisance, Italie", icon: globe }
+    narration: "C'est un « Portrait de femme » de Klimt. En 1996, une lycéenne découvre un secret : Klimt l'avait peint par-dessus un autre *portrait*."
+  - id: disparu
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: portrait, stolenAt: "@disparaît" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "22 février 1997", icon: calendar }
+    narration: "Devenu célèbre, il doit partir pour une grande exposition. Mais en février 1997, juste avant, il *disparaît*. Les enquêteurs cherchent pendant des années, sans résultat."
+  - id: lierre
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 700, h: 460, color: "#d9b38c" }
+      - { type: icon, icon: check, x: 1250, y: 400, s: 1.0, at: "@sac" }
+    bix:
+      - { at: 0, action: point }
+    narration: "En décembre 2019, des jardiniers arrachent le lierre sur le mur extérieur du musée. Derrière une petite plaque de métal, ils trouvent un *sac*."
+  - id: authentique
+    transition: pop
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: portrait }
+      - { type: confetti, at: 1.2, dur: 2 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Dedans, le Klimt, *authentique*. Était-il là depuis le début ? Qui l'a caché ? Le mystère n'a jamais été résolu."
+sources:
+  - "The Art Newspaper (2019) — Stolen Klimt found hidden in a wall (22 février 1997 ; plaque de métal sur le mur extérieur) : https://www.theartnewspaper.com/2019/12/12/stolen-klimt-found-hidden-in-a-wall-will-take-a-month-to-authenticate-officials-say"
+  - "Il Post (2020) — Le tableau retrouvé est bien le « Portrait de femme » de Klimt : https://www.ilpost.it/2020/01/17/ritratto-di-signora-quadro-gustav-klimt-trovato/"
+  - "Google Arts & Culture / Belvedere — Découverte de 1996 par une lycéenne de Plaisance : https://artsandculture.google.com/story/HwVBbygjxNlhKw"
+  - "AGI (2020) — Le mystère de la disparition reste sans solution : https://www.agi.it/cronaca/news/2020-01-17/quadro_klimt_ritrovato_piacenza_furto-6903891/"

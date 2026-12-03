@@ -1,0 +1,70 @@
+# Chambre d'ambre : démontée par l'armée allemande en 1941, disparue en 1945, reconstruite en 2003. Aucun nom.
+id: mm-s16-chambre-ambre
+format: short
+channel: marmila
+language: fr
+title: "Une pièce ENTIÈRE a disparu… et personne ne l'a retrouvée 🟠"
+hook: "UNE PIÈCE ENTIÈRE A DISPARU"
+question: "Où crois-tu qu'elle est cachée ?"
+description: |
+  La Chambre d'ambre, surnommée la « huitième merveille du monde », a été démontée en 1941 et emportée en Allemagne. En 1945, elle disparaît. Personne ne sait ce qu'elle est devenue.
+hashtags: ["#casse", "#mystere", "#histoire", "#tresor", "#etsi"]
+tags: [chambre d'ambre, trésor disparu, königsberg, palais catherine, mystère histoire, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1941 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#d98a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 1.0, color: "#ff9f1c", float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Une salle entière, couverte d'ambre du sol au plafond, a *disparu*. Et on la cherche encore."
+  - id: merveille
+    transition: whip
+    background: { type: museum, wall: "#d98a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 450, r: 150, text: "8E", sub: "MERVEILLE", color: "#ffd447" }
+    bix:
+      - { at: 0, action: present }
+    narration: "C'est la Chambre d'ambre, un chef-d'œuvre offert au tsar Pierre le Grand, installé au palais Catherine, près de Saint-Pétersbourg. On l'appelait la huitième *merveille* du monde."
+  - id: guerre
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, s: 0.9, from: 1941, to: 1941, at: 0.3, dur: 0.5, label: "36 HEURES" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "En 1941, pendant la guerre, l'armée allemande la démonte en trente-six heures, la met dans vingt-sept *caisses*, et l'emporte à Königsberg."
+  - id: disparue
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Elle y est exposée au château. Puis, en 1945, la ville est en ruines… et la Chambre d'ambre s'*évapore*. Cachée ? Détruite ? Personne ne sait."
+  - id: copie
+    transition: pop
+    background: { type: museum, wall: "#d98a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 0.9, color: "#ff9f1c", float: true }
+      - { type: confetti, at: 1.5, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Des artisans russes ont mis plus de vingt ans à la *reconstruire*. Elle a rouvert en 2003. Mais l'originale reste introuvable."
+sources:
+  - "Smithsonian Magazine — A brief history of the Amber Room (36 heures, 27 caisses, Königsberg) : https://www.smithsonianmag.com/history/a-brief-history-of-the-amber-room-160940121/"
+  - "GIA, Gems & Gemology (2018) — History and reconstruction of the Amber Room (reconstruction 1979-2003) : https://www.gia.edu/gems-gemology/winter-2018-history-and-reconstruction-of-amber-room"
+  - "History Hit — 10 facts about the lost Amber Room : https://www.historyhit.com/facts-about-the-lost-amber-room/"
+  - "Vikidia — Chambre d'ambre (offerte à Pierre le Grand en 1712) : https://fr.vikidia.org/wiki/Chambre_d%27ambre"

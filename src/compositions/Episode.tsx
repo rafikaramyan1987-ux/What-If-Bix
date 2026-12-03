@@ -2,7 +2,7 @@ import React from 'react';
 import { AbsoluteFill, CalculateMetadataFunction, useCurrentFrame, useVideoConfig } from 'remotion';
 import { Captions, Chip, LONG_CAPTIONS, OnScreenText, SHORT_CAPTIONS, TIKTOK_CAPTIONS } from '../scene/Hud';
 import { SceneView } from '../scene/SceneView';
-import { CtaArt, HookBanner, SAFE } from './ShortsUI';
+import { CtaArt, HookBanner, SAFE, SubscribeButton } from './ShortsUI';
 import { Character, CharacterContext } from '../bix/Character';
 import { bixState, keyObjects, mapBox, Pacing, presenter, SAFE_BOX, shortFramingAt, shortMode, TIKTOK } from '../scene/shortLayout';
 import { C, FONT, TITLE_FONT } from '../theme';
@@ -193,6 +193,11 @@ const EpisodeInner: React.FC<Manifest> = (m) => {
           )
         ) : (
           m.hook && <HookBanner text={m.hook} t={t - (m.timeOffset ?? 0)} />
+        )}
+        {m.subscribeAt !== undefined && t >= m.subscribeAt && (
+          <g transform={`translate(${SAFE.centerX + 90} 900)`}>
+            <SubscribeButton t={t - m.subscribeAt} press={Math.max(0.6, (m.duration - m.subscribeAt) * 0.6)} scale={0.78} />
+          </g>
         )}
         {m.debugBoxes && <DebugBoxes m={m} t={t} />}
       </svg>

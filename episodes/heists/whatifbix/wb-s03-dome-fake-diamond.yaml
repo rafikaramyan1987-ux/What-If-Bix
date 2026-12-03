@@ -1,0 +1,76 @@
+# Millennium Dome raid, 7 November 2000 (foiled). Gang convicted 2002.
+id: wb-s03-dome-fake-diamond
+format: short
+channel: whatifbix
+language: en
+title: "They crashed a DIGGER into the Dome… for a FAKE diamond 🚜💎"
+hook: "THE DIAMOND WAS A FAKE"
+question: "Would YOU have fallen for the swap?"
+description: |
+  London, November 2000: a gang smashes a digger into the Millennium Dome to grab one of the most perfect diamonds on Earth. The police were already inside. And the diamond was not real.
+hashtags: ["#heist", "#london", "#truecrime", "#diamond", "#whatif"]
+tags: [millennium dome raid, millennium star diamond, diamond heist 2000, foiled heist, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2000 }
+scenes:
+  - id: open
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1200, y: 820, item: gem, label: "203 CARATS" }
+    bix:
+      - { at: 0, action: shock }
+      - { at: "@fake", action: laugh }
+    narration: "A gang crashed a digger into a building to steal this diamond. [beat 0.2] It was a *fake*."
+  - id: star
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 1.0, float: true, label: "MILLENNIUM STAR" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "London, 2000", icon: calendar }
+    narration: "The target: the Millennium Star, a flawless *diamond* of {203|two hundred and three} carats, on show at London's Millennium Dome."
+  - id: police
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: policecar, x: 1250, y: 820, s: 0.85, facing: -1 }
+      - { type: badge, x: 1250, y: 380, r: 120, text: "100+", sub: "OFFICERS", color: "#2f8cff", at: "@hundred" }
+    bix:
+      - { at: 0, action: point }
+    narration: "But the police had been watching the gang for months. They swapped the real stones for fakes, and more than a *hundred* armed officers waited, some of them hidden inside, dressed as cleaners and staff."
+  - id: raid
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 600, h: 420, color: "#e9ecf5", shakeAt: "@digger" }
+      - { type: boom, at: "@digger+0.3", x: 1250, y: 600 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "November 7th. The gang smashes a *digger* through the wall, with a speedboat waiting on the river. Smoke, hammers, glass. They are inches away from the diamonds."
+  - id: trapped
+    transition: whip
+    background: { type: vaultroom, alarmAt: 0.2 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: gem, alarmAt: 0.2 }
+      - { type: gavel, x: 1250, y: 300, s: 0.8, at: "@prison-0.4", hitAt: "@prison", label: "GUILTY" }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Seconds later, they're surrounded. The gang went to *prison*, and the real diamond never left the safe."
+sources:
+  - "The Irish Times — Four jailed for daring diamond raid on Dome: https://www.irishtimes.com/news/four-jailed-for-daring-diamond-raid-on-dome-1.1050924"
+  - "The Irish Times — Court convicts Millennium Dome diamonds gang: https://www.irishtimes.com/news/court-convicts-millennium-dome-diamonds-gang-1.413926"
+  - "JCK — Millennium Dome gang planned speedboat escape (AP): https://jckonline.com/?p=41515"
+  - "Kentish Gazette (12 Nov 2020) — the Millennium Star was replaced with a worthless fake: https://www.pressreader.com/uk/kentish-gazette-canterbury-district/20201112/281805696457244"
+  - "Wikipedia — Millennium Dome raid: https://en.wikipedia.org/wiki/Millennium_Dome_raid"

@@ -1,0 +1,255 @@
+# What If Bix — Heists season, long video 7: Securitas depot robbery, Tonbridge, 21–22 February 2006.
+# Convicted people are not named; victims are not named. Kidnapping told at headline level, no method detail.
+id: wb-l07-securitas-tonbridge
+format: long
+channel: whatifbix
+language: en
+title: "Britain's Biggest Cash Robbery: £53 Million… and £154 Million Left Behind"
+description: |
+  February 2006, Tonbridge, Kent. A gang posing as police officers kidnaps a cash depot manager and his family, then empties the Securitas depot of almost £53 million, the biggest cash robbery in British history. They left another £154 million behind because they couldn't carry it.
+  Bix follows the night of the robbery, the frightened hostages, the inside man, the lorry, the police race that followed, and the millions that are still missing today. And what if they'd had a bigger truck?
+hashtags: ["#heist", "#truecrime", "#uk", "#kent", "#whatif"]
+tags: [securitas depot robbery, tonbridge heist 2006, biggest cash robbery uk, 53 million robbery, kent police, famous heists, true crime, what if bix]
+pinnedQuestion: "What do you think happened to the missing £32 million?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2006 }
+introAfter: cold-open
+outro:
+  narration: "Fake police, real hostages, and a mountain of cash too big to carry. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: vaultroom }
+
+scenes:
+  - id: cold-open
+    chapter: "A mountain of cash"
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1150, y: 820, kind: stack, count: 8 }
+      - { type: cash, x: 1550, y: 820, kind: bag, count: 3 }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@behind", action: shock }
+    chips:
+      - { at: 0.3, label: "Tonbridge, Kent, 2006", icon: calendar }
+    narration: "Imagine robbing a building and walking out with fifty-three million pounds, the biggest cash robbery in British history. Now imagine leaving one hundred and fifty-four million *behind*, because you simply couldn't carry any more."
+
+  - id: intro-real
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "£53M", sub: "UK RECORD", color: "#ffd447", at: "@record" }
+    bix:
+      - { at: 0, action: present }
+    narration: "That's exactly what happened in a quiet town in Kent in February 2006. It's still the UK's *record* cash robbery. But behind the big numbers is a frightening night for a family and for fourteen workers. So let's tell it properly."
+
+  # ------------------------------------------------------------------ the depot
+  - id: depot
+    chapter: "The cash factory"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 460, color: "#c9d2e3" }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Securitas depot in Tonbridge looked like a plain industrial building on an ordinary street. Most people in town had no idea what was inside. But inside, it handled huge amounts of *banknotes* for the Bank of England: old notes coming in, new notes going out to banks and cash machines across the region."
+
+  - id: target
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1650, y: 330, s: 0.8 }
+      - { type: cash, x: 1250, y: 820, kind: stack, count: 6 }
+    bix:
+      - { at: 0, action: think }
+    narration: "For a criminal gang, a place like that is the ultimate *target*. But it's also protected by cameras, locked doors and strict procedures. Nobody gets in at night without help. So the gang decided to get help, whether people wanted to give it or not."
+
+  - id: insider
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 401, color: "#2b3a7a", actions: [{ at: 0, action: idle }] }
+      - { type: icon, icon: warning, x: 1350, y: 400, s: 0.9, at: "@inside" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "According to the prosecution, the gang placed a man *inside* the depot: a young employee who quietly gathered information about the building. He was later convicted along with the others. And the gang watched the depot manager for weeks, learning his routine."
+
+  # ------------------------------------------------------------------ the kidnap
+  - id: stop
+    chapter: "The fake police car"
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1500, y: 860, s: 0.9, facing: -1 }
+      - { type: vehicle, kind: car, from: [2300, 880], to: [1100, 880], at: 0.2, dur: 1.6, color: "#2f8cff" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.3, label: "21 February 2006, evening", icon: clock }
+    narration: "On the evening of the twenty-first of February, the manager is driving home when blue lights appear behind him. He pulls over, like anyone would. Two men in *police* uniforms tell him he's under arrest. But they're not police."
+
+  - id: family
+    background: { type: bedroom }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.0 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "At the same time, other fake officers knock on his front door and tell his wife there's been an accident. She and their young *son* are driven away too. The whole family ends up held at gunpoint at a remote farm, with no idea what will happen next."
+
+  - id: disguise
+    background: { type: land, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.0, at: "@masks" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Several gang members wore professional prosthetic *masks* that changed their faces, the kind made for films and television. It was terrifying for the victims, and it made the gang much harder to identify."
+
+  # ------------------------------------------------------------------ the depot night
+  - id: inside
+    chapter: "The longest night"
+    transition: iris
+    background: { type: vaultroom, alarmAt: 99 }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 900, count: 14, rows: 2, s: 0.4, seed: 402 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Late at night, the gang drives the manager to the depot. Using him, they get past the first layers of security. Inside, armed men round up the *fourteen* staff on the night shift, and tie them up. Every one of them fears for their life."
+
+  - id: lorry
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1400, y: 820, s: 0.9, facing: -1, label: "LORRY" }
+      - { type: cash, x: 900, y: 820, kind: bag, count: 3, fly: true }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Then the loading begins. Hour after hour, cages of banknotes are pushed into a waiting *lorry*, while the hostages can only watch and wait. Fifty-three million pounds, in cash. That's so much money that it physically fills the truck."
+
+  - id: left
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: bars, x: 1300, y: 760, w: 600, h: 380, values: [53, 154], labels: ["taken", "left behind"], display: ["£53M", "£154M"], at: 0.4 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "And here is the craziest part. In the depot there was another one hundred and fifty-four million *pounds*. The gang left it, because there was no more room in the lorry."
+
+  - id: escape
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1300, y: 820, s: 0.8, facing: -1, label: "LORRY", from: [1300, 820], to: [-400, 820], moveAt: 1.5, dur: 2 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "In the early hours of the twenty-second, they drive away, leaving everyone locked in cages. The staff manage to raise the *alarm*. Physically, nobody was hurt. But police said later that many of the victims still suffered from that night, years afterwards."
+
+  # ------------------------------------------------------------------ the hunt
+  - id: hunt
+    chapter: "The race to find them"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1100, y: 860, s: 0.8 }
+      - { type: newspaper, x: 1550, y: 430, s: 0.6, name: "THE NEWS", headline: "£53M\nRAID", date: "FEB 2006" }
+    bix:
+      - { at: 0, action: present }
+    narration: "By morning, it's on every front page. Securitas and its insurers offer a reward of two million *pounds*. Kent Police launch one of the biggest investigations in their history. In court, police later said the inquiry cost more than five million pounds."
+
+  - id: tipoff
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1300, y: 460, s: 1.0 }
+    bix:
+      - { at: 0, action: point }
+    narration: "And the gang makes mistakes. A *tip-off* comes in. Within days, detectives start finding vehicles linked to the gang, and large amounts of the stolen cash. Arrests follow quickly. Some of the robbers were caught with money they had barely had time to hide. In the end, police recovered around twenty million pounds."
+
+  - id: trial
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "In January 2008, at London's Old Bailey, five men are found *guilty*, including the inside man. Together, they're jailed for at least seventy years. The judge called it organised banditry for uniquely high stakes."
+
+  - id: abroad
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: routemap, x: 1300, y: 500, s: 0.7, points: [[-120, -120], [120, 140]], labels: ["KENT", "MOROCCO"], drawAt: 0.5, dur: 1.5 }
+    bix:
+      - { at: 0, action: think }
+    narration: "But some suspects ran. One man described as a key organiser fled to *Morocco*, and was eventually convicted and jailed there. Another was extradited and jailed in Britain. In total, seven people were convicted for their roles, with sentences adding up to around a hundred years."
+
+  # ------------------------------------------------------------------ the missing millions
+  - id: missing
+    chapter: "The missing millions"
+    transition: pop
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "£32M", sub: "STILL MISSING", color: "#ff5a5a", at: "@missing" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Police got a big part of the money back, often hidden in garages, vans and houses. But around thirty-two million pounds is still *missing*. As recently as February 2026, Kent Police made a fresh appeal for information about where it went."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-truck
+    chapter: "What if they'd had a bigger truck?"
+    transition: pop
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1300, y: 820, s: 1.2, facing: -1, label: "MEGA LORRY" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Let's imagine, just for fun. What if the gang had brought a much bigger *truck*? In our imaginary version, they take two hundred million pounds. But think about it: that's even more cash to hide, even more people to pay, even more chances for someone to talk. A bigger haul usually means a bigger trail."
+
+  - id: whatif-tip
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.0, at: "@silent" }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if nobody had ever called the police? In this what-if world, the phone stays *silent*. Even then, investigators had cameras, forensic evidence and money with known serial numbers. The real lesson of big heists is that the escape is the easy part. Staying hidden is the hard part."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["real victims", "behind big numbers"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Securitas robbery is often told like a movie. But the people who lived it were a family and fourteen workers who thought they might not survive the night. The gang got the record they wanted, and then years in prison. Behind every big *number*, there are real people."
+
+thumbnail:
+  title: ["£53 MILLION", "ROBBERY"]
+  accent: 0
+  subtitle: "£154M LEFT BEHIND"
+  background: { type: vaultroom }
+  props:
+    - { type: cash, x: 1200, y: 760, kind: stack, count: 8 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Kent Police — Solving Securitas: the UK's biggest cash robbery: https://www.kent.police.uk/news/kent/latest/policing-news/solving-securitas---the-uks-biggest-cash-robbery/"
+  - "KentOnline — Britain's biggest heist on its 10th anniversary (fake police, seven convicted, £32m unrecovered): https://www.kentonline.co.uk/tonbridge/news/britains-biggest-heist---10-91293/"
+  - "KentOnline — Securitas gang sentenced at the Old Bailey (at least 70 years; judge's remarks): https://www.kentonline.co.uk/kent/news/securitas-gang-gets-between-10-a-a35036/"
+  - "History.com — Gang commits largest robbery in British history (14 staff tied up; £2m reward; no one injured): https://www.history.com/this-day-in-history/gang-commits-largest-robbery-in-british-history"
+  - "KentOnline (2008) — Securitas robbers set to receive substantial sentences (investigation cost over £5m): https://www.kentonline.co.uk/tonbridge/news/amp/securitas-robbers-set-to-receive-a35010/"
+  - "Heart (2010) — Man jailed in Morocco for his part in the £53m robbery: https://www.heart.co.uk/kent/news/local/tonbridge-man-jailed-53m-securitas-roberry/"
+  - "Wikipedia — Securitas depot robbery (£154 million left behind; 2026 appeal): https://en.wikipedia.org/wiki/Securitas_depot_robbery"

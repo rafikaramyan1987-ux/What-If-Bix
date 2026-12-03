@@ -1,0 +1,73 @@
+# Dunbar Armored robbery, Los Angeles, 12 September 1997. Six robbers convicted; Pace 24 years.
+id: wb-s11-dunbar-inside-job
+format: short
+channel: whatifbix
+language: en
+title: "The SAFETY inspector who planned an $18.9 million robbery 🚨"
+hook: "THE SAFETY INSPECTOR DID IT"
+question: "Would YOU have suspected him?"
+description: |
+  Los Angeles, 1997: the man paid to check the security of a cash depot used everything he learned to plan the biggest cash robbery in U.S. history at the time.
+hashtags: ["#heist", "#losangeles", "#truecrime", "#insidejob", "#whatif"]
+tags: [dunbar armored robbery 1997, biggest cash robbery usa, inside job heist, los angeles heist, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1998 }
+scenes:
+  - id: open
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1250, y: 820, s: 0.9, facing: -1, seed: 161, color: "#ffd447", hold: clipboard, actions: [{ at: 0, action: present }] }
+    bix:
+      - { at: 0, action: shock }
+    narration: "His job was to keep the money *safe*. Then he stole almost nineteen million dollars."
+  - id: inspector
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cctv, x: 1650, y: 160, facing: -1 }
+      - { type: board, x: 1150, y: 300, w: 560, h: 240, size: 44, step: 0.5, at: 0.4, lines: ["cameras", "doors", "routines"] }
+    bix:
+      - { at: 0, action: think }
+    narration: "He worked as a regional safety inspector for an armored car company in Los Angeles. He saw *everything*."
+  - id: friends
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 700, count: 6, rows: 1, s: 0.55, seed: 163 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "LA, 12 September 1997", icon: calendar }
+    narration: "After he lost his job, he recruited childhood *friends*. One September night, they hit the depot."
+  - id: loot
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, count: 4, fly: true, at: 0.2 }
+      - { type: badge, x: 1600, y: 330, r: 100, text: "$18.9M", sub: "CASH", color: "#ffd447" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "In less than half an hour, they're gone with {$18.9 million|eighteen point nine million dollars} in cash. The biggest cash robbery in the country at the *time*."
+  - id: caught
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@years", label: "24 YEARS" }
+    bix:
+      - { at: 0, action: point }
+    narration: "But one of the crew got careless with the money. He was arrested, he confessed, and the leader got twenty-four *years*. Most of the money? Never found."
+sources:
+  - "Digital Journal / AP — Biggest cash theft ever nets 24-year sentence (2001): https://www.digitaljournal.com/tech-science/biggest-cash-theft-ever-nets-24-year-sentence/article/32866"
+  - "Fortune — the 1997 Dunbar robbery, the largest cash robbery in U.S. history at the time (LA Times): https://dc.fortune.com/2024/04/05/cash-caper-speculation/"
+  - "Fox News — Dunbar robbers made off with nearly $19 million in less than 30 minutes (LA Times): https://www.foxnews.com/us/alleged-100m-california-brinks-jewelry-heist-highlights-history-costly-schemes-destroyed.print"
+  - "Wikipedia — Dunbar Armored robbery (sentences): https://en.wikipedia.org/wiki/Dunbar_Armored_robbery"

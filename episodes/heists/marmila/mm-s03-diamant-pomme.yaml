@@ -1,0 +1,73 @@
+# Vol du Grand Condé, château de Chantilly, nuit du 11 au 12 octobre 1926 ; retrouvé dans une pomme en décembre 1926.
+id: mm-s03-diamant-pomme
+format: short
+channel: marmila
+language: fr
+title: "Un diamant volé retrouvé… dans une POMME 🍎💎"
+hook: "LE DIAMANT DANS LA POMME"
+question: "Tu aurais croqué la pomme ?"
+description: |
+  Octobre 1926 : des voleurs emportent le Grand Condé, un célèbre diamant rose du château de Chantilly. Deux mois plus tard, une femme de chambre croque dans une pomme…
+hashtags: ["#casse", "#chantilly", "#diamant", "#histoire", "#etsi"]
+tags: [grand condé diamant rose, chantilly 1926, diamant dans une pomme, musée condé, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1926 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1200, y: 460, s: 1.0, color: "#ff9db0", float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce diamant volé a été retrouvé dans une *pomme*. Une vraie."
+  - id: conde
+    transition: whip
+    background: { type: museum, wall: "#5a3d5a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1200, y: 820, item: gem, color: "#ff9db0", label: "LE GRAND CONDÉ" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le Grand Condé est un diamant rose de plus de neuf carats, exposé au château de *Chantilly*."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night, wall: "#5a3d5a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1200, y: 820, item: gem, color: "#ff9db0", emptyAt: "@vide" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Octobre 1926", icon: calendar }
+    narration: "Une nuit d'octobre 1926, des cambrioleurs entrent dans le cabinet des gemmes. Au matin, la vitrine est *vide*."
+  - id: problem
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1200, y: 460, s: 0.8, color: "#ff9db0", label: "TROP CÉLÈBRE" }
+      - { type: icon, icon: cross, x: 1550, y: 400, s: 1.0, at: "@personne" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Problème : ce diamant est si célèbre que *personne* n'ose l'acheter. Toute la police d'Europe le cherche. Les voleurs se retrouvent avec un trésor impossible à vendre."
+  - id: apple
+    transition: pop
+    background: { type: bedroom, mood: day, bed: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1150, y: 820, s: 0.85, facing: -1, seed: 91, color: "#ff6fb5", actions: [{ at: 0, action: idle }, { at: "@dur", action: shock }] }
+      - { type: gem, x: 1450, y: 450, s: 0.6, color: "#ff9db0", at: "@dur" }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "En décembre, dans un hôtel parisien, une femme de chambre croque une pomme trouvée dans la valise de deux clients. Ses dents tombent sur quelque chose de très *dur*. Le Grand Condé !"
+sources:
+  - "Ministère de la Culture, POP — Diamant rose « Le Grand Condé » (9,01 carats, volé en 1926, très vite retrouvé) : https://pop.culture.gouv.fr/notice/joconde/50520006155"
+  - "Unidivers — Chantilly, le diamant rose et la pomme (nuit du 11 au 12 octobre 1926) : https://unidivers.fr/chantilly-diamant-rose-pomme-vol-1926-enquete-science/"
+  - "CTV News / AP — A hungry chambermaid bit into an apple and helped solve a diamond heist (2026) : https://www.ctvnews.ca/world/article/a-hungry-chambermaid-bit-into-an-apple-and-helped-solve-a-high-wire-diamond-heist/"
+  - "Papers Past (Manawatu Times, 14 oct. 1926) — Famous French gems stolen : https://paperspast.natlib.govt.nz/newspapers/MT19261014.2.45"

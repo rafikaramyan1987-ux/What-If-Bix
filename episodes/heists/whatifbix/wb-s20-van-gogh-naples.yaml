@@ -1,0 +1,73 @@
+# Van Gogh Museum theft, Amsterdam, 7 December 2002. Two men convicted (2003-2004). Paintings recovered near Naples, 2016. No names.
+id: wb-s20-van-gogh-naples
+format: short
+channel: whatifbix
+language: en
+title: "Stolen Van Goghs turned up 14 years later… in a mafia house 🎨"
+hook: "MISSING FOR 14 YEARS"
+question: "Where would YOU have looked for them?"
+description: |
+  Amsterdam, 2002: thieves break into the Van Gogh Museum through the roof and take two paintings. Fourteen years later, Italian police find them near Naples.
+hashtags: ["#heist", "#vangogh", "#arttheft", "#truecrime", "#whatif"]
+tags: [van gogh museum theft 2002, stolen van gogh naples, art heist, amsterdam, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2002 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 480, s: 0.9, art: sea }
+    bix:
+      - { at: 0, action: shock }
+    narration: "These two Van Goghs disappeared for *fourteen* years. Guess where they turned up."
+  - id: roof
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 620, h: 460, color: "#d9dde6" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Amsterdam, 7 Dec 2002", icon: calendar }
+    narration: "Amsterdam, 2002, early morning. Two men use a ladder to reach the *roof* of the Van Gogh Museum."
+  - id: grab
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 1.0 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 480, s: 0.7, art: sea, stolenAt: "@paintings" }
+      - { type: painting, x: 1450, y: 480, s: 0.7, art: landscape, stolenAt: "@paintings+0.4" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "They break a window, grab two *paintings*, and slide back out on a rope before police arrive."
+  - id: convicted
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "DNA leads police to two thieves, and both are *convicted*. But the paintings? Nowhere."
+  - id: naples
+    transition: pop
+    background: { type: city, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 480, s: 0.8, art: sea }
+      - { type: confetti, at: 1.6, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Then, in 2016, Italian police investigating organized crime find them in a house near *Naples*. Today they're back home in Amsterdam, where anyone can see them."
+sources:
+  - "Van Gogh Museum — They're home again (stolen 2002, recovered 2016 by the Guardia di Finanza in Naples): https://www.vangoghmuseum.nl/en/stories/theyre-home-again"
+  - "Smithsonian Magazine — Stolen Van Gogh paintings recovered after 14 years (two Dutch thieves convicted on DNA evidence): https://www.smithsonianmag.com/smart-news/stolen-van-gogh-paintings-recovered-after-14-years-180960666/"
+  - "NPR (2016) — Italian police recover stolen Van Gogh paintings: https://www.npr.org/2016/09/30/496119979/italian-police-recover-stolen-van-gogh-paintings"
+  - "The Art Newspaper — Stolen Van Gogh paintings recovered by Italian anti-mafia police: https://www.theartnewspaper.com/2016/09/30/stolen-van-gogh-paintings-recovered-by-italian-anti-mafia-police"

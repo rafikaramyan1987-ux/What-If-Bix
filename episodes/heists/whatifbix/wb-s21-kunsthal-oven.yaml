@@ -1,0 +1,73 @@
+# Kunsthal Rotterdam theft, 16 October 2012. Thieves convicted in Romania (2013-2014). Mother's claim reported as claim (later retracted). No names.
+id: wb-s21-kunsthal-oven
+format: short
+channel: whatifbix
+language: en
+title: "Picasso, Monet, Matisse… in a STOVE? 😱"
+hook: "7 MASTERPIECES. 2 MINUTES."
+question: "Do you think the paintings still exist?"
+description: |
+  Rotterdam, 2012: thieves steal seven masterpieces from the Kunsthal in minutes. Then the story takes a terrifying turn in a Romanian village.
+hashtags: ["#heist", "#picasso", "#arttheft", "#truecrime", "#whatif"]
+tags: [kunsthal theft 2012, rotterdam art heist, stolen picasso monet, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2012 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 480, s: 0.6, art: flowers }
+      - { type: painting, x: 1450, y: 480, s: 0.6, art: abstract }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Seven masterpieces. Picasso, Monet, Matisse. Stolen in about two *minutes*."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 1.5 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 480, s: 0.6, art: flowers, stolenAt: "@paintings" }
+      - { type: painting, x: 1450, y: 480, s: 0.6, art: abstract, stolenAt: "@paintings+0.4" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Rotterdam, 16 Oct 2012", icon: calendar }
+    narration: "Rotterdam, 2012. In the middle of the night, a gang slips into the Kunsthal museum and pulls seven *paintings* off the walls."
+  - id: caught
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "They can't find a *buyer*. Within months, police arrest them in Romania, and they're later convicted."
+  - id: stove
+    transition: pop
+    background: { type: bedroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: burst, x: 1250, y: 520, s: 1.0, text: "?!" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Then the ringleader's mother tells investigators she *burned* the paintings in her stove, to protect her son. Later, she takes it back."
+  - id: ashes
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Experts found paint and old nails in her *ashes*. But none of the seven paintings has ever been found."
+sources:
+  - "NPR (2013) — Art thieves sentenced for Dutch museum heist; works not recovered: https://www.npr.org/sections/thetwo-way/2013/11/26/247362218/art-thieves-sentenced-to-6-years-for-dutch-museum-heist"
+  - "NL Times (2013) — Court sends Romanian art thieves to jail; mother said she burned them, later denied it: https://nltimes.nl/2013/11/27/court-sends-romanian-art-thieves-jail"
+  - "DutchNews.nl — Ashes contained traces of oil paint and nails: https://www.dutchnews.nl/2013/11/kunsthal_theft_suspects_found/"
+  - "NL Times — The theft took about two minutes: https://nltimes.nl/node/40995"

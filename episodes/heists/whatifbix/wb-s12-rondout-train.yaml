@@ -1,0 +1,73 @@
+# Rondout train robbery, Illinois, 12 June 1924. Newton brothers and a postal inspector convicted.
+id: wb-s12-rondout-train
+format: short
+channel: whatifbix
+language: en
+title: "America's biggest train robbery was an INSIDE job 🚂"
+hook: "THE INSPECTOR WAS IN ON IT"
+question: "Who would YOU trust with the mail?"
+description: |
+  Illinois, 1924: four Texas brothers stop a mail train and take about $3 million, still the biggest train robbery in U.S. history. Their secret helper? A postal inspector.
+hashtags: ["#heist", "#trainrobbery", "#history", "#1920s", "#whatif"]
+tags: [rondout train robbery 1924, newton brothers, biggest train robbery usa, postal inspector, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1924 }
+scenes:
+  - id: open
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: train, x: 1550, y: 820, cars: 2, label: "U.S. MAIL" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "The biggest train robbery in American history had a secret helper: a postal *inspector*."
+  - id: brothers
+    transition: whip
+    background: { type: land, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 600, count: 4, rows: 1, s: 0.6, seed: 171 }
+      - { type: badge, x: 1600, y: 330, r: 100, text: "60+", sub: "BANKS", color: "#ffd447" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Meet the Newton brothers from Texas. By 1924, they had robbed more than sixty *banks*."
+  - id: train
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: train, x: 1550, y: 820, cars: 2, label: "U.S. MAIL", from: [2400, 820], to: [1550, 820], moveAt: 0.2, dur: 1.5 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Rondout, 12 June 1924", icon: calendar }
+    narration: "June 1924, near Chicago. Two of them sneak onto a mail train and force it to *stop* at a lonely crossing called Rondout."
+  - id: loot
+    transition: whip
+    background: { type: land, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3 }
+      - { type: badge, x: 1600, y: 330, r: 100, text: "$3M", sub: "1924", color: "#3fcf6e" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "They take mail sacks with about three million dollars in cash, jewels and bonds. But in the chaos, one brother is shot by *mistake*."
+  - id: doctor
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@convicted", label: "CONVICTED" }
+    bix:
+      - { at: 0, action: point }
+    narration: "The doctor who treats him tips off the police. The brothers and the inspector who fed them the inside information were all *convicted*."
+sources:
+  - "U.S. Postal Inspection Service — Rondout Train Robbery (the only Postal Inspector convicted on federal mail theft charges): https://www.uspis.gov/?p=14536"
+  - "Smithsonian National Postal Museum — Mail by rail: robberies ($3 million, Dock shot, doctor turned them in): https://postalmuseum.si.edu/exhibition/mail-by-rail/robberies"
+  - "Daily Herald — After 100 years, Rondout train robbery still the biggest in U.S. history (2024): https://www.dailyherald.com/20240517/news/after-100-years-rondout-train-robbery-still-captures-the-imagination-as-biggest-in-u-s-history/"
+  - "HISTORY — 6 daring train robberies: https://www.history.com/news/6-daring-train-robberies"

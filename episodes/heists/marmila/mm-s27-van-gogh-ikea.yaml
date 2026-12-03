@@ -1,0 +1,72 @@
+# Vol du « Jardin du presbytère de Nuenen au printemps » (Van Gogh), Singer Laren, 30 mars 2020. Rendu en septembre 2023 dans un sac IKEA. Un homme condamné. Aucun nom de suspect.
+id: mm-s27-van-gogh-ikea
+format: short
+channel: marmila
+language: fr
+title: "Un Van Gogh volé… rendu dans un sac IKEA 🛍️"
+hook: "RENDU DANS UN SAC IKEA"
+question: "Tu penses que le voleur a choisi la date exprès ?"
+description: |
+  Pays-Bas, mars 2020 : en plein confinement, un voleur casse la porte d'un musée fermé et emporte un Van Gogh, le jour de l'anniversaire du peintre. Trois ans plus tard, il revient… dans un sac IKEA.
+hashtags: ["#casse", "#vangogh", "#paysbas", "#art", "#etsi"]
+tags: [van gogh volé laren 2020, jardin du presbytère de nuenen, singer laren, sac ikea, arthur brand, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2020 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: landscape }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce Van Gogh est revenu au musée… dans un sac *IKEA*."
+  - id: confinement
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: landscape }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Laren, 30 mars 2020", icon: calendar }
+    narration: "Mars 2020, en plein confinement. Le musée Singer Laren, près d'Amsterdam, est *fermé* au public."
+  - id: vol
+    transition: whip
+    background: { type: museum, mood: night, alarmAt: 1.0 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: landscape, stolenAt: "@bras" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "À trois heures du matin, un homme casse les portes vitrées et repart avec un Van Gogh sous le *bras*. La date ? Le jour de l'anniversaire de Van Gogh."
+  - id: attente
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Un homme est arrêté et condamné, mais le tableau, lui, reste *introuvable*. Pendant plus de trois ans."
+  - id: ikea
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: landscape }
+      - { type: confetti, at: 1.6, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "En septembre 2023, un contact anonyme apporte au détective d'art Arthur Brand un grand sac IKEA bleu. Dedans, enveloppé dans une taie d'oreiller : le *Van* Gogh."
+sources:
+  - "CBS News — Volé le 30 mars 2020, jour de l'anniversaire de Van Gogh, musée fermé pour le Covid : https://cbsnews.com/news/art-detective-arthur-brand-finds-stolen-van-gogh-painting-dutch-police"
+  - "The Art Newspaper (2023) — Handed over in an Ikea bag : https://www.theartnewspaper.com/2023/09/12/handed-over-in-an-ikea-bag-art-detective-recovers-van-gogh-painting-stolen-from-dutch-museum"
+  - "Artnet News — Enveloppé dans une vieille taie d'oreiller : https://news.artnet.com/art-world-archives/stolen-laren-van-gogh-painting-discovered-2361617"
+  - "Smithsonian Magazine — Un homme condamné pour ce vol et celui d'un Frans Hals : https://www.smithsonianmag.com/smart-news/this-vincent-van-gogh-painting-was-found-wrapped-in-an-ikea-bag-and-a-blood-stained-pillow-now-the-artwork-has-been-restored-to-its-former-glory-180988530/"

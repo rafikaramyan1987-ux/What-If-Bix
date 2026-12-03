@@ -1,0 +1,73 @@
+# Vol du Picasso « Portrait de Suzanne Bloch » et d'un Portinari, MASP, São Paulo, 20 décembre 2007. Retrouvés le 8 janvier 2008. Aucun nom.
+id: mm-s23-masp-trois-minutes
+format: short
+channel: marmila
+language: fr
+title: "Un Picasso volé en 3 MINUTES chrono ⏱️"
+hook: "UN PICASSO EN 3 MINUTES"
+question: "À ton avis, combien de temps tu aurais mis pour remarquer le vol ?"
+description: |
+  São Paulo, décembre 2007 : à l'aube, des voleurs entrent au musée d'art le plus célèbre du Brésil et repartent avec un Picasso et un Portinari. Le tout en trois minutes.
+hashtags: ["#casse", "#picasso", "#bresil", "#art", "#etsi"]
+tags: [vol masp 2007, portrait de suzanne bloch, picasso volé, portinari, são paulo, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2007 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: clock, x: 1250, y: 450, r: 140, time: "5:09", speed: 6 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Trois minutes. C'est le temps qu'il a fallu pour voler un *Picasso*."
+  - id: masp
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 700, h: 360, color: "#e63946" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "São Paulo, 20 déc. 2007", icon: calendar }
+    narration: "São Paulo, cinq heures du matin. Le MASP est l'un des plus grands musées d'art d'Amérique *latine*."
+  - id: vol
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: portrait, stolenAt: "@tableaux" }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: landscape, stolenAt: "@tableaux+0.4" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Trois hommes forcent une porte avec de simples outils, et décrochent deux *tableaux* : un Picasso de sa période bleue, et le célèbre « Caféier » de Portinari."
+  - id: assurance
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 450, r: 140, text: "0 €", sub: "ASSURANCE", color: "#ff5a5a" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Le pire ? Les deux œuvres, estimées à plusieurs dizaines de millions de dollars, n'étaient pas *assurées*."
+  - id: retour
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.7, art: portrait }
+      - { type: confetti, at: 1.2, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Trois semaines plus tard, la police les retrouve dans une maison de la banlieue de São Paulo et arrête deux suspects. Les tableaux rentrent au musée sous *escorte*."
+sources:
+  - "CBS News — Stolen Picasso painting found in Brazil (trois minutes ; 20 décembre) : https://www.cbsnews.com/news/stolen-picasso-painting-found-in-brazil"
+  - "ABC News — Flimsy security for art treasures (pas d'assurance) : https://abcnews.go.com/WN/story?id=4043712"
+  - "Artforum — Stolen Picasso and Portinari recovered (Ferraz de Vasconcelos ; deux suspects arrêtés) : https://www.artforum.com/news/stolen-picasso-and-portinari-recovered-187203/"
+  - "6abc / AP — Retour des tableaux sous escorte : https://6abc.com/archive/5879849/"

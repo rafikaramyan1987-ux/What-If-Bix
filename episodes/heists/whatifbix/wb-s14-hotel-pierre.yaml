@@ -1,0 +1,73 @@
+# Pierre Hotel robbery, New York, 2 January 1972. Guinness record hotel robbery. No names.
+id: wb-s14-hotel-pierre
+format: short
+channel: whatifbix
+language: en
+title: "Robbers in TUXEDOS emptied a luxury hotel's safe 🎩"
+hook: "ROBBERS IN TUXEDOS"
+question: "Would YOU notice a fake guest?"
+description: |
+  New York, the morning after New Year's Day 1972: well-dressed men walk into the Pierre Hotel and spend hours emptying the guests' safe-deposit boxes. Guinness calls it the biggest hotel robbery ever.
+hashtags: ["#heist", "#newyork", "#truecrime", "#history", "#whatif"]
+tags: [pierre hotel robbery 1972, biggest hotel robbery, new york heist, guinness record, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1973 }
+scenes:
+  - id: open
+    background: { type: bank, mood: night, counter: true }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 191, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 192, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: shock }
+    narration: "They walked into a luxury hotel dressed like *guests*. They left with millions."
+  - id: date
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 520, h: 600, color: "#e9dfcc" }
+    bix:
+      - { at: 0, action: think }
+    chips:
+      - { at: 0.1, label: "New York, 2 January 1972", icon: calendar }
+    narration: "The Pierre, New York. The morning after New Year's Day, when rich guests have locked their party *jewels* in the hotel safe."
+  - id: inside
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: safeboxes, x: 1250, y: 440, cols: 6, rows: 4, openAt: 0.5, openCount: 14 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "In the early hours, the gang takes staff and guests hostage, and spends *hours* opening safe-deposit boxes."
+  - id: loot
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 460, s: 0.9, float: true }
+      - { type: badge, x: 1600, y: 330, r: 100, text: "≈ $3M", sub: "1972", color: "#ffd447" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Jewels, cash and bonds worth about three million dollars, more than twenty-five million *today*."
+  - id: record
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 420, r: 140, text: "RECORD", sub: "HOTEL HEIST", color: "#ff4d5e" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Arrests followed within days. But the Guinness Book of World Records still lists it as the largest, most successful hotel *robbery* in history."
+sources:
+  - "The Mob Museum — The top 5 heists in Mob history (Pierre, 2 January 1972, about $3 million): https://themobmuseum.org/blog/the-top-5-heists-in-mob-history/"
+  - "Inside Edition — How the men behind the 1972 Pierre heist were never officially caught: https://www.insideedition.com/how-the-men-behind-the-infamous-1972-heist-of-new-yorks-pierre-hotel-were-never-officially-caught"
+  - "Daily News (4 January 1972) — Hotel Pierre heist: https://www.newspapers.com/newspage/464827691/"
+  - "Papers Past (The Press, 10 January 1972) — Hotel robbery arrests: https://paperspast.natlib.govt.nz/newspapers/CHP19720110.2.108"

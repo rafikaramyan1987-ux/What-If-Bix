@@ -1,0 +1,84 @@
+# United California Bank burglary, Laguna Niguel, March 1972. Convicted in federal court (1972).
+id: wb-s09-laguna-niguel-dishes
+format: short
+channel: whatifbix
+language: en
+title: "Master burglars caught because they forgot the DISHES 🍽️"
+hook: "CAUGHT BY DIRTY DISHES"
+question: "Do YOU always do the dishes?"
+description: |
+  California, 1972: a team of professional burglars spends a weekend inside a bank vault and opens hundreds of safe-deposit boxes. Then they go home and forget one tiny chore.
+hashtags: ["#heist", "#california", "#truecrime", "#history", "#whatif"]
+tags: [united california bank burglary 1972, laguna niguel heist, amil dinsio, fingerprints dishwasher, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1972 }
+scenes:
+  - id: open
+    background: { type: bedroom, mood: day, bed: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: item, item: mug, x: 1150, y: 600, s: 2.2 }
+      - { type: item, item: mug, x: 1400, y: 640, s: 1.8 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "These burglars stole millions… and got caught because they didn't do the *dishes*."
+  - id: bank
+    transition: whip
+    background: { type: bank, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vault, x: 1250, y: 460, s: 0.85 }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "California, March 1972", icon: calendar }
+    narration: "March 1972. A quiet bank in Laguna Niguel, California, closed for the *weekend*."
+  - id: boxes
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: safeboxes, x: 1250, y: 440, cols: 6, rows: 4, openAt: 0.4, openCount: 16 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "A crew of professional burglars from Ohio breaks into the vault from the roof and opens *hundreds* of safe-deposit boxes."
+  - id: loot
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3 }
+      - { type: badge, x: 1600, y: 330, r: 100, text: "$9M", sub: "1972", color: "#ffd447" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Cash and valuables worth around nine *million* dollars. Then they fly home. Clean getaway."
+  - id: dishes
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: item, item: mug, x: 1250, y: 560, s: 2.4, float: true }
+      - { type: badge, x: 1600, y: 330, r: 100, text: "PRINTS", sub: "FOUND", color: "#2f8cff", at: "@fingerprints" }
+    bix:
+      - { at: 0, action: point }
+    narration: "But in the rented condo where they stayed, they forgot to run the dishwasher. On the dirty dishes: their *fingerprints*."
+  - id: guilty
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@convicted", label: "20 YEARS" }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "The crew was *convicted*, and two of them got twenty years. All for a sink full of plates."
+sources:
+  - "The San Bernardino County Sun / AP (1972) — Pair get 20 years in bank heist: https://www.newspapers.com/newspage/61209536/"
+  - "Dana Point Times — It's history: the big bank robbery (dishwasher, fingerprints): https://www.danapointtimes.com/its-history-the-big-dp-bank-robbery-mysteries-remain/"
+  - "Leagle — United States court of appeals decision on the Laguna Niguel burglary: https://www.leagle.com/decision/19731220488f2d73211039"
+  - "Wikipedia — United California Bank burglary: https://en.wikipedia.org/wiki/United_California_Bank_burglary"

@@ -1,0 +1,266 @@
+# MarMila — Casses célèbres, vidéo longue 6 : le « casse du siècle » de la Banco Río, Acassuso (Buenos Aires), 13 janvier 2006.
+# Les condamnés ne sont pas nommés. Fuite par un tunnel racontée au niveau des titres de presse, sans détail de méthode.
+id: mm-l06-banco-rio
+format: long
+channel: marmila
+language: fr
+title: "Le casse du siècle en Argentine : des pizzas, des armes en plastique et un tunnel"
+description: |
+  Buenos Aires, 13 janvier 2006. Des braqueurs prennent 23 otages dans une agence de la Banco Río, négocient pendant des heures avec des centaines de policiers… puis disparaissent. Quand la police entre enfin, elle trouve des armes en plastique, des coffres vidés, et un petit mot moqueur.
+  Bix raconte le « robo del siglo », le casse qui a fasciné toute l'Argentine : les pizzas, la fausse prise d'otages, le tunnel, les canots, et la façon dont la bande s'est fait rattraper. Et si personne n'avait parlé ?
+hashtags: ["#casse", "#argentine", "#braquage", "#histoirevraie", "#etsi"]
+tags: [robo del siglo, banco rio acassuso, casse du siècle argentine, braquage tunnel, buenos aires 2006, casses célèbres, marmila]
+pinnedQuestion: "Le plus fou dans cette histoire : les pizzas, le tunnel ou le petit mot ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2006 }
+introAfter: cold-open
+outro:
+  narration: "Des pizzas, un tunnel et un petit mot insolent : voilà le casse du siècle. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: bank }
+
+scenes:
+  - id: cold-open
+    chapter: "Le petit mot"
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1200, y: 440, cols: 8, rows: 4, openAt: 0.5, openCount: 24 }
+      - { type: board, x: 1500, y: 780, w: 560, h: 200, size: 40, step: 0.6, at: "@message", title: "LE MOT", lines: ["sans armes", "ni rancœur"] }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@message", action: shock }
+    chips:
+      - { at: 0.3, label: "Buenos Aires, 13 janvier 2006", icon: calendar }
+    narration: "Quand les policiers entrent enfin dans la salle des coffres, il n'y a plus personne. Des dizaines de coffres sont ouverts, il y a des armes en plastique par terre… et un petit *message* scotché au mur."
+
+  - id: message
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 330, w: 760, h: 260, size: 40, step: 0.6, at: 0.4, title: "LE MESSAGE", lines: ["quartier de riches", "sans armes ni rancœur", "juste de l'argent"] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "En gros, il dit : dans un quartier de riches, sans armes et sans rancœur, ce n'est que de l'argent, pas de l'amour. En Argentine, cette phrase est devenue *culte*. Voici l'histoire de ce qu'on appelle là-bas le casse du siècle."
+
+  # ------------------------------------------------------------------ la banque
+  - id: acassuso
+    chapter: "Un vendredi d'été"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 460, color: "#e9dfcc" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Nous sommes à Acassuso, un quartier chic au nord de Buenos Aires. C'est un vendredi de janvier, en plein *été* austral, la période des vacances. Dans l'agence de la Banco Río, la journée est calme. Quelques clients font la queue, les employés pensent déjà au week-end."
+
+  - id: entree
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1150, y: 820, s: 0.85, facing: -1, seed: 601, color: "#ffffff", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1500, y: 820, s: 0.85, facing: -1, seed: 602, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "Vers midi, deux hommes bien habillés entrent. Selon les récits, l'un est déguisé en *médecin*, l'autre porte un costume. Rien d'inquiétant. Quelques minutes plus tard, d'autres complices les rejoignent."
+
+  - id: otages
+    background: { type: bank, alarmAt: 1.5 }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 900, count: 14, rows: 2, s: 0.42, seed: 603 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Et soudain, ils sortent des armes. Clients et employés deviennent des otages : vingt-trois personnes au total. Pour eux, c'est la *peur* totale. Personne ne sait encore que ces armes sont fausses."
+
+  # ------------------------------------------------------------------ le siège
+  - id: police
+    chapter: "Le siège"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1050, y: 860, s: 0.8 }
+      - { type: policecar, x: 1550, y: 860, s: 0.8, facing: -1 }
+      - { type: helicopter, x: 1300, y: 260, s: 0.6 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "L'alerte est donnée. Très vite, des centaines de policiers encerclent le pâté de maisons : on parle de trois cents agents, avec des tireurs d'élite et des *négociateurs*. Les télévisions filment en direct. Tout le pays regarde, comme devant une série policière."
+
+  - id: negociation
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1300, y: 460, s: 1.0 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Au téléphone, un des braqueurs négocie avec la police. Il parle calmement, prend son temps, pose des conditions. Les heures passent. Les policiers pensent gagner du temps. En réalité, ce sont les braqueurs qui en *gagnent*."
+
+  - id: pizzas
+    transition: pop
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: item, item: sandwich, x: 1300, y: 520, s: 3.0, float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ils demandent même des *pizzas* et des boissons pour les otages. Et selon la presse argentine, ils chantent joyeux anniversaire à une otage qui fête son anniversaire ce jour-là. Une ambiance totalement surréaliste."
+
+  # ------------------------------------------------------------------ les coffres
+  - id: coffres
+    chapter: "Pendant ce temps, en bas"
+    transition: iris
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1250, y: 440, cols: 8, rows: 4, openAt: "@coffres", openCount: 30 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Car pendant que la police négocie en haut, une partie de la bande est en bas, dans la salle des *coffres*. Un par un, ils ouvrent environ cent quarante-cinq coffres de clients. Bijoux, dollars, souvenirs de famille. Tout ce que des familles avaient mis là justement parce qu'elles pensaient que c'était l'endroit le plus sûr."
+
+  - id: butin
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1150, y: 820, kind: bag, count: 3 }
+      - { type: badge, x: 1600, y: 420, r: 130, text: "19 M$", sub: "ESTIMÉ", color: "#ffd447", at: "@millions" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Combien ? Personne ne le sait exactement, car les coffres sont privés. Les estimations parlent souvent d'environ dix-neuf *millions* de dollars, parfois plus, parfois moins."
+
+  # ------------------------------------------------------------------ la fuite
+  - id: silence
+    chapter: "Le grand silence"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 460, color: "#e9dfcc" }
+      - { type: clock, x: 1700, y: 330, r: 90, time: "4:00", speed: 3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Puis, dans l'après-midi, plus rien. Le téléphone ne répond plus. Pas de bruit, pas de mouvement. Après un long moment, les forces spéciales décident d'*entrer*."
+
+  - id: vide
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 800, count: 12, rows: 2, s: 0.42, seed: 604 }
+      - { type: icon, icon: question, x: 1300, y: 380, s: 1.0, at: "@disparu" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Les otages sont là, sains et saufs. Mais les braqueurs ont *disparu*. Les policiers fouillent tout le bâtiment. Rien. Comment des hommes ont-ils pu sortir d'une banque encerclée par trois cents policiers ?"
+
+  - id: tunnel
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: crack, x: 1300, y: 760, s: 1.0 }
+      - { type: icon, icon: warning, x: 1300, y: 380, s: 1.0, at: "@trou" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "La réponse se trouve dans la salle des coffres : un *trou* dans le mur. Derrière, un tunnel qui rejoint une grande canalisation d'eaux de pluie, sous la ville. La bande l'avait préparé pendant des mois, en secret, loin des regards."
+
+  - id: canots
+    background: { type: ocean, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: wave, x: 1300, y: 860, s: 1.0 }
+      - { type: icon, icon: question, x: 1300, y: 380, s: 0.9, at: "@canots" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Et pour s'enfuir dans ces canalisations, ils avaient prévu des *canots* pneumatiques. Pendant que des centaines de policiers surveillaient les portes, les braqueurs étaient déjà loin, sous leurs pieds."
+
+  # ------------------------------------------------------------------ la chute
+  - id: enquete
+    chapter: "Comment ils sont tombés"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "EL DIARIO", headline: "EL ROBO\nDEL SIGLO", date: "ENERO 2006" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le lendemain, tous les journaux parlent du « robo del siglo », le *casse* du siècle. Beaucoup d'Argentins sont fascinés : pas de coup de feu, pas de blessé, et une police ridiculisée en direct."
+
+  - id: arrestations
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 860, s: 0.9 }
+    bix:
+      - { at: 0, action: point }
+    narration: "Mais l'enquête avance. Les policiers remontent les pistes, les téléphones, l'argent qui commence à circuler. Quelques mois plus tard, plusieurs membres de la bande sont *arrêtés*. Une partie seulement du butin sera retrouvée."
+
+  - id: proces
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "COUPABLES" }
+    bix:
+      - { at: 0, action: present }
+    narration: "En 2010, un tribunal de San Isidro déclare quatre hommes *coupables*, avec des peines de neuf à quinze ans de prison. Au total, cinq membres de la bande ont été condamnés. Aujourd'hui, selon la presse, aucun n'est plus en prison."
+
+  - id: legende
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "FILM", sub: "2020", color: "#2f8cff", at: "@film" }
+    bix:
+      - { at: 0, action: present }
+    narration: "L'histoire est devenue une légende. Il y a eu des livres, des documentaires, et en 2020 un *film* à succès en Argentine. Mais attention : pour les vingt-trois otages, ce n'était pas un film. Pendant des heures, ils ont cru que leur vie était en danger."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-silence
+    chapter: "Et si personne n'avait parlé ?"
+    transition: pop
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.0, at: "@silence" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si aucun membre de la bande n'avait jamais dépensé un dollar trop vite, ni parlé à qui que ce soit ? Dans notre version imaginaire, le *silence* est total. Le casse reste un mystère complet, et les braqueurs deviennent des fantômes. Mais dans la vraie vie, garder un tel secret, entre plusieurs personnes, pendant des années, c'est presque impossible."
+
+  - id: whatif-police
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 860, s: 0.9 }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si, à l'inverse, un policier avait pensé à regarder sous la *rue* dès le début ? Dans ce monde imaginaire, la fuite est coupée, et le casse du siècle devient le flop du siècle. Depuis, les banques et la police ont appris la leçon : les dangers ne viennent pas toujours par la porte."
+
+  - id: lecon
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["le spectacle", "cache le vrai plan"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le casse de la Banco Río montre une chose : pendant que tout le monde regarde le spectacle, le vrai plan se passe ailleurs. Les braqueurs ont fini par être rattrapés, mais leur petit mot moqueur, lui, est resté dans toutes les *mémoires*."
+
+thumbnail:
+  title: ["LE CASSE", "DU SIÈCLE"]
+  accent: 1
+  subtitle: "23 OTAGES · 1 TUNNEL"
+  background: { type: vaultroom }
+  props:
+    - { type: safeboxes, x: 1250, y: 430, cols: 6, rows: 4, openAt: 0, openCount: 14 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "La Nación — À 14 ans du « robo del siglo » (145 coffres, environ 19 millions de dollars, le message) : https://www.lanacion.com.ar/seguridad/a-14-anos-del-robo-del-siglo-nid2323525"
+  - "Página/12 (2010) — Le tribunal déclare « coupables » les quatre accusés ; 23 otages : https://www.pagina12.com.ar/diario/sociedad/3-145253-2010-05-07.html"
+  - "Diario de Cuyo (2010) — Peines de 9 à 15 ans de prison : https://www.diariodecuyo.com.ar/noticias/por-el-robo-del-siglo-condenas-de-14-y-15-anos-949847.html"
+  - "La Capital MdP — Pizzas, joyeux anniversaire et armes factices : https://www.lacapitalmdp.com/robo-del-siglo-a-18-anos-de-un-plan-casi-perfecto/"
+  - "iProfesional — Fuite par un tunnel et deux canots pneumatiques : https://www.iprofesional.com/actualidad/331293-a-15-anos-del-robo-del-siglo-que-es-de-la-vida-de-los-ladrones"
+  - "Buenos Aires Times (2026) — Argentina remembers the heist of the century, 20 years on : https://batimes.com.ar/news/argentina/argentina-remembers-the-heist-of-the-century-20-years-on.phtml"
+  - "La Nación (2022) — Cinq condamnés, aucun en prison aujourd'hui : https://www.lanacion.com.ar/seguridad/adn-del-crimen-el-robo-del-siglo-solo-dejo-un-camino-de-victimas-inocentes-nid09072022/"

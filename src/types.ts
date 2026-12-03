@@ -62,6 +62,8 @@ export type Manifest = {
   format: 'long' | 'short';
   /** Shorts: draw framing debug boxes (key objects, presenter spot, safe zone). */
   debugBoxes?: boolean;
+  /** Heist Shorts: time (s) at which the animated SUBSCRIBE button appears over the last scene. */
+  subscribeAt?: number;
   /** TikTok-optimised Short: snap zooms on `beats`, hard cuts, end question shown from `questionAt`. */
   tiktok?: { beats: number[]; question: string; questionAt: number };
   scenes: Scene[];

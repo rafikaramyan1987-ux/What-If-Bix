@@ -1,0 +1,263 @@
+# What If Bix — Heists season, long video 5: the Dresden Green Vault jewel theft, 25 November 2019.
+# Five men convicted (Dresden regional court, 16 May 2023), one acquitted. Named only as "five members of a Berlin family".
+# Entry described at headline level only.
+id: wb-l05-dresden-green-vault
+format: long
+channel: whatifbix
+language: en
+title: "They Stole a King's Diamonds in Minutes… Then Gave Most of Them Back"
+description: |
+  Dresden, 25 November 2019, before dawn. A fire knocks out the street lights, two thieves smash their way into the Green Vault, one of Europe's greatest treasure rooms, and take 21 royal jewels with more than 4,300 diamonds.
+  Bix follows the case: the king who built the vault, the treasures that survived a world war, the arrests in Berlin, the surprising deal that brought most of the jewels home… and asks what if the jewels had been cut up and lost forever.
+hashtags: ["#heist", "#dresden", "#truecrime", "#jewels", "#whatif"]
+tags: [dresden green vault heist, grunes gewolbe theft 2019, royal jewels stolen, augustus the strong, famous heists, true crime, what if bix]
+pinnedQuestion: "Was the deal worth it: lighter sentences in exchange for the jewels?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2019 }
+introAfter: cold-open
+outro:
+  narration: "A king's treasure, a few minutes of chaos, and years of work to bring it home. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: museum, mood: night, wall: "#2f5a4a" }
+
+scenes:
+  - id: cold-open
+    chapter: "Lights out"
+    background: { type: night-city, lightsOffAt: "@dark" }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 640, h: 560, color: "#d9c7a8" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@dark", action: scared }
+    chips:
+      - { at: 0.3, label: "Dresden, 25 November 2019", icon: calendar }
+    narration: "Dresden, Germany, before dawn on a cold November Monday. Suddenly, the street lights around the royal palace go *dark*. A fire has been set at a power box nearby."
+
+  - id: smash
+    background: { type: museum, mood: night, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: crown, emptyAt: "@smash+0.6", alarmAt: "@smash" }
+      - { type: cctv, x: 1700, y: 140, facing: -1 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Inside, two masked men climb into one of the most famous treasure rooms in Europe. They go straight to one display case and *smash* it again and again. Minutes later, they are gone."
+
+  - id: haul
+    background: { type: museum, mood: night, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1150, y: 460, s: 0.8, float: true }
+      - { type: badge, x: 1600, y: 360, r: 120, text: "4,300+", sub: "DIAMONDS", color: "#7fe7ff", at: "@diamonds" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "They have taken twenty-one pieces of royal jewellery, set with more than four thousand three hundred *diamonds*, valued at well over a hundred million euros. Newspapers call it one of the biggest art heists in modern history."
+
+  # ------------------------------------------------------------------ the vault
+  - id: augustus
+    chapter: "The king's treasure room"
+    transition: whip
+    background: { type: museum, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1050, y: 820, item: crown }
+      - { type: vitrine, x: 1450, y: 820, item: sword }
+      - { type: badge, x: 1750, y: 330, r: 90, text: "1723", sub: "FOUNDED", color: "#ffd447", at: "@1723" }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Green Vault was created in {1723|seventeen twenty-three} by Augustus the Strong, ruler of Saxony and King of Poland. He wanted the most dazzling treasure room in the world: gold, silver, carved ivory and a huge collection of jewels."
+
+  - id: pieces
+    background: { type: museum, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 450, s: 0.7, float: true, label: "49 CARATS" }
+      - { type: badge, x: 1550, y: 430, r: 120, text: "115", sub: "DIAMONDS", color: "#7fe7ff", at: "@hat" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@hat", action: shock }
+    narration: "What exactly was taken? Sparkling sets of royal jewellery made for Augustus and his family: a breast star of a Polish royal order, a famous white diamond of forty-nine carats, and a *hat* clasp covered with one hundred and fifteen diamonds. Pieces that took jewellers years to make, three centuries ago."
+
+  - id: war
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, from: 1945, to: 1958, at: 0.3, dur: 2, label: "RETURNED" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@1958", action: point }
+    narration: "These treasures had already survived a lot. They made it through the bombing of Dresden in the Second World War, were taken to the Soviet Union as war booty, and only came back to Dresden in {1958|nineteen fifty-eight}. Then, in 2019, a few minutes of hammering nearly destroyed them. After surviving bombs and a war, they almost didn't survive a smash-and-grab."
+
+  - id: reopened
+    background: { type: museum, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, from: 1945, to: 2006, at: 0.3, dur: 2, label: "REOPENED" }
+    bix:
+      - { at: 0, action: present }
+    narration: "The palace itself was badly damaged in the war. The historic Green Vault rooms were rebuilt piece by piece and only reopened in 2006. Since then, visitors from all over the world have walked *through* its glittering rooms, just inches away from the treasures."
+
+  - id: green-diamond
+    background: { type: museum, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1250, y: 460, s: 1.0, color: "#3fcf6e", float: true, label: "DRESDEN GREEN" }
+      - { type: vehicle, kind: plane, from: [1300, 160], to: [2300, 100], at: "@York", dur: 3, s: 0.7 }
+    bix:
+      - { at: 0, action: laugh }
+    narration: "There was one lucky break. The museum's most famous gem, a big green diamond known as the Dresden Green, wasn't there. It was on loan to a museum in New *York*. If it had been at home that night, it might be missing today."
+
+  # ------------------------------------------------------------------ the investigation
+  - id: car
+    chapter: "The investigation"
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: car, from: [1300, 870], to: [1301, 870], at: 0, dur: 0.1, s: 0.9 }
+      - { type: burst, x: 1300, y: 600, text: "FIRE!", r: 110, color: "#ff7a1a", at: "@fire" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "After the break-in, the thieves tried to destroy the evidence. A getaway car was set on *fire* in a garage. But investigators had camera footage, traces and a huge team. The trail led north, to Berlin. Investigators collected evidence for months before making a single move, so that nobody would be warned."
+
+  - id: arrests
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.3 }
+      - { type: calendar, x: 1650, y: 330, s: 0.8, from: 2019, to: 2020, at: 0.3, dur: 1.5, label: "ARRESTS" }
+    bix:
+      - { at: 0, action: point }
+    narration: "About a year later, police carried out huge raids in Berlin. Several young men from one extended family were arrested. Two of them had already been convicted for stealing a giant gold coin from a Berlin museum in 2017."
+
+  - id: no-jewels
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "But there was a big problem. The jewels were *nowhere* to be found. Many experts feared that the stones had already been cut out of their settings and sold, and that the historic pieces were gone forever. For the museum, every week without news made that fear a little bigger."
+
+  - id: trial
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 130, text: "47", sub: "TRIAL DAYS", color: "#2f8cff", at: "@days" }
+    bix:
+      - { at: 0, action: think }
+    narration: "The trial was huge: forty-seven *days* in court, and hundreds of witnesses. Prosecutors had to prove who did what on a dark night, while the most important evidence, the jewels themselves, was still missing."
+
+  # ------------------------------------------------------------------ the deal
+  - id: deal
+    chapter: "The deal"
+    transition: iris
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 300, w: 760, h: 260, size: 44, step: 0.8, at: 0.4, title: "THE DEAL", lines: ["return the jewels", "lighter sentences"] }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@returned", action: cheer }
+    narration: "Then, during the trial, something unusual happened. The court, the prosecution and the defence agreed a deal: if the stolen treasures came back, the sentences would be lighter. At the end of 2022, most of the jewels were *returned*."
+
+  - id: missing
+    background: { type: museum, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1150, y: 820, item: crown }
+      - { type: vitrine, x: 1500, y: 820, item: gem, empty: true }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@missing", action: shrug }
+    narration: "Most, but not all. Some of the most important pieces, with some of the biggest diamonds, are still *missing*. And several of the returned jewels came back damaged and needed careful restoration."
+
+  - id: verdict
+    chapter: "The verdict"
+    transition: whip
+    background: { type: plain, color: "#4a4f6e" }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1250, y: 480, s: 1.0, hitAt: "@five", label: "4–6 YEARS" }
+    bix:
+      - { at: 0, action: point }
+    narration: "On the sixteenth of May 2023, the court in Dresden convicted *five* men of armed theft, arson and causing serious bodily harm. They received sentences between about four and six years. A sixth man was acquitted."
+
+  - id: security
+    background: { type: museum, mood: night, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1650, y: 140, facing: -1 }
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 221, color: "#2b3a7a", actions: [{ at: 0, action: scared }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "The trial also raised hard questions for the museum. How could a palace full of priceless treasures be broken into so quickly? The state of Saxony later claimed tens of millions of euros in damages, for the missing jewels, the repairs and the destroyed display *cases*."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-cut
+    chapter: "What if they had been cut up?"
+    transition: pop
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1100, y: 500, s: 0.4 }
+      - { type: gem, x: 1300, y: 460, s: 0.35 }
+      - { type: gem, x: 1500, y: 520, s: 0.3 }
+    bix:
+      - { at: 0, action: scared }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Imagine the other ending. What if the jewels had been broken apart and the diamonds sold one by one? Each stone would be worth money, but the historic pieces, three hundred years of art and craft, would be gone *forever*. That's the real tragedy of jewel thefts: a museum piece is worth far more whole than in pieces."
+
+  - id: whatif-school
+    background: { type: museum, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1250, y: 880, w: 800, count: 10, rows: 2, s: 0.45, seed: 223 }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And here's a strange detail from the trial. According to the defendants, the idea began when a younger acquaintance came back from a school trip to the Green Vault, raving about the diamonds. What if that trip had gone to a different museum that day? A tiny moment, and history might have gone completely *differently*."
+
+  - id: whatif-alarm
+    background: { type: museum, mood: night, wall: "#2f5a4a" }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1300, y: 820, s: 0.9, facing: -1, from: [2300, 820], to: [1300, 820], moveAt: "@sirens", dur: 1.2 }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@sirens", action: cheer }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if the police had arrived just two minutes earlier? In our imaginary version, the *sirens* reach the palace while the thieves are still inside the window. No getaway, no burning car, no years of searching. In the real case, those few minutes made all the difference."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["treasure is history", "not just money"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Today, most of the Dresden jewels are back where they belong, and you can visit them again. The thieves wanted money. What they nearly destroyed was *history*, and that's something no prison sentence can replace."
+
+thumbnail:
+  title: ["4,300", "DIAMONDS"]
+  accent: 0
+  subtitle: "STOLEN IN MINUTES"
+  background: { type: museum, mood: night, wall: "#2f5a4a" }
+  props:
+    - { type: vitrine, x: 1250, y: 980, item: crown, s: 1.4 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "NPR — 5 men sentenced for brazen jewel heist (Green Vault founded 1723; Dresden Green on loan to the Met): https://www.npr.org/2023/05/16/1176508582/5-men-are-sentenced-to-prison-for-their-brazen-123-million-jewel-heist"
+  - "NBC News / AP — German court sentences 5 to prison (21 pieces, more than 4,300 diamonds): https://www.nbcnews.com/news/world/german-court-sentences-5-prison-100-million-jewelry-heist-rcna84607"
+  - "The Art Newspaper — Five men sentenced for €100m Dresden jewel heist (sentences, Bode Museum coin, street plunged into darkness): https://www.theartnewspaper.com/2023/05/17/five-men-from-berlin-crime-family-sentenced-for-100m-dresden-jewel-heist"
+  - "Artnet News — Five convicted, a sixth acquitted (47-day trial): https://news.artnet.com/art-world/a-german-court-has-convicted-five-men-over-their-involvement-in-the-shocking-119-million-dresden-jewel-heist-2302549"
+  - "Al Jazeera — treasures survived WWII, taken by the Soviet Union, returned in 1958: https://www.aljazeera.com/news/2023/5/16/german-court-sentences-five-people-over-spectacular-museum-heist"
+  - "Fox / AP — plea deal after most jewels returned; Saxony's damages claim: https://www.fox9.com/news/german-court-sentences-5-to-prison-for-129-million-jewelry-heist"
+  - "Manila Bulletin / AFP — the idea came after a school trip to the Green Vault: https://mb.com.ph/2023/5/16/german-court-jails-five-over-spectacular-museum-heist"

@@ -1,0 +1,36 @@
+TITLE: Le plus grand cambriolage de l’histoire de France : les joyaux de la Couronne (1792)
+
+DESCRIPTION:
+Paris, septembre 1792. La monarchie vient de tomber, la ville est en pleine tempête révolutionnaire. Pendant plusieurs nuits, une bande de voleurs entre dans le Garde-Meuble, place de la Concorde, et emporte presque tous les joyaux de la Couronne de France : le Régent, le Sancy, le grand diamant bleu…
+Bix raconte le plus grand cambriolage de l’histoire de France, la folle chasse aux diamants, le Régent retrouvé, et le mystère du diamant bleu qui réapparaît des années plus tard… sous une autre forme. Et si les voleurs avaient tout gardé ?
+
+Chapitres :
+0:00 Des chants dans la nuit
+0:39 Un royaume qui s'effondre
+1:20 Les trésors
+1:49 Plusieurs nuits de pillage
+2:38 La chasse aux diamants
+3:24 Le mystère du diamant bleu
+3:51 Et si la patrouille n'était pas passée ?
+4:26 La leçon
+
+Les faits viennent des sources ci-dessous. Les passages « et si… » sont imaginés pour le divertissement et présentés comme tels. Dessin animé, pas une reconstitution.
+
+Sources (décisions de justice, archives de presse, communiqués officiels) :
+• Hérodote: https://www.herodote.net/11_17_septembre_1792-evenement-17920917.php
+• Musée du Louvre: https://api-www.louvre.fr/sites/default/files/2022-06/TRANSCRIPTION-podcast-les-enquetes-du-louvre-le-regent.pdf
+• National Geographic: https://www.nationalgeographic.com/history/history-magazine/article/science-solved-mystery-stolen-french-blue-diamond
+• Paris Zigzag: https://www.pariszigzag.fr/secret/histoire-insolite-paris/1792-cambriolage-garde-meuble
+• Archives parlementaires (Persée): https://iiif.persee.fr/b0e2cf11-597c-427d-8ac7-68bcc0acf13b/4580e99a-0d3d-46e1-b389-f3689d778910/res/pdf
+• Sortir à Paris: https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/351397-ephemeris-for-september-16-in-paris-the-incredible-burglary-of-the-crown-jewels
+
+Voix off : Piper TTS, voix fr_FR « siwis » (SIWIS, CC BY 4.0).
+Animation, musique et bruitages : générés par code.
+
+#casse #histoiredefrance #revolution #diamants #etsi
+
+HASHTAGS: #casse #histoiredefrance #revolution #diamants #etsi
+TAGS: vol du garde-meuble 1792, joyaux de la couronne, diamant régent, diamant bleu, hôtel de la marine, casses célèbres, histoire de france, marmila
+PINNED COMMENT: Si tu pouvais voir un seul de ces diamants, ce serait lequel ?
+LENGTH: 5:02 (302.6 s)
+FILES: mm-l05-joyaux-couronne-1792.mp4, mm-l05-joyaux-couronne-1792.fr.srt, mm-l05-joyaux-couronne-1792-thumbnail.png

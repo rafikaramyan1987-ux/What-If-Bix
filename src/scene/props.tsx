@@ -7,6 +7,7 @@ import { GROUND_Y } from './backgrounds';
 import { PROPS2 } from './props2';
 import { PROPS3 } from './props3';
 import { PROPS4 } from './props4';
+import { PROPS5 } from './props5';
 
 export type PropProps = { spec: Spec; t: number };
 
@@ -368,6 +369,7 @@ export const PROPS: Record<string, React.FC<PropProps>> = {
   ...PROPS2,
   ...PROPS3,
   ...PROPS4,
+  ...PROPS5,
 };
 
 export const Prop: React.FC<PropProps> = ({ spec, t }) => {

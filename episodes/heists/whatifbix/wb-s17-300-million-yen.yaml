@@ -1,0 +1,72 @@
+# 300 million yen robbery, Tokyo, 10 December 1968. Unsolved; no suspects named.
+id: wb-s17-300-million-yen
+format: short
+channel: whatifbix
+language: en
+title: "A fake cop stole 300 million yen… and was NEVER caught 🇯🇵"
+hook: "THE FAKE COP NOBODY FOUND"
+question: "Who do you think he was?"
+description: |
+  Tokyo, 1968: a "police officer" on a motorcycle stops a bank car full of bonus money, and drives away with almost 300 million yen. Japan's most famous unsolved robbery.
+hashtags: ["#heist", "#japan", "#unsolved", "#truecrime", "#whatif"]
+tags: [300 million yen robbery, japan heist 1968, unsolved robbery, fake police, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1968 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "He stole almost three hundred million yen. And Japan *still* doesn't know who he was."
+  - id: car
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [2200, 860], to: [1350, 860], at: 0.2, dur: 1.4, color: "#2f8cff" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Tokyo, 10 Dec 1968", icon: calendar }
+    narration: "Tokyo, 1968. A bank car is carrying winter *bonuses* for thousands of factory workers."
+  - id: cop
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 191, color: "#1f4fbf", actions: [{ at: 0, action: wave }] }
+    bix:
+      - { at: 0, action: scared }
+    narration: "A young man in a police uniform stops them. He says there's a *bomb* under the car."
+  - id: drive
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: puff, x: 1250, y: 840, s: 1.2 }
+      - { type: vehicle, kind: car, from: [1250, 860], to: [2400, 860], at: 2.6, dur: 1.2, color: "#2f8cff" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "The staff jump out. Smoke appears. And the officer calmly drives away with the car and all the *money*."
+  - id: never
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: calendar, x: 1250, y: 420, s: 0.9, from: 1968, to: 1975, at: 0.3, dur: 1.5, label: "TIME'S UP" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "The motorcycle was fake. Police chased leads for seven years, until the legal deadline ran out. The case is still *unsolved*."
+sources:
+  - "South China Morning Post (2018) — After 50 years, the case remains unsolved: https://www.scmp.com/news/asia/east-asia/article/2177413/who-was-mysterious-motorcyclist-behind-infamous-japanese-heist"
+  - "AFP via Dawn — Japan's biggest cash robbery, statute of limitations ran out after seven years: https://www.dawn.com/news/770183"
+  - "MoneyWeek — 10 December 1968: the 300 million yen robbery: https://moneyweek.com/363610/10-december-1968-the-300-million-yen-robbery"
+  - "Wikipedia — 300 million yen robbery: https://en.wikipedia.org/wiki/300_million_yen_robbery"

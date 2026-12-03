@@ -1,0 +1,75 @@
+# Västberga helicopter robbery, Stockholm, 23 September 2009. Seven convicted. No names.
+id: wb-s16-helicopter-heist
+format: short
+channel: whatifbix
+language: en
+title: "They robbed a cash depot… by HELICOPTER 🚁"
+hook: "A HELICOPTER ON THE ROOF"
+question: "Would you have believed this was real?"
+description: |
+  Stockholm, 2009: robbers land a stolen helicopter on the roof of a cash depot and fly away with millions. Sweden's most spectacular robbery.
+hashtags: ["#heist", "#helicopter", "#sweden", "#truecrime", "#whatif"]
+tags: [västberga helicopter robbery, helicopter heist, stockholm 2009, g4s robbery, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2009 }
+scenes:
+  - id: open
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 620, h: 420, color: "#c9d2e3" }
+      - { type: helicopter, x: 1250, y: 330, s: 0.9 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "These robbers didn't use a car. They landed a *helicopter* on the roof."
+  - id: when
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: helicopter, x: 1250, y: 360, s: 0.8, from: [2200, 200], to: [1250, 360], moveAt: 0.2, dur: 1.5 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Stockholm, 23 Sept 2009", icon: calendar }
+    narration: "Stockholm, around five in the morning, still dark. A *stolen* helicopter drops masked men onto the roof of a cash depot full of banknotes. They smash their way inside."
+  - id: police
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: helicopter, x: 1250, y: 520, s: 0.7 }
+      - { type: icon, icon: warning, x: 1250, y: 300, s: 1.0, at: "@bomb" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "And the police helicopters? They can't take off. Bags marked *bomb* had been left at their base, so nobody could get near them."
+  - id: away
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3 }
+      - { type: helicopter, x: 1250, y: 300, s: 0.6, from: [1250, 380], to: [2300, 120], moveAt: 2.5, dur: 1.5 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "In about twenty minutes, they fly away with roughly thirty-nine million *kronor*."
+  - id: caught
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "DNA helped convict seven men, including the *pilot*. But most of the cash has never been found, even today."
+sources:
+  - "BBC News (23 Sept 2009) — Helicopter used in Sweden robbery: http://news.bbc.co.uk/2/hi/europe/8270345.stm"
+  - "Nordic Rotors (Oct 2010) — Robbery pilot sentenced to seven years in prison: https://nordicrotors.com/news/robbery-pilot-sentenced-to-seven-years-in-prison"
+  - "The Local — Seven of ten men convicted; appeal court raises penalties: https://www.thelocal.com/20110216/32088"
+  - "TV4 — the 39 million kronor are still missing: https://www.tv4.se/artikel/33V82pFwk2wHaY7QaOOLta/filmerna-inifran-vaerdedepan-sa-gick-helikopterranet-till-pa-riktigt"
+  - "Wikipedia — Västberga helicopter robbery: https://en.wikipedia.org/wiki/V%C3%A4stberga_helicopter_robbery"

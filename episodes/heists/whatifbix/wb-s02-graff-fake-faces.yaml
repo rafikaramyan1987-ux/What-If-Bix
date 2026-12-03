@@ -1,0 +1,82 @@
+# Graff Diamonds robbery, London, 6 August 2009. Four men convicted (2010); names not needed.
+id: wb-s02-graff-fake-faces
+format: short
+channel: whatifbix
+language: en
+title: "They robbed a jeweller wearing FAKE FACES 💎"
+hook: "THEY WORE FAKE FACES"
+question: "Would YOU spot a fake face?"
+description: |
+  London, 2009: two "customers" walk into one of the most exclusive jewellers in the world. Their faces aren't really their faces. Minutes later, £40 million in jewellery is gone.
+hashtags: ["#heist", "#london", "#truecrime", "#diamonds", "#whatif"]
+tags: [graff diamonds robbery, biggest uk jewel heist, london heist 2009, famous heists, true crime, what if bix]
+character: bix2
+music: { style: tense, seed: 2009 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1050, y: 820, s: 0.85, facing: -1, seed: 51, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1250, y: 820, s: 0.85, facing: -1, seed: 52, color: "#1b1e33", actions: [{ at: 0, action: idle }] }
+      - { type: icon, icon: question, x: 1150, y: 330, s: 1.0, at: "@faces" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "These two men walked into a London jeweller wearing fake *faces*. [beat 0.2] And it worked."
+  - id: makeup
+    transition: whip
+    background: { type: lab, board: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1200, y: 820, s: 0.9, facing: -1, seed: 53, actions: [{ at: 0, action: sit }] }
+      - { type: item, item: phone, x: 1550, y: 450, s: 2.2, float: true, at: "@video" }
+    bix:
+      - { at: 0, action: present }
+      - { at: "@video", action: facepalm }
+    narration: "A professional make-up artist spent hours changing their faces. She had been told it was for a music *video*."
+  - id: shop
+    transition: whip
+    background: { type: museum, wall: "#2b3a7a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1000, y: 820, item: gem, emptyAt: "@43" }
+      - { type: vitrine, x: 1450, y: 820, item: crown, emptyAt: "@43+0.3" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "6 August 2009", icon: calendar }
+    texts:
+      - { at: "@pounds", text: "£40,000,000", style: big, x: 1200, y: 170 }
+    narration: "August 2009, New Bond Street. They threaten the staff and leave with {43|forty-three} pieces of jewellery, worth around forty million *pounds*."
+  - id: caught
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: policecar, x: 1250, y: 820, s: 0.85, facing: -1 }
+      - { type: gavel, x: 1250, y: 420, s: 0.9, at: "@prison-0.5", hitAt: "@prison", label: "UP TO 23 YEARS" }
+    bix:
+      - { at: 0, action: point }
+    narration: "The disguises fooled the cameras, but not the investigation. Detectives traced the gang piece by piece, from getaway cars to phones. Four men went to *prison*, one of them for twenty-three years."
+  - id: missing
+    transition: pop
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 0.9, float: true }
+      - { type: icon, icon: question, x: 1550, y: 300, s: 1.0, at: "@found" }
+    bix:
+      - { at: 0, action: think }
+      - { at: "@found", action: shrug }
+    narration: "And the jewels? Reports at the trial said they had never been *found*. Somewhere out there, millions in diamonds may still be hidden."
+sources:
+  - "The Scotsman — 23 years for gunman in biggest UK gem robbery (2010): https://www.scotsman.com/news/23-years-for-gunman-in-biggest-uk-gem-robbery-1709978"
+  - "Fox News / AP — Gunman, 3 other men sentenced for Graff Diamonds heist: https://www.foxnews.com/world/gunman-3-other-men-sentenced-for-carrying-out-huge-jewel-heist-at-londons-graff-diamonds"
+  - "The Irish Times — Men jailed for UK's biggest gem heist: https://www.irishtimes.com/news/men-jailed-for-uk-s-biggest-gem-heist-1.862185"
+  - "AFP via FashionNetwork — Four jailed in London for record jewellery heist (6 Aug 2010): https://in.fashionnetwork.com/news/Four-jailed-in-London-for-record-jewellery-heist,636592.html"
+  - "Wikipedia — 2009 Graff Diamonds robbery (make-up artist told it was for a music video): https://en.wikipedia.org/wiki/2009_Graff_Diamonds_robbery"

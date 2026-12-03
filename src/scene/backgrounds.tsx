@@ -366,7 +366,104 @@ export const IceBg: React.FC<BgProps> = ({ spec, t }) => {
   );
 };
 
+
+/** Museum gallery: coloured wall with moulding, wooden floor, bench, ceiling lights. mood: night dims it (alarm red glow with alarmAt). */
+export const Museum: React.FC<BgProps> = ({ spec, t }) => {
+  const night = str(spec.mood, 'day') === 'night';
+  const wall = str(spec.wall, night ? '#3d3358' : '#c95b4a');
+  const alarm = typeof spec.alarmAt === 'number' && t >= spec.alarmAt && Math.sin(t * 10) > 0;
+  return (
+    <g>
+      <rect width={W} height={H} fill={wall} />
+      <rect x={0} y={0} width={W} height={70} fill={night ? '#2a2342' : '#f1e6d2'} />
+      <line x1={0} y1={70} x2={W} y2={70} stroke={C.ink} strokeWidth={5} />
+      <rect x={0} y={GROUND_Y - 60} width={W} height={60} fill={night ? '#2a2342' : '#f1e6d2'} />
+      <line x1={0} y1={GROUND_Y - 60} x2={W} y2={GROUND_Y - 60} stroke={C.ink} strokeWidth={4} />
+      {[300, 960, 1620].map((x) => (
+        <g key={x}>
+          <path d={`M ${x - 40} 70 L ${x + 40} 70 L ${x + 160} 300 L ${x - 160} 300 Z`} fill="#fff6c0" opacity={night ? 0.06 : 0.16} />
+          <rect x={x - 40} y={60} width={80} height={20} rx={6} fill="#8b93ad" stroke={C.ink} strokeWidth={4} />
+        </g>
+      ))}
+      <rect x={0} y={GROUND_Y} width={W} height={H - GROUND_Y} fill={night ? '#5a4030' : '#b8794a'} />
+      {Array.from({ length: 12 }, (_, i) => (
+        <line key={i} x1={i * 170} y1={GROUND_Y} x2={i * 170 - 60} y2={H} stroke={night ? '#4a3426' : '#9c6238'} strokeWidth={4} />
+      ))}
+      <line x1={0} y1={GROUND_Y} x2={W} y2={GROUND_Y} stroke={C.ink} strokeWidth={6} />
+      {spec.bench !== false && (
+        <g transform={`translate(${num(spec.benchX, 1500)} ${GROUND_Y})`}>
+          <rect x={-130} y={-70} width={260} height={26} rx={6} fill="#7a5a3a" stroke={C.ink} strokeWidth={5} />
+          <rect x={-110} y={-46} width={16} height={46} fill="#5a4030" />
+          <rect x={94} y={-46} width={16} height={46} fill="#5a4030" />
+        </g>
+      )}
+      {night && <rect width={W} height={H} fill="#0b1030" opacity={0.35} />}
+      {alarm && <rect width={W} height={H} fill={C.red} opacity={0.16} />}
+    </g>
+  );
+};
+
+/** Bank hall: marble wall, columns, counter with windows, a clock. */
+export const Bank: React.FC<BgProps> = ({ spec, t }) => {
+  const night = str(spec.mood, 'day') === 'night';
+  const alarm = typeof spec.alarmAt === 'number' && t >= spec.alarmAt && Math.sin(t * 10) > 0;
+  return (
+    <g>
+      <rect width={W} height={H} fill={night ? '#3a3f5a' : '#efe6d6'} />
+      {Array.from({ length: 8 }, (_, i) => (
+        <path key={i} d={`M ${i * 260 - 40} 0 Q ${i * 260 + 60} 300 ${i * 260 - 20} ${GROUND_Y}`} stroke={night ? '#4a4f6e' : '#e0d4bf'} strokeWidth={5} fill="none" />
+      ))}
+      {[160, 640, 1280, 1760].map((x) => (
+        <g key={x}>
+          <rect x={x - 55} y={90} width={110} height={GROUND_Y - 90} fill={night ? '#5d6585' : '#fbf7ee'} stroke={C.ink} strokeWidth={6} />
+          {[-30, 0, 30].map((d) => <line key={d} x1={x + d} y1={110} x2={x + d} y2={GROUND_Y - 30} stroke={night ? '#4a4f6e' : '#e0d4bf'} strokeWidth={4} />)}
+          <rect x={x - 75} y={70} width={150} height={30} fill={night ? '#6c7391' : '#e9dfcc'} stroke={C.ink} strokeWidth={5} />
+          <rect x={x - 75} y={GROUND_Y - 30} width={150} height={30} fill={night ? '#6c7391' : '#e9dfcc'} stroke={C.ink} strokeWidth={5} />
+        </g>
+      ))}
+      {spec.counter !== false && (
+        <g>
+          <rect x={760} y={GROUND_Y - 220} width={400} height={220} fill="#8a5a2a" stroke={C.ink} strokeWidth={6} />
+          {[0, 1].map((i) => <rect key={i} x={790 + i * 190} y={GROUND_Y - 420} width={150} height={200} fill="#cfeaff" opacity={0.6} stroke={C.ink} strokeWidth={5} />)}
+        </g>
+      )}
+      <rect x={0} y={GROUND_Y} width={W} height={H - GROUND_Y} fill={night ? '#2a2f4a' : '#cbbfa8'} />
+      {Array.from({ length: 10 }, (_, i) => <rect key={i} x={i * 200} y={GROUND_Y} width={100} height={H - GROUND_Y} fill={night ? '#343a58' : '#b8ab92'} />)}
+      <line x1={0} y1={GROUND_Y} x2={W} y2={GROUND_Y} stroke={C.ink} strokeWidth={6} />
+      {night && <rect width={W} height={H} fill="#0b1030" opacity={0.3} />}
+      {alarm && <rect width={W} height={H} fill={C.red} opacity={0.16} />}
+    </g>
+  );
+};
+
+/** Vault room: riveted steel walls and floor plates, a single hanging lamp. */
+export const VaultRoom: React.FC<BgProps> = ({ spec, t }) => {
+  const alarm = typeof spec.alarmAt === 'number' && t >= spec.alarmAt && Math.sin(t * 10) > 0;
+  const swing = Math.sin(t * 1.2) * 4;
+  return (
+    <g>
+      <rect width={W} height={H} fill="#4a5070" />
+      {Array.from({ length: 7 }, (_, i) => <line key={`v${i}`} x1={i * 320} y1={0} x2={i * 320} y2={GROUND_Y} stroke="#3a3f5a" strokeWidth={6} />)}
+      {Array.from({ length: 4 }, (_, i) => <line key={`h${i}`} x1={0} y1={i * 240} x2={W} y2={i * 240} stroke="#3a3f5a" strokeWidth={6} />)}
+      {Array.from({ length: 7 }, (_, i) => Array.from({ length: 4 }, (_, j) => (
+        <circle key={`${i}-${j}`} cx={i * 320 + 20} cy={j * 240 + 20} r={6} fill="#6c7391" />
+      )))}
+      <g transform={`rotate(${swing} 960 0)`}>
+        <line x1={960} y1={0} x2={960} y2={120} stroke={C.ink} strokeWidth={5} />
+        <path d="M 900 160 L 1020 160 L 990 120 L 930 120 Z" fill="#2a2f4a" stroke={C.ink} strokeWidth={5} />
+        <path d="M 900 160 L 1020 160 L 1260 820 L 660 820 Z" fill="#fff6c0" opacity={0.1} />
+      </g>
+      <rect x={0} y={GROUND_Y} width={W} height={H - GROUND_Y} fill="#3a3f5a" />
+      <line x1={0} y1={GROUND_Y} x2={W} y2={GROUND_Y} stroke={C.ink} strokeWidth={6} />
+      {alarm && <rect width={W} height={H} fill={C.red} opacity={0.16} />}
+    </g>
+  );
+};
+
 export const BACKGROUNDS: Record<string, React.FC<BgProps>> = {
+  museum: Museum,
+  bank: Bank,
+  vaultroom: VaultRoom,
   ice: IceBg,
   space: Space,
   sky: Sky,

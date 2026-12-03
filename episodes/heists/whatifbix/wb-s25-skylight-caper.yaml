@@ -1,0 +1,73 @@
+# Montreal Museum of Fine Arts robbery ("Skylight Caper"), 4 September 1972. Unsolved; no charges ever laid.
+id: wb-s25-skylight-caper
+format: short
+channel: whatifbix
+language: en
+title: "Canada's biggest theft is STILL unsolved 🇨🇦"
+hook: "THEY CAME THROUGH THE ROOF"
+question: "Why do you think nobody ever talked?"
+description: |
+  Montreal, 1972: three armed men slip into the Museum of Fine Arts through a skylight and walk out with 18 paintings, including a Rembrandt. It's Canada's biggest theft, and it has never been solved.
+hashtags: ["#heist", "#montreal", "#unsolved", "#arttheft", "#whatif"]
+tags: [skylight caper, montreal museum of fine arts 1972, stolen rembrandt, canada biggest theft, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1972 }
+scenes:
+  - id: open
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 640, h: 440, color: "#e9dfcc" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "The biggest theft in Canadian history came through the *roof*."
+  - id: night
+    transition: whip
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 640, h: 440, color: "#e9dfcc" }
+      - { type: icon, icon: warning, x: 1250, y: 330, s: 0.9, at: "@skylight" }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Montreal, 4 Sept 1972", icon: calendar }
+    narration: "Montreal, just after midnight. Three masked men get onto the museum roof, where a *skylight* is under repair."
+  - id: guards
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1050, y: 470, s: 0.6, art: landscape, stolenAt: "@paintings" }
+      - { type: painting, x: 1450, y: 470, s: 0.6, art: portrait, stolenAt: "@paintings+0.4" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Inside, they tie up the three guards on duty, and take eighteen *paintings*, plus jewelry and figurines. Then they simply leave, on foot."
+  - id: rembrandt
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: landscape, stolen: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Among them, a rare *Rembrandt* landscape. Today, that painting alone has been estimated at around twenty million dollars."
+  - id: cold
+    transition: pop
+    background: { type: night-city }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Only one painting ever came back. Fifty years later, no one has been *charged*, and the rest have never been seen again."
+sources:
+  - "The Canadian Encyclopedia — Skylight Caper (18 paintings, 39 figurines and jewels; most valuable theft in Canadian history, unsolved): https://www.thecanadianencyclopedia.ca/en/article/skylight-caper-1972-montreal-art-heist"
+  - "CBC (2022) — 50 years after major Montreal art theft, trail has gone cold: https://www.cbc.ca/news/canada/montreal/trail-cold-50-years-montreal-art-theft-1.6573423"
+  - "Canadian Art (2019) — The Skylight Caper: no charges have ever been laid: https://canadianart.ca/features/the-skylight-caper/"
+  - "Rehs Galleries — Still Missing: the Skylight Caper (one painting recovered): https://rehs.com/eng/2024/02/still-missing-the-skylight-caper/"

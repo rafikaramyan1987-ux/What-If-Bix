@@ -1,0 +1,72 @@
+# Schiphol diamond heist, Amsterdam, 25 February 2005. Four men jailed in 2019 (up to seven years). No names.
+id: wb-s29-schiphol-diamonds
+format: short
+channel: whatifbix
+language: en
+title: "They stole €75 million in diamonds… on an airport runway ✈️"
+hook: "€75 MILLION ON THE RUNWAY"
+question: "How would you have caught them?"
+description: |
+  Amsterdam, 2005: robbers dressed as airline staff drive onto the tarmac at Schiphol Airport and seize a shipment of diamonds worth about €75 million. It took 14 years to convict anyone.
+hashtags: ["#heist", "#diamonds", "#amsterdam", "#truecrime", "#whatif"]
+tags: [schiphol diamond heist 2005, airport heist, klm diamonds, amsterdam, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2005 }
+scenes:
+  - id: open
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gem, x: 1250, y: 480, s: 1.0, float: true }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Seventy-five million euros in *diamonds*, stolen right on an airport runway."
+  - id: tarmac
+    transition: whip
+    background: { type: plain, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: plane, from: [1300, 600], to: [1301, 600], at: 0, dur: 1, s: 1.3 }
+      - { type: armoredtruck, x: 1250, y: 860, s: 0.8, facing: -1, label: "CARGO" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Amsterdam, 25 Feb 2005", icon: calendar }
+    narration: "Schiphol Airport, ten in the morning. A van carries diamonds to a plane bound for *Antwerp*."
+  - id: robbers
+    transition: whip
+    background: { type: plain, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vehicle, kind: car, from: [2200, 880], to: [1400, 880], at: 0.2, dur: 1.2, color: "#2f8cff" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Armed men in airline *uniforms* drive up in a stolen company car, force the staff to the ground, and take the van."
+  - id: inside
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.2 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Investigators later learned they had help from *inside*. Two airline workers suddenly deposited large sums in their bank accounts."
+  - id: court
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "In 2019, fourteen years later, four men were jailed for up to seven years. But around forty-three million euros in diamonds are still *missing*."
+sources:
+  - "Openbaar Ministerie (Dutch Public Prosecution) — Strafzaak diamantroof Schiphol (nearly €75 million): https://www.om.nl/onderwerpen/strafzaak-diamantroof-schiphol"
+  - "Irish Times (2005) — Raiders pull off €75m diamond heist in Amsterdam: https://www.irishtimes.com/news/raiders-pull-off-75m-diamond-heist-in-amsterdam-1.1297229"
+  - "DutchNews.nl (2019) — Four jailed for up to seven years for 2005 Schiphol diamond heist: https://www.dutchnews.nl/2019/01/four-jailed-for-up-to-seven-years-for-2005-schiphol-diamond-heist/"
+  - "NH Nieuws — Two KLM workers deposited large sums; €43 million still missing: https://www.nhnieuws.nl/nieuws/294254/in-hoger-beroep-tot-85-jaar-cel-geeist-voor-grootste-diamantroof-uit-geschiedenis"

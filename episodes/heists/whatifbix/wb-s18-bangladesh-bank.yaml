@@ -1,0 +1,72 @@
+# Bangladesh Bank cyber heist, February 2016. Attribution stated as the US government's position, with North Korea's denial.
+id: wb-s18-bangladesh-bank
+format: short
+channel: whatifbix
+language: en
+title: "A TYPO saved almost $1 billion 🤯"
+hook: "ONE TYPO STOPPED $1 BILLION"
+question: "Would you have spotted the typo?"
+description: |
+  2016: hackers try to move nearly a billion dollars out of Bangladesh's central bank. $81 million disappears… but a single spelling mistake stops the rest.
+hashtags: ["#heist", "#hackers", "#cybersecurity", "#truecrime", "#whatif"]
+tags: [bangladesh bank heist, cyber heist 2016, typo billion dollars, new york fed, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2016 }
+scenes:
+  - id: open
+    background: { type: lab, board: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 420, r: 150, text: "$1B", sub: "TARGET", color: "#ffd447" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Hackers tried to steal almost one *billion* dollars. One spelling mistake stopped them."
+  - id: weekend
+    transition: whip
+    background: { type: bank, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: server, x: 1250, y: 780, s: 0.8, failAt: 1.5 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.1, label: "Dhaka, February 2016", icon: calendar }
+    narration: "February 2016. While Bangladesh's central bank is closed for the *weekend*, fake payment orders are sent in its name."
+  - id: orders
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 800, kind: stack, count: 5, fly: true }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "They ask the New York Fed to pay out nearly a billion dollars. Five *orders* go through, worth about one hundred and one million."
+  - id: typo
+    transition: pop
+    background: { type: lab, board: false }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: board, x: 1250, y: 420, w: 640, h: 240, size: 52, step: 0.5, at: 0.4, title: "TYPO", lines: ["fandation", "→ foundation"] }
+    bix:
+      - { at: 0, action: point }
+    narration: "But one order says *fandation* instead of foundation. A bank spots it, questions grow, and most of the remaining orders are blocked."
+  - id: lost
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Still, eighty-one million dollars *vanished* in the Philippines. The U.S. later blamed hackers working for North Korea, which denies it."
+sources:
+  - "Reuters via Fortune (March 2016) — How a typo helped stop a $1 billion bank heist: https://fortune.com/2016/03/10/typo-bangladesh-bank-heist/"
+  - "CNBC — Four requests totalling about $81 million went through; a fifth was held up by a misspelling: https://www.cnbc.com/2016/03/10/how-a-hackers-typo-helped-stop-a-billion-dollar-bank-heist.html"
+  - "The Daily Star (Reuters) — How the NY Fed fumbled over the Bangladesh Bank heist: https://www.thedailystar.net/backpage/how-ny-fed-fumbled-over-bb-fund-heist-1258042"
+  - "The Daily Star / BBC — The FBI traced the heist to hackers linked to North Korea (an accusation, not a conviction): https://www.thedailystar.net/node/2115317"
+  - "Wikipedia — Bangladesh Bank robbery: https://en.wikipedia.org/wiki/Bangladesh_Bank_robbery"

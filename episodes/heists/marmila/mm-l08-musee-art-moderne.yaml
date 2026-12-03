@@ -1,0 +1,265 @@
+# MarMila — Casses célèbres, vidéo longue 8 : le vol du Musée d'Art moderne de Paris, nuit du 19 au 20 mai 2010.
+# Seuls les condamnés sont évoqués (sans insister sur les noms). Entrée racontée au niveau des titres de presse, sans détail de méthode.
+id: mm-l08-musee-art-moderne
+format: long
+channel: marmila
+language: fr
+title: "100 millions d'euros de chefs-d'œuvre volés en une nuit à Paris… et jamais retrouvés"
+description: |
+  Paris, mai 2010. Un cambrioleur surnommé « l'homme-araignée » entre de nuit au Musée d'Art moderne, face à la tour Eiffel. Il était venu pour un seul tableau. Il repart avec cinq chefs-d'œuvre : Picasso, Matisse, Modigliani, Braque et Léger. Environ 100 millions d'euros.
+  Bix raconte ce casse incroyable : l'alarme en panne, le voleur qui change de plan en pleine nuit, l'enquête, le procès… et l'aveu glaçant d'un receleur qui affirme avoir jeté les toiles à la poubelle. Et si c'était faux ?
+hashtags: ["#casse", "#paris", "#picasso", "#art", "#etsi"]
+tags: [vol musée d'art moderne paris 2010, homme-araignée, picasso pigeon aux petits pois, matisse pastorale, modigliani, casses célèbres, marmila]
+pinnedQuestion: "Tu crois que les cinq tableaux existent encore ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2010 }
+introAfter: cold-open
+outro:
+  narration: "Une alarme en panne, un voleur agile et cinq chefs-d'œuvre envolés. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: museum }
+
+scenes:
+  - id: cold-open
+    chapter: "Cinq cadres vides"
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1050, y: 450, s: 0.55, art: abstract, stolen: true }
+      - { type: painting, x: 1350, y: 450, s: 0.55, art: flowers, stolen: true }
+      - { type: painting, x: 1650, y: 450, s: 0.55, art: portrait, stolen: true }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@vides", action: shock }
+    chips:
+      - { at: 0.3, label: "Paris, 20 mai 2010", icon: calendar }
+    narration: "Paris, un jeudi matin de mai 2010. En faisant leur ronde au Musée d'Art moderne, les gardiens découvrent des cadres *vides*. Pendant la nuit, cinq chefs-d'œuvre ont disparu."
+
+  - id: valeur
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "100 M€", sub: "ENVIRON", color: "#ffd447", at: "@millions" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Picasso, Matisse, Modigliani, Braque et Léger. Valeur estimée : autour de cent *millions* d'euros. C'est l'un des plus grands vols d'œuvres d'art de l'histoire récente en France. Et ces tableaux n'ont jamais été retrouvés."
+
+  # ------------------------------------------------------------------ le musée
+  - id: musee
+    chapter: "Le musée face à la tour Eiffel"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 460, color: "#e9dfcc" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le Musée d'Art moderne de Paris se trouve au bord de la Seine, presque en face de la tour *Eiffel*. Il appartient à la Ville de Paris et possède une collection fabuleuse du vingtième siècle."
+
+  - id: tableaux
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 300, w: 760, h: 300, size: 36, step: 0.5, at: 0.4, title: "LES 5 TABLEAUX", lines: ["Picasso · Le Pigeon aux petits pois", "Matisse · La Pastorale", "Modigliani · La Femme à l'éventail", "Braque · L'Olivier près de l'Estaque", "Léger · Nature morte au chandelier"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Les cinq toiles volées sont des *trésors* de la peinture moderne : « Le Pigeon aux petits pois » de Picasso, estimé à lui seul à environ vingt-cinq millions d'euros, « La Pastorale » de Matisse, « La Femme à l'éventail » de Modigliani, « L'Olivier près de l'Estaque » de Braque, et une nature morte de Fernand Léger."
+
+  - id: pigeon
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1300, y: 460, s: 0.75, art: abstract }
+    bix:
+      - { at: 0, action: think }
+    narration: "Le « Pigeon aux petits pois », par exemple, est une toile cubiste peinte par Picasso au début des années 1910, quand il réinventait complètement la *peinture* avec Georges Braque. Ces œuvres ne sont pas seulement chères : elles racontent un moment clé de l'histoire de l'art, qui s'est joué en grande partie à Paris."
+
+  # ------------------------------------------------------------------ le voleur
+  - id: araignee
+    chapter: "L'homme-araignée"
+    transition: whip
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 700, h: 600, color: "#c9d2e3" }
+      - { type: pal, x: 1450, y: 520, s: 0.6, facing: -1, seed: 1101, color: "#1a1a1a", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "Le voleur est un cambrioleur expérimenté, connu dans le milieu pour sa capacité à escalader les façades des immeubles chics de Paris. La presse le surnommera « l'homme-*araignée* ». Il sera plus tard condamné pour ce vol."
+
+  - id: plan
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1300, y: 460, s: 0.7, art: abstract }
+    bix:
+      - { at: 0, action: think }
+    narration: "Selon ce qu'il a raconté aux enquêteurs, il n'était venu que pour un seul tableau : la nature morte de *Léger*, qu'on lui aurait commandée. Le plan, c'était d'entrer, de prendre une toile, et de disparaître."
+
+  # ------------------------------------------------------------------ la nuit
+  - id: nuit
+    chapter: "La nuit du 19 au 20 mai"
+    transition: iris
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 460, color: "#e9dfcc" }
+      - { type: clock, x: 1700, y: 330, r: 90, time: "3:00", speed: 3 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "En pleine nuit, il passe par une *fenêtre* du musée. Et là, il découvre quelque chose d'incroyable : selon ce qui a été rapporté au procès, le système d'alarme du musée ne fonctionnait pas vraiment. Un grand musée parisien, rempli de chefs-d'œuvre, presque sans protection électronique cette nuit-là."
+
+  - id: leger
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1300, y: 460, s: 0.7, art: abstract, stolenAt: "@Léger" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Il décroche le *Léger*. Rien ne sonne. Personne n'arrive. Le musée est silencieux. Il attend… et toujours rien."
+
+  - id: frenesie
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1050, y: 450, s: 0.55, art: abstract, stolenAt: "@salles" }
+      - { type: painting, x: 1350, y: 450, s: 0.55, art: flowers, stolenAt: "@salles+0.6" }
+      - { type: painting, x: 1650, y: 450, s: 0.55, art: portrait, stolenAt: "@salles+1.2" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Alors il change de plan. Il se promène dans les *salles* et décroche d'autres tableaux : le Picasso, le Matisse, le Modigliani, le Braque. Selon ses propres mots rapportés au procès, il a été surpris par la facilité."
+
+  - id: depart
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.0, at: "@nuit" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Puis il repart avec cinq chefs-d'œuvre, dans la *nuit* parisienne. Personne ne remarque rien pendant des heures. Ce n'est qu'au petit matin que le vol est découvert."
+
+  # ------------------------------------------------------------------ le choc
+  - id: choc
+    chapter: "Le choc"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "LE JOURNAL", headline: "CASSE DU SIÈCLE\nAU MUSÉE", date: "21 MAI 2010" }
+      - { type: policecar, x: 1700, y: 860, s: 0.7, facing: -1 }
+    bix:
+      - { at: 0, action: present }
+    narration: "La nouvelle fait le tour du *monde*. Comment un grand musée parisien a-t-il pu se faire voler cinq chefs-d'œuvre sans qu'aucune alarme ne sonne ? La sécurité des musées devient un sujet national."
+
+  - id: invendables
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1150, y: 820, kind: stack, count: 3 }
+      - { type: icon, icon: cross, x: 1550, y: 420, s: 1.0, at: "@vendre" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Mais voler des tableaux aussi célèbres, c'est une chose. Les *vendre*, c'en est une autre. Leurs photos sont envoyées à toutes les polices du monde. Aucune galerie honnête, aucune maison de ventes ne peut les toucher. Pour les voleurs, cinq chefs-d'œuvre deviennent vite cinq énormes problèmes, impossibles à cacher longtemps et presque impossibles à revendre."
+
+  - id: enquete
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: phone, x: 1300, y: 460, s: 1.0 }
+    bix:
+      - { at: 0, action: think }
+    narration: "La brigade spécialisée de la police mène l'enquête pendant des mois : images, téléphones, informateurs, milieu des *receleurs*. En 2011, le voleur est arrêté, ainsi que deux hommes soupçonnés d'avoir caché les tableaux."
+
+  # ------------------------------------------------------------------ la poubelle
+  - id: poubelle
+    chapter: "« Je les ai jetés »"
+    transition: pop
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: warning, x: 1300, y: 420, s: 1.1, at: "@poubelle" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Et puis vient le moment le plus terrible de l'histoire. L'un des hommes chargés de garder les toiles, un horloger qui disait être tombé amoureux du Modigliani, affirme qu'en paniquant, il a tout jeté à la *poubelle*."
+
+  - id: doute
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.1, at: "@certitude" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Cinq chefs-d'œuvre à la poubelle ? Personne ne veut y croire. Et le tribunal, lui non plus, n'en a aucune *certitude*. Pour les juges, rien ne prouve que les tableaux ont vraiment été détruits."
+
+  - id: proces
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "COUPABLES" }
+    bix:
+      - { at: 0, action: present }
+    narration: "En février 2017, le tribunal de Paris condamne le voleur à huit ans de prison. Les deux receleurs prennent sept et six ans. Et les trois hommes sont condamnés ensemble à payer cent quatre millions d'euros à la Ville de *Paris*. Une somme qu'ils ne pourront évidemment jamais rembourser."
+
+  - id: disparus
+    chapter: "Où sont les tableaux ?"
+    transition: whip
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1300, y: 460, s: 0.7, art: portrait, stolen: true }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Aujourd'hui encore, les cinq toiles sont *introuvables*. Détruites ? Vendues en secret ? Cachées quelque part, en attendant que l'affaire soit oubliée ? Personne ne le sait. Elles figurent toujours parmi les œuvres volées les plus recherchées."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-alarme
+    chapter: "Et si l'alarme avait marché ?"
+    transition: pop
+    background: { type: museum, mood: night, alarmAt: 1.0 }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1300, y: 460, s: 0.7, art: abstract }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si l'alarme avait fonctionné cette nuit-là ? Dans notre version imaginaire, la sirène hurle dès la première toile, le voleur s'enfuit avec un seul tableau, ou même les mains vides. Quatre chefs-d'œuvre seraient encore aux murs aujourd'hui. Tout ça à cause d'une *alarme* défaillante."
+
+  - id: whatif-poubelle
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: painting, x: 1300, y: 460, s: 0.6, art: flowers }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si l'histoire de la poubelle était un *mensonge* ? Dans ce scénario imaginaire, les cinq toiles dorment dans une cave, roulées dans un coin, et réapparaîtront un jour, comme tant d'autres tableaux volés retrouvés des années plus tard. On peut l'espérer."
+
+  - id: lecon
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["une alarme en panne", "coûte une fortune"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le casse du Musée d'Art moderne montre une chose simple : même les plus grands trésors du monde sont protégés par des détails très ordinaires, une fenêtre, une alarme, une réparation. Quand un seul de ces détails lâche, c'est un morceau du patrimoine de tous qui peut disparaître pour *toujours*."
+
+thumbnail:
+  title: ["5 CHEFS-D'ŒUVRE", "ENVOLÉS"]
+  accent: 1
+  subtitle: "PARIS · 100 MILLIONS €"
+  background: { type: museum, mood: night }
+  props:
+    - { type: painting, x: 1200, y: 520, s: 0.9, art: abstract, stolen: true }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "La Libre / AFP (2017) — Casse spectaculaire dans un musée à Paris : le voleur condamné à huit ans (receleurs 7 et 6 ans ; 104 M€ à la Ville de Paris ; tableaux introuvables) : https://www.lalibre.be/international/2017/02/20/casse-spectaculaire-dans-un-musee-a-paris-le-voleur-condamne-a-huit-ans-2FCR2QKF6BCCLDJ3HB5XU2RPCM/"
+  - "Reuters via Yahoo — France's 'Spiderman' jailed (venu pour Léger et Modigliani ; pas de vraie alarme) : https://www.yahoo.com/news/frances-spiderman-jailed-8-years-100-million-euro-174915689.html"
+  - "Le360 / AFP — Les cinq toiles ; l'horloger « tombé amoureux » du Modigliani ; aucune certitude de destruction : https://fr.le360.ma/monde/casse-spectaculaire-dans-un-musee-a-paris-le-voleur-condamne-a-huit-ans-108577/"
+  - "The Art Newspaper (2017) — Spider-Man and accomplices sentenced (vol du 20 mai 2010 ; 109 M€) : https://www.theartnewspaper.com/2017/02/21/spider-man-and-accomplices-sentenced-in-paris-museum-theft"
+  - "Gulf Times / AFP — Le Picasso estimé à lui seul à 25 M€ : https://gulf-times.com/story/533743/spiderman-thief-gets-eight-years-in-jail-for-100mn-paris-art-heist"
+  - "Vice — L'homme-araignée : arrêté en 2011 : https://www.vice.com/fr/article/lhomme-araignee-le-jour-ou-tomic-vjeran-a-pille-le-musee-dart-moderne-de-paris/"

@@ -1,0 +1,266 @@
+# What If Bix — Heists season, long video 8: Knightsbridge Safe Deposit Centre robbery, London, 12 July 1987.
+# Only the convicted ringleader is named. No inside person is named. Method only at headline level.
+id: wb-l08-knightsbridge
+format: long
+channel: whatifbix
+language: en
+title: "The £60 Million Heist That Was Undone by One Drop of Blood"
+description: |
+  July 1987, Knightsbridge, one of London's richest neighbourhoods. Two smartly dressed men ask to rent a safe deposit box. Minutes later, the vault is theirs. The haul is estimated at up to £60 million, one of the biggest robberies in British history.
+  Bix follows the "temporarily closed" sign, the boxes full of secrets, the tiny cut that left a bloody fingerprint, and the Ferrari that brought the ringleader back to London. And what if he had never cut his finger?
+hashtags: ["#heist", "#london", "#truecrime", "#knightsbridge", "#whatif"]
+tags: [knightsbridge safe deposit robbery, 1987 london heist, valerio viccei, 60 million robbery, flying squad, famous heists, true crime, what if bix]
+pinnedQuestion: "What was his biggest mistake: the fingerprint, the Ferrari, or the bragging?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1987 }
+introAfter: cold-open
+outro:
+  narration: "A polite visit, a closed sign, and one drop of blood. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: vaultroom }
+
+scenes:
+  - id: cold-open
+    chapter: "Temporarily closed"
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 330, w: 640, h: 220, size: 48, step: 0.6, at: "@sign", title: "SORRY", lines: ["temporarily closed"] }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@sign", action: shock }
+    chips:
+      - { at: 0.3, label: "London, 12 July 1987", icon: calendar }
+    narration: "London, a quiet Sunday in July 1987. On the door of a luxury safe deposit centre in Knightsbridge, someone hangs a little *sign*: temporarily closed. Behind that door, one of the biggest robberies in British history is happening right now."
+
+  - id: hook
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "£60M", sub: "ESTIMATED", color: "#ffd447", at: "@million" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "The haul is often estimated at around sixty *million* pounds. And the whole plan would be undone by something tiny: one single drop of blood."
+
+  # ------------------------------------------------------------------ the place
+  - id: knightsbridge
+    chapter: "The vault of the rich"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 460, color: "#e9dfcc" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Knightsbridge is one of the richest areas in London, near Harrods and Hyde Park. The Knightsbridge Safe Deposit Centre rented private boxes to wealthy *clients*, people who wanted to keep jewels, cash and secrets far away from banks and questions."
+
+  - id: boxes
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1250, y: 440, cols: 8, rows: 4 }
+    bix:
+      - { at: 0, action: think }
+    narration: "And here's the thing about private boxes: nobody, not even the company, knows exactly what's inside. That makes them a dream *target*. Some owners would never even tell the police what they lost."
+
+  - id: era
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "THE DAILY", headline: "ANOTHER\nBIG RAID", date: "1980s" }
+    bix:
+      - { at: 0, action: present }
+    narration: "To understand the moment, remember that the 1980s were an age of giant robberies in Britain. Just four years earlier, robbers at Heathrow had walked away with tons of gold in the Brink's-Mat raid. Criminals were thinking bigger than ever, and private vaults full of untraceable valuables looked like the next big *prize*."
+
+  # ------------------------------------------------------------------ the man
+  - id: ringleader
+    chapter: "The playboy robber"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.9, facing: -1, seed: 801, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: present }
+    narration: "The man behind it was Valerio Viccei, an Italian who had arrived in London in 1986. Back home, he was wanted for around fifty armed *robberies*. In London, he lived like a playboy: fast cars, nice clothes, expensive restaurants."
+
+  - id: lifestyle
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: car, from: [2200, 880], to: [1300, 880], at: 0.2, dur: 1.4, color: "#e63946" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "That lifestyle needed money, a lot of money. And according to the police, he wasn't working alone: the gang had help from *inside* the centre itself."
+
+  # ------------------------------------------------------------------ the robbery
+  - id: visit
+    chapter: "A polite visit"
+    transition: iris
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1150, y: 820, s: 0.85, facing: -1, seed: 802, color: "#2b2f45", actions: [{ at: 0, action: idle }] }
+      - { type: pal, x: 1500, y: 820, s: 0.85, facing: -1, seed: 803, color: "#4a4a4a", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: think }
+    narration: "That Sunday, two well-dressed men walk in and politely ask to rent a safe deposit *box*. Completely normal. That's exactly what a place like this is for. The staff show them down to the vault, chatting politely on the way."
+
+  - id: guns
+    background: { type: vaultroom, alarmAt: 99 }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 700, count: 6, rows: 1, s: 0.45, seed: 804 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Once inside, they pull out handguns. The manager and the security *guards* are overpowered and tied up. For them, it's terrifying, and they have no idea how long it will last."
+
+  - id: closed
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 330, w: 640, h: 220, size: 48, step: 0.6, at: 0.3, title: "SORRY", lines: ["temporarily closed"] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Then comes the cheeky part. They put up the temporarily closed sign, and let more members of the gang inside. Customers who show up simply think the office is *shut*."
+
+  - id: smash
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: safeboxes, x: 1250, y: 440, cols: 8, rows: 4, openAt: "@box", openCount: 26 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "In the vault, they break open *box* after box, filling bags with cash, gold, jewels and gemstones. When they finally leave, the vault looks like a hurricane went through it."
+
+  - id: discovered
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: clock, x: 1650, y: 330, r: 90, time: "6:00", speed: 3 }
+      - { type: icon, icon: warning, x: 1250, y: 420, s: 1.0, at: "@shift" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "About an hour after the robbers leave, a new *shift* of staff arrives, finds their colleagues tied up, and calls the police. The gang is long gone, and London wakes up to one of the most shocking robberies it has ever seen."
+
+  - id: victims
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 800, count: 10, rows: 2, s: 0.42, seed: 805 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Now imagine being one of the box holders, hearing the news on the radio and wondering whether your property is gone. For some customers, it might be family jewellery, letters or savings that could never be *replaced*. Behind the giant numbers in the headlines, there are always real people who lost things that mattered to them."
+
+  # ------------------------------------------------------------------ the fingerprint
+  - id: blood
+    chapter: "One drop of blood"
+    transition: pop
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: check, x: 1300, y: 420, s: 1.1, at: "@fingerprint" }
+    bix:
+      - { at: 0, action: point }
+    narration: "But forensic investigators find something on the scene: a bloody *fingerprint*. Somewhere during the robbery, one of the gang had cut his finger. And that print belongs to Valerio Viccei."
+
+  - id: watch
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: cctv, x: 1650, y: 360, s: 0.8 }
+      - { type: policecar, x: 1100, y: 860, s: 0.8 }
+    bix:
+      - { at: 0, action: think }
+    narration: "The famous Flying Squad, Scotland Yard's robbery unit, takes over. In August, coordinated raids sweep up several members of the gang, who are later *convicted*. But the ringleader isn't there. His fingerprint is famous, but his face has vanished from London."
+
+  - id: ferrari
+    chapter: "The Ferrari"
+    transition: whip
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: car, from: [2200, 880], to: [1300, 880], at: 0.2, dur: 1.4, color: "#e63946" }
+      - { type: routemap, x: 1350, y: 420, s: 0.6, points: [[-150, 100], [150, -100]], labels: ["S. AMERICA", "LONDON"], drawAt: 1.5, dur: 1.5 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Viccei has fled to South America. And then he makes the most famous mistake of the story: he comes back to London to collect his beloved *Ferrari* and ship it abroad. The police are waiting."
+
+  - id: sentence
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "22 YEARS" }
+    bix:
+      - { at: 0, action: present }
+    narration: "He's sentenced to twenty-two *years* in prison. Strangely, while serving his sentence, he became friends with the detective who had arrested him."
+
+  - id: ending
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: warning, x: 1300, y: 420, s: 1.0, at: "@Italy" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "In 1992, he was sent back to *Italy* to finish his sentence, in an open prison. He ran a small business from prison and wrote books about his life. But it didn't end well: in the year 2000, during a day release, he died in a shootout with Italian police."
+
+  - id: loot
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.1, at: "@exactly" }
+    bix:
+      - { at: 0, action: think }
+    narration: "And the money? Because the boxes were private, nobody knows *exactly* what was taken, or how much was ever found. Estimates range from forty to sixty million pounds. Some box owners may have been very happy to stay silent."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-cut
+    chapter: "What if he hadn't cut his finger?"
+    transition: pop
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.0, at: "@finger" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Let's imagine. What if he had never cut his *finger*? In our imaginary version, there's no fingerprint, the police have only blurry descriptions, and the gang slips away. But remember: other members were caught too. In real life, a gang is only as quiet as its most talkative member."
+
+  - id: whatif-car
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: car, from: [1300, 880], to: [1301, 880], at: 0, dur: 1, color: "#e63946", s: 1.2 }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if he had simply forgotten about the *Ferrari*? Maybe he stays free for years, hiding far away. But the man who needed fast cars and a fancy life was never going to disappear quietly. His style was his weakness."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["tiny details", "catch big thieves"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Knightsbridge robbery was planned like a movie, with polite visitors, a closed sign and a vault full of secrets. But the case was cracked by the smallest things: a drop of blood and a love of fast cars. In big heists, it's the tiny *details* that catch people."
+
+thumbnail:
+  title: ["£60 MILLION", "VAULT RAID"]
+  accent: 0
+  subtitle: "UNDONE BY ONE DROP OF BLOOD"
+  background: { type: vaultroom }
+  props:
+    - { type: safeboxes, x: 1250, y: 430, cols: 6, rows: 4, openAt: 0, openCount: 14 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Wikipedia — Knightsbridge Security Deposit robbery (rented a box, 'temporarily closed' sign, bloody fingerprint, Ferrari arrest, 22 years, death in 2000): https://en.wikipedia.org/wiki/Knightsbridge_Security_Deposit_robbery"
+  - "Time Out London — London's biggest and most elaborate heists (estimated £60m; deported to Italy): https://www.timeout.com/london/news/3-of-londons-biggest-and-most-elaborate-heists-061918"
+  - "South China Morning Post — How a gangster shattered the boxes' safe image (up to £60 million): https://www.scmp.com/article/473083/how-gangster-shattered-boxes-safe-image"
+  - "Crime+Investigation UK — Britain's most lucrative robberies (open prison in Pescara; killed in a gunfight with police in April 2000): https://www.crimeandinvestigation.co.uk/article/britain%E2%80%99s-most-lucrative-robberies-ever"
+  - "inkl — The UK's top ten heists (some estimates £40m): https://www.inkl.com/news/the-uk-s-top-ten-heists"

@@ -1,0 +1,74 @@
+# Great Gold Robbery, 15 May 1855, London-Folkestone train. Gang convicted 1857.
+id: wb-s06-gold-into-lead
+format: short
+channel: whatifbix
+language: en
+title: "The 1855 train heist where GOLD turned into LEAD 🚂"
+hook: "THE GOLD TURNED INTO LEAD"
+question: "Would YOU have checked inside?"
+description: |
+  May 1855: three locked boxes of gold leave London by train for Paris. They arrive sealed, on time, and full of lead. The first great train robbery.
+hashtags: ["#heist", "#victorian", "#history", "#train", "#whatif"]
+tags: [great gold robbery 1855, first great train robbery, victorian heist, south eastern railway, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 1855 }
+scenes:
+  - id: open
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3, label: "GOLD" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "In 1855, three boxes of gold crossed to Paris. [beat 0.2] They arrived full of *lead*."
+  - id: train
+    transition: whip
+    background: { type: land, mood: sunset }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: train, x: 1500, y: 820, cars: 2, label: "GUARD'S VAN", from: [900, 820], to: [1700, 820], moveAt: 0.3, dur: 3 }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "15 May 1855", icon: calendar }
+    narration: "Night train, London to Folkestone. The gold rides in locked safes in the *guard's* van. The keys are kept in two different places, so nobody can open them alone."
+  - id: inside
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: pal, x: 1100, y: 820, s: 0.85, facing: -1, seed: 71, color: "#2b3a7a", actions: [{ at: 0, action: present }] }
+      - { type: badge, x: 1500, y: 400, r: 110, text: "INSIDE", sub: "JOB", color: "#ff4d5e", at: "@railway" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "The thieves have help from people working for the *railway* itself, including the guard."
+  - id: swap
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: cash, x: 1250, y: 820, kind: bag, count: 3 }
+      - { type: board, x: 1250, y: 300, w: 640, h: 160, size: 44, step: 0.5, at: "@weight", lines: ["GOLD OUT", "LEAD IN = SAME WEIGHT"] }
+    bix:
+      - { at: 0, action: think }
+    narration: "During the trip, gold comes out and lead goes in, so the boxes keep about the same *weight*. In Paris, they open the boxes. Lead shot. No gold."
+  - id: caught
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 420, s: 0.9, at: "@court-0.4", hitAt: "@court", label: "GUILTY" }
+    bix:
+      - { at: 0, action: point }
+    narration: "It stayed a mystery for over a year, until one of the gang, angry at his partners, told the whole story in *court*. The insiders were sentenced to be transported overseas."
+sources:
+  - "Science Museum Group — Bullion box containing lead shot, Great Gold Robbery 15 May 1855: https://collection.sciencemuseumgroup.org.uk/objects/co224559/bullion-box-containing-lead-shot-bullion-box"
+  - "British Transport Police — Crime history: the gold robbery: https://www.btp.police.uk/police-forces/british-transport-police/areas/campaigns/our-history/crime-history/gold-robbery/"
+  - "Papers Past (Auckland Star, 2 March 1907) — the £12,000 bullion robbery and its accomplices: https://paperspast.natlib.govt.nz/newspapers/AS19070302.2.109"
+  - "The Leader (15 Nov 1856) — The Great Gold Robbery, a light has at length been thrown: https://ncse-os.kdl.kcl.ac.uk/periodicals/l/issues/cld_15111856/page/9"
+  - "Historic UK — The Great Gold Robbery of 1855: https://www.historic-uk.com/HistoryUK/HistoryofBritain/Great-Gold-Robbery-1855"

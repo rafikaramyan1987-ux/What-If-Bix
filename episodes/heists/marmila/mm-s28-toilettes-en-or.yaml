@@ -1,0 +1,71 @@
+# Vol de « America », les toilettes en or de Maurizio Cattelan, Blenheim Palace, 14 septembre 2019. Condamnations en 2025. Jamais retrouvées. Aucun nom.
+id: mm-s28-toilettes-en-or
+format: short
+channel: marmila
+language: fr
+title: "Ils ont volé des TOILETTES EN OR massif 🚽"
+hook: "DES TOILETTES EN OR"
+question: "Tu les aurais essayées, toi ?"
+description: |
+  Angleterre, 2019 : des voleurs arrachent des toilettes en or 18 carats, une œuvre d'art exposée au palais de Blenheim. En moins de cinq minutes. Et en inondant le palais.
+hashtags: ["#casse", "#or", "#angleterre", "#art", "#etsi"]
+tags: [toilettes en or volées, america cattelan, blenheim palace 2019, oeuvre volée, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2019 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#d4a017" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: trophy, x: 1250, y: 760, s: 1.2 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Des voleurs ont volé des toilettes. En *or* massif."
+  - id: oeuvre
+    transition: whip
+    background: { type: museum, wall: "#d4a017" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: badge, x: 1250, y: 450, r: 150, text: "18 CARATS", sub: "« AMERICA »", color: "#ffd447" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Blenheim Palace, sept. 2019", icon: calendar }
+    narration: "C'est une œuvre de l'artiste Maurizio Cattelan, appelée « America ». Des toilettes en or dix-huit carats, qui *fonctionnent* vraiment."
+  - id: palais
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 760, h: 460, color: "#e9dfcc" }
+    bix:
+      - { at: 0, action: think }
+    narration: "En 2019, elles sont installées au palais de Blenheim, là où est né Winston *Churchill*. Les visiteurs peuvent même les utiliser."
+  - id: vol
+    transition: whip
+    background: { type: museum, mood: night, wall: "#d4a017", alarmAt: 1.5 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: wave, x: 1250, y: 880, s: 1.0, at: "@inondation" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Deux jours après l'ouverture, avant l'aube, une bande arrache les toilettes de leur tuyauterie en moins de cinq minutes. Résultat : une *inondation* dans le palais."
+  - id: proces
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: gavel, x: 1250, y: 800, hitAt: 0.8, label: "COUPABLES" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "En 2025, des hommes sont condamnés. Selon l'accusation, l'un d'eux les avait même testées la *veille*. Mais l'or n'a jamais été retrouvé."
+sources:
+  - "CBS News / AP (2025) — Golden toilet thief convicted (utilisées pendant le repérage ; inondation) : https://www.cbsnews.com/news/golden-toilet-thief-convicted-stolen-english-palace"
+  - "The Art Newspaper — Two found guilty in theft of Maurizio Cattelan's golden toilet : https://www.theartnewspaper.com/2025/03/19/two-found-guilty-in-theft-of-maurizio-cattelans-golden-toilet"
+  - "AP via Manila Bulletin — Condamnés à plus de deux ans ; exposée depuis quelques jours seulement : https://mb.com.ph/2025/06/14/men-who-stole-6-m-golden-toilet-from-english-mansion-sentenced-to-prison-terms"
+  - "NPR — UK court finds men who stole $6 million gold toilet guilty : https://www.npr.org/2025/03/20/g-s1-54909/golden-toilet-stolen-cattelan-6-million-convicted"

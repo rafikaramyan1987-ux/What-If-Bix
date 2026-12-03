@@ -1,0 +1,267 @@
+# MarMila — Casses célèbres, vidéo longue 7 : le vol de la Banque centrale du Brésil à Fortaleza, 5-8 août 2005.
+# Aucun nom. Le tunnel est raconté au niveau des titres de presse (longueur, durée), sans aucun détail de méthode.
+id: mm-l07-tunnel-fortaleza
+format: long
+channel: marmila
+language: fr
+title: "Trois tonnes et demie de billets volées par un tunnel : le casse de la Banque centrale du Brésil"
+description: |
+  Fortaleza, Brésil, août 2005. Une fausse entreprise de gazon synthétique ouvre dans une petite maison du centre-ville. Trois mois plus tard, la Banque centrale découvre que son coffre a été vidé par en dessous : près de 165 millions de reais, environ trois tonnes et demie de billets.
+  Bix raconte le plus grand vol de banque de l'histoire du Brésil : la façade verte, le tunnel sous l'avenue, le week-end silencieux, les voitures pleines de billets, et le « butin maudit » qui a poursuivi la bande. Et si l'argent avait été traçable ?
+hashtags: ["#casse", "#bresil", "#tunnel", "#histoirevraie", "#etsi"]
+tags: [banque centrale fortaleza 2005, casse tunnel brésil, plus grand vol de banque, gazon synthétique, casses célèbres, marmila]
+pinnedQuestion: "Tu aurais soupçonné le magasin de gazon synthétique ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2005 }
+introAfter: cold-open
+outro:
+  narration: "Une fausse boutique de gazon, un tunnel et trois tonnes et demie de billets. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: vaultroom }
+
+scenes:
+  - id: cold-open
+    chapter: "Un lundi matin"
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: crack, x: 1300, y: 800, s: 1.0 }
+      - { type: icon, icon: warning, x: 1300, y: 380, s: 1.0, at: "@sol" }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@sol", action: shock }
+    chips:
+      - { at: 0.3, label: "Fortaleza, 8 août 2005", icon: calendar }
+    narration: "Fortaleza, au Brésil, un lundi matin d'août 2005. Les employés de la Banque centrale ouvrent la salle forte. Et ils découvrent un énorme trou dans le *sol*."
+
+  - id: record
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "3,5 T", sub: "DE BILLETS", color: "#ffd447", at: "@tonnes" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Pendant le week-end, quelqu'un est venu par en dessous, et a emporté près de cent soixante-cinq millions de reais. En billets, ça pèse environ trois *tonnes* et demie. C'est le plus grand vol de banque de l'histoire du Brésil. Et le plus incroyable, c'est la façon dont tout a commencé."
+
+  - id: banque
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: vault, x: 1300, y: 780, s: 1.0 }
+    bix:
+      - { at: 0, action: present }
+    narration: "Pour comprendre l'audace, il faut savoir ce qu'est cet endroit. La Banque centrale, c'est la banque des banques. Elle ne reçoit pas de clients. Elle stocke les billets de toute une région, les vérifie, les remplace. On la considérait comme l'un des bâtiments les plus *sûrs* de la ville."
+
+  - id: poids
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Trois tonnes et demie, c'est à peu près le poids de deux ou trois voitures. Imagine devoir déplacer tout ça, en *silence*, sans que personne dans la rue ne remarque quoi que ce soit."
+
+  # ------------------------------------------------------------------ la maison verte
+  - id: maison
+    chapter: "La petite maison verte"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.1 }
+      - { type: badge, x: 1700, y: 360, r: 110, text: "GAZON", sub: "SYNTHÉTIQUE", color: "#2f9e5a", at: "@gazon" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Revenons quelques mois en arrière. Au printemps 2005, dans une rue du centre-ville, à quelques dizaines de mètres de la Banque centrale, des hommes louent une petite maison. Ils repeignent la façade en vert, installent une enseigne, et annoncent l'ouverture d'une entreprise de *gazon* synthétique."
+
+  - id: couverture
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: car, from: [2200, 880], to: [1300, 880], at: 0.2, dur: 1.4, color: "#2f9e5a" }
+    bix:
+      - { at: 0, action: think }
+    narration: "C'est une couverture parfaite. Une entreprise de jardinage, ça explique les allées et venues, les camionnettes, les sacs de *terre* qui sortent de la maison. Personne dans le quartier ne trouve ça bizarre. Après tout, qui se méfierait d'un marchand de pelouse ?"
+
+  - id: visites
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: pal, x: 1350, y: 820, s: 0.85, facing: -1, seed: 701, color: "#1f4fbf", actions: [{ at: 0, action: idle }] }
+      - { type: icon, icon: question, x: 1350, y: 380, s: 0.9, at: "@rien" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Selon l'un des hommes arrêtés plus tard, la police, la compagnie d'électricité et même les services d'hygiène seraient passés dans la maison pendant cette période. Et ils n'auraient *rien* remarqué."
+
+  # ------------------------------------------------------------------ le tunnel
+  - id: tunnel
+    chapter: "Sous l'avenue"
+    transition: iris
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: routemap, x: 1300, y: 500, s: 0.8, points: [[-200, 0], [200, 0]], labels: ["MAISON", "COFFRE"], drawAt: 0.5, dur: 2 }
+      - { type: badge, x: 1300, y: 760, r: 100, text: "~80 M", sub: "TUNNEL", color: "#ffd447", at: "@mètres" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Car sous la maison, pendant environ trois mois, la bande creuse un tunnel. Il passe sous une grande avenue et mesure près de quatre-vingts *mètres*, jusque sous la salle forte de la banque."
+
+  - id: tunnel-confort
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: bulb, x: 1300, y: 420, s: 1.0, at: "@lumière" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Les enquêteurs racontent qu'il était étayé avec du bois, équipé de *lumière* et de ventilation. Un vrai chantier souterrain, caché derrière une boutique de gazon. Pendant ce temps, au-dessus, la circulation passe normalement, les gens vont au travail, et personne ne se doute de rien."
+
+  # ------------------------------------------------------------------ le week-end
+  - id: weekend
+    chapter: "Le week-end silencieux"
+    transition: whip
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1150, y: 820, kind: bag, count: 3, fly: true }
+      - { type: clock, x: 1650, y: 330, r: 90, time: "2:00", speed: 4 }
+    bix:
+      - { at: 0, action: scared }
+    chips:
+      - { at: 0.3, label: "5-7 août 2005", icon: calendar }
+    narration: "Le vendredi soir, la banque ferme. Personne n'y travaille avant lundi. Pendant tout le week-end, sans un seul coup de feu, sans alarme, les billets quittent la salle forte et passent par le *tunnel*."
+
+  - id: billets
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: stack, count: 8 }
+      - { type: icon, icon: question, x: 1650, y: 380, s: 0.9, at: "@numéros" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Et ils ne prennent pas n'importe quels billets : des billets de cinquante reais déjà usagés, rapportés à la banque pour être vérifiés. Résultat, la banque n'a pas noté leurs *numéros*. Impossible de savoir lesquels ont été volés."
+
+  - id: assurance
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "O GLOBO", headline: "164 MILHÕES\nLEVADOS", date: "AGOSTO 2005" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Le lundi, le choc est national. La Banque centrale annonce le chiffre exact : cent soixante-quatre virgule sept millions de reais. Et pire encore, selon la presse, cet argent n'était même pas *assuré*."
+
+  # ------------------------------------------------------------------ la chasse
+  - id: chasse
+    chapter: "Des voitures pleines de billets"
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: armoredtruck, x: 1300, y: 820, s: 0.9, facing: -1, label: "VOITURES", from: [2300, 820], to: [1300, 820], moveAt: 0.2, dur: 1.5 }
+      - { type: policecar, x: 800, y: 860, s: 0.7 }
+    bix:
+      - { at: 0, action: point }
+    narration: "Mais trois tonnes de billets, c'est très difficile à cacher. Quelques jours plus tard, la police routière arrête un camion porte-*voitures* dans l'État du Minas Gerais. Les voitures auraient été achetées avec l'argent volé, et des millions sont retrouvés cachés à l'intérieur de véhicules."
+
+  - id: empreintes
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.0 }
+      - { type: icon, icon: check, x: 1300, y: 380, s: 1.0, at: "@empreintes" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Dans la fausse boutique de gazon, la police fédérale relève des *empreintes* digitales, trouve des outils, des vêtements, de la nourriture. Peu à peu, les noms apparaissent, et les arrestations commencent, partout dans le pays."
+
+  - id: condamnes
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "COUPABLES" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Au fil des années, la justice fédérale condamne environ cent vingt personnes, pour le vol lui-même ou pour avoir *blanchi* l'argent. Certains écopent de dizaines d'années de prison, même si beaucoup de peines ont été réduites ensuite."
+
+  # ------------------------------------------------------------------ le butin maudit
+  - id: maudit
+    chapter: "Le butin maudit"
+    transition: pop
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 150, text: "31,5 M", sub: "RETROUVÉS", color: "#ff5a5a", at: "@retrouvés" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Et l'argent ? Sur près de cent soixante-cinq millions, un peu plus de trente et un millions seulement ont été *retrouvés*. Le reste s'est dispersé dans tout le pays : caché, dépensé, ou blanchi dans des achats de voitures, de maisons et de commerces."
+
+  - id: maudit2
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: warning, x: 1300, y: 420, s: 1.0, at: "@maudit" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "La presse brésilienne parle d'un butin *maudit*. Cet argent a attiré d'autres criminels : selon les médias, plusieurs personnes liées à la bande ont été enlevées par la suite. Et vingt ans plus tard, la police arrête encore des gens liés à cette affaire."
+
+  - id: film
+    background: { type: city, mood: sunset }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "FILM", sub: "+ DOC", color: "#2f8cff", at: "@film" }
+    bix:
+      - { at: 0, action: present }
+    narration: "L'affaire a tellement marqué le Brésil qu'elle a inspiré un *film*, puis une série documentaire. Mais derrière l'image du casse parfait, il y a surtout l'histoire d'une bande qui a vite perdu le contrôle de son propre butin."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-numeros
+    chapter: "Et si les billets avaient été traçables ?"
+    transition: pop
+    background: { type: bank }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: stack, count: 5 }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si la banque avait noté le numéro de chaque billet ? Dans notre version imaginaire, chaque billet dépensé devient un *indice*. Une voiture payée en liquide, un appartement, un repas : tout mène aux voleurs. Le casse du siècle se transforme en piège géant."
+
+  - id: whatif-voisin
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: house, x: 1300, y: 820, s: 1.0 }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si un simple voisin s'était demandé pourquoi une boutique de gazon ne vendait jamais de *gazon* ? Dans ce monde imaginaire, une seule question curieuse arrête tout. La leçon ? Les plus grands plans tiennent souvent à ce que personne ne se pose de questions."
+
+  - id: lecon
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["voler, c'est facile", "cacher, impossible"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le casse de Fortaleza a été préparé pendant des mois, mais la bande n'a profité de l'argent que très peu de temps. Arrestations, enlèvements, prison : pour la plupart d'entre eux, ce butin a surtout apporté des *ennuis*."
+
+thumbnail:
+  title: ["3,5 TONNES", "DE BILLETS"]
+  accent: 0
+  subtitle: "VOLÉES PAR UN TUNNEL"
+  background: { type: vaultroom }
+  props:
+    - { type: cash, x: 1200, y: 760, kind: stack, count: 8 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "O Globo via Senado Federal (12/08/2005) — 164,755 millions de reais ; argent non assuré : https://www2.senado.leg.br/jspui/bitstream/id/392539/2/complemento_1.htm"
+  - "O Globo via Senado Federal — La fausse entreprise « Grama Sintética » ; numéros des billets non enregistrés : https://www2.senado.leg.br/jspui/bitstream/id/392465/1/noticia.htm"
+  - "Diário do Nordeste — 20 ans après (tunnel de 80 m, billets de 50 reais usagés, visites de la police et de la compagnie d'électricité) : https://diariodonordeste.verdesmares.com.br/seguranca/furto-ao-banco-central-em-fortaleza-o-crime-que-entrou-para-a-historia-completa-20-anos-relembre-1.3677472"
+  - "O Povo — 3,5 tonnes de billets ; tunnel de 80 m : https://mais.opovo.com.br/reportagens-especiais/assalto-banco-central-fortaleza/2025/08/05/furto-ao-banco-central-20-anos-depois-a-poeira-do-tunel-ainda-paira-no-ar.html"
+  - "O Povo (2020) — 120 condamnés ; environ 31,5 millions de reais récupérés : https://mais.opovo.com.br/jornal/cidades/2020/08/06/mudanca-de-entendimento-do-stf-beneficiou-mais-de-80-condenados-do-furto-ao-banco-central.html"
+  - "O Globo via Senado Federal — Camion porte-voitures arrêté dans le Minas Gerais : https://www2.senado.leg.br/jspui/bitstream/id/392539/1/noticia.htm"
+  - "InfoMoney — Le plus grand vol de banque de l'histoire du Brésil, 20 ans après : https://www.infomoney.com.br/?p=2974834"
+  - "Wikipedia — Banco Central burglary at Fortaleza (enlèvements de membres présumés) : https://en.wikipedia.org/wiki/Banco_Central_burglary_at_Fortaleza"

@@ -1,0 +1,255 @@
+# MarMila — Casses célèbres, vidéo longue 10 : le braquage des diamants sur le tarmac de Brussels Airport (Zaventem), 18 février 2013.
+# Presque tous les prévenus ont été ACQUITTÉS (2018, appel 2023) ; un seul homme condamné (5 ans). Aucun nom. Aucun prévenu acquitté n'est présenté comme coupable.
+id: mm-l10-zaventem-diamants
+format: long
+channel: marmila
+language: fr
+title: "Le casse du siècle à Bruxelles : 37 millions de diamants volés sur la piste d'un avion"
+description: |
+  Bruxelles, 18 février 2013, presque 20 heures. Un avion pour Zurich est en train d'être chargé de diamants. Soudain, deux voitures avec gyrophares bleus foncent sur le tarmac. Huit hommes armés, déguisés en policiers, repartent avec des dizaines de millions d'euros. Sans tirer un seul coup de feu. En quelques minutes.
+  Bix raconte le « casse du siècle » belge : la préparation, les faux policiers, la fuite, les arrestations en Europe… et un procès qui s'est terminé par une surprise totale. Et si l'avion était parti cinq minutes plus tôt ?
+hashtags: ["#casse", "#belgique", "#diamants", "#braquage", "#etsi"]
+tags: [braquage zaventem 2013, brussels airport diamants, casse du siècle belgique, vol de diamants avion, casses célèbres, marmila]
+pinnedQuestion: "Selon toi, le crime parfait existe-t-il vraiment ?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 2013 }
+introAfter: cold-open
+outro:
+  narration: "Huit hommes, un avion et des millions en diamants jamais retrouvés. Si tu as aimé cette histoire, abonne-toi pour plus de vidéos intéressantes, et dis-moi en commentaire quel casse tu veux voir ensuite."
+  background: { type: night-city }
+
+scenes:
+  - id: cold-open
+    chapter: "Gyrophares sur la piste"
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [1400, 560], to: [1401, 560], at: 0, dur: 1, s: 1.4 }
+      - { type: policecar, x: 1700, y: 870, s: 0.8, facing: -1, from: [2400, 870], to: [1700, 870], moveAt: 1.5, dur: 1.2 }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@gyrophares", action: shock }
+    chips:
+      - { at: 0.3, label: "Bruxelles, 18 février 2013", icon: calendar }
+    narration: "Aéroport de Bruxelles, un lundi soir de février 2013, vers vingt heures. Un avion s'apprête à décoller pour Zurich. Et soudain, deux véhicules avec des *gyrophares* bleus foncent sur le tarmac, droit vers lui."
+
+  - id: hook
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 1.0, float: true }
+      - { type: badge, x: 1650, y: 330, r: 110, text: "~37 M€", sub: "BUTIN", color: "#ffd447", at: "@minutes" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce ne sont pas des policiers. Ils repartent avec des diamants pour plusieurs dizaines de millions d'euros, en quelques *minutes*, sans tirer un seul coup de feu. La Belgique l'appellera le casse du siècle. Et sa fin est encore plus surprenante que son début."
+
+  # ------------------------------------------------------------------ les diamants
+  - id: anvers
+    chapter: "La route des diamants"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1150, y: 460, s: 0.7, float: true }
+      - { type: gem, x: 1450, y: 500, s: 0.6, float: true }
+    bix:
+      - { at: 0, action: present }
+    narration: "Pour comprendre, il faut savoir une chose : la Belgique, et surtout *Anvers*, est l'un des grands centres mondiaux du diamant. Chaque jour, des pierres précieuses voyagent entre la Belgique et le reste du monde, souvent en avion, dans des colis ultra-protégés."
+
+  - id: transfert
+    background: { type: plain, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [1300, 560], to: [1301, 560], at: 0, dur: 1, s: 1.3 }
+      - { type: armoredtruck, x: 1300, y: 870, s: 0.8, facing: -1, label: "BLINDÉ" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Ce soir-là, un fourgon *blindé* s'est garé sous un avion de ligne qui part pour Zurich. Les employés transfèrent des colis de diamants, d'or et de pierres précieuses dans la soute. Une opération de routine, faite des centaines de fois. Personne n'imagine qu'en ce moment même, quelqu'un les observe."
+
+  # ------------------------------------------------------------------ l'attaque
+  - id: faux-policiers
+    chapter: "Les faux policiers"
+    transition: iris
+    background: { type: plain, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1100, y: 870, s: 0.8, from: [-300, 870], to: [1100, 870], moveAt: 0.3, dur: 1.2 }
+      - { type: policecar, x: 1600, y: 870, s: 0.8, facing: -1, from: [2300, 870], to: [1600, 870], moveAt: 0.5, dur: 1.2 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "C'est là que les deux véhicules surgissent, gyrophares allumés. Ils sont entrés sur le terrain de l'aéroport par une brèche dans la *clôture*. À l'intérieur, huit hommes cagoulés, habillés comme des policiers d'élite, armés jusqu'aux dents."
+
+  - id: menace
+    background: { type: plain, mood: night, alarmAt: 99 }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 600, count: 4, rows: 1, s: 0.5, seed: 1301 }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Ils menacent les employés, le pilote, les convoyeurs. Personne ne résiste. Les passagers, assis dans l'avion juste au-dessus, ne se rendent compte de *rien*."
+
+  - id: colis
+    background: { type: plain, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: bag, count: 3, fly: true }
+      - { type: clock, x: 1700, y: 330, r: 90, time: "19:53", speed: 2 }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "En quelques minutes, ils chargent environ cent vingt *colis* dans leurs véhicules. Puis ils repartent comme ils sont venus, par la clôture, et disparaissent dans la nuit."
+
+  - id: incendie
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: boom, x: 1300, y: 600, s: 0.8, at: 0.6 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Un peu plus tard, on retrouve un des véhicules utilisés, *incendié*, pour effacer les traces. Pas un coup de feu, pas un blessé. Une opération d'une précision militaire."
+
+  # ------------------------------------------------------------------ le choc
+  - id: securite
+    chapter: "Comment est-ce possible ?"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "LE SOIR", headline: "CASSE DU SIÈCLE\nÀ ZAVENTEM", date: "19 FÉV. 2013" }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le lendemain, la Belgique est sous le choc. Comment des hommes armés peuvent-ils rouler sur la piste d'un grand aéroport international et s'approcher d'un avion de ligne ? Les questions sur la *sécurité* des aéroports se multiplient."
+
+  - id: valeur
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: bars, x: 1300, y: 760, w: 600, h: 380, values: [50, 37], labels: ["annoncé", "estimé"], display: ["50 M$", "~37 M€"], at: 0.4 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Au début, on parle de cinquante millions de dollars. Plus tard, la justice belge évoque un butin d'environ trente-sept millions d'*euros* en diamants, pierres précieuses et lingots d'or. Énorme, dans tous les cas."
+
+  - id: schiphol
+    background: { type: plain, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: routemap, x: 1300, y: 480, s: 0.7, points: [[-120, -60], [120, 60]], labels: ["AMSTERDAM 2005", "BRUXELLES 2013"], drawAt: 0.5, dur: 1.5 }
+    bix:
+      - { at: 0, action: think }
+    narration: "Ce n'était pas la première fois qu'un aéroport européen était visé de cette façon. En 2005, à Amsterdam-Schiphol, des braqueurs déguisés en employés avaient déjà volé des diamants sur le tarmac. Après ce genre d'affaire, les aéroports avaient renforcé leur sécurité. Mais à Bruxelles, en 2013, quelqu'un avait visiblement trouvé une nouvelle *faille*."
+
+  # ------------------------------------------------------------------ l'enquête
+  - id: enquete
+    chapter: "La grande enquête"
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: routemap, x: 1300, y: 480, s: 0.7, points: [[-160, 0], [0, 100], [160, -60]], labels: ["BELGIQUE", "FRANCE", "SUISSE"], drawAt: 0.5, dur: 2 }
+    bix:
+      - { at: 0, action: point }
+    narration: "L'enquête est immense, et internationale. En mai 2013, une vaste opération de police a lieu dans trois *pays* : la Belgique, la France et la Suisse. Plus de trente personnes sont interpellées."
+
+  - id: retrouves
+    background: { type: vaultroom }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 0.7, float: true }
+      - { type: icon, icon: check, x: 1650, y: 380, s: 0.9, at: "@retrouvée" }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Une partie des diamants est *retrouvée*, notamment plusieurs millions d'euros de pierres découvertes en Suisse. Pour beaucoup, l'affaire semble pratiquement résolue. Les médias parlent déjà d'un procès historique. Mais une enquête et un jugement, ce n'est pas la même chose."
+
+  # ------------------------------------------------------------------ le procès
+  - id: proces
+    chapter: "Le procès surprise"
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: "@acquitte", label: "ACQUITTÉS" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "En 2018, dix-neuf personnes sont jugées à Bruxelles. Et là, coup de théâtre : le tribunal les *acquitte* toutes, faute de preuves suffisantes. Pour la justice, ces personnes sont innocentes de ce braquage."
+
+  - id: appel
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: calendar, x: 1300, y: 420, s: 0.9, from: 2013, to: 2023, at: 0.3, dur: 1.6, label: "10 ANS" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Le parquet fait appel pour certains prévenus. Mais en mars 2023, dix ans après les faits, la cour d'appel acquitte aussi les quatre derniers. Au bout du compte, un seul homme a été condamné, à cinq ans de prison, pour son *rôle* dans cette affaire."
+
+  - id: innocence
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 330, w: 700, h: 240, size: 42, step: 0.6, at: 0.4, title: "LA RÈGLE", lines: ["présomption", "d'innocence"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "C'est important de le dire clairement : être arrêté ou jugé, ce n'est pas être coupable. En Belgique comme en France ou en Suisse, toute personne est présumée *innocente* tant qu'un tribunal ne l'a pas condamnée. Et ici, pour presque tous les prévenus, la justice a dit : pas de preuve suffisante, donc acquittement."
+
+  - id: mystere
+    chapter: "Un crime presque parfait"
+    transition: whip
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.1, at: "@nature" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Et les diamants ? Selon la presse belge, l'essentiel du butin, environ trente millions d'euros, serait toujours dans la *nature*. Qui étaient vraiment les huit hommes du tarmac ? Officiellement, la question reste sans réponse."
+
+  # ------------------------------------------------------------------ et si
+  - id: whatif-avion
+    chapter: "Et si l'avion était parti plus tôt ?"
+    transition: pop
+    background: { type: sky, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: plane, from: [800, 600], to: [2300, 200], at: 0.5, dur: 3, s: 1.0 }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Imaginons. Et si le chargement avait fini cinq minutes plus *tôt* ? Dans notre version imaginaire, l'avion est déjà en train de rouler vers la piste quand les faux policiers arrivent. Trop tard. Les diamants s'envolent vers Zurich, et le casse du siècle devient le flop du siècle. Tout se jouait à quelques minutes."
+
+  - id: whatif-preuves
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 1.0, label: "?" }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "ET SI…", style: title, x: 960, y: 150 }
+    narration: "Et si les enquêteurs avaient trouvé une preuve décisive, une empreinte, une vidéo, un témoin ? On ne le saura jamais. Ce procès rappelle une règle essentielle de la justice : on ne condamne pas quelqu'un parce qu'il est *soupçonné*, mais seulement si on peut le prouver."
+
+  - id: lecon
+    chapter: "La leçon"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "LA LEÇON", lines: ["soupçonner n'est pas", "prouver"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "Le braquage de Zaventem montre deux choses. D'abord, que même un aéroport moderne peut avoir des failles. Ensuite, que la justice ne fonctionne pas comme dans les films : sans preuves solides, pas de *condamnation*. Et parfois, le crime le plus spectaculaire reste aussi le plus mystérieux."
+
+thumbnail:
+  title: ["DIAMANTS VOLÉS", "SUR LA PISTE"]
+  accent: 0
+  subtitle: "BRUXELLES · 2013"
+  background: { type: night-city }
+  props:
+    - { type: vehicle, kind: plane, from: [1150, 520], to: [1151, 520], at: 0, dur: 1, s: 1.5 }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "La Libre (2018) — Trois minutes, huit hommes, un butin de 39 millions d'euros (fourgon Brink's, véhicules à gyrophares) : https://www.lalibre.be/archives-journal/2018/01/30/trois-minutes-huit-hommes-un-butin-de-39-millions-deuros-GNJCXTXD25F5JEL2QLACXV2N3E/"
+  - "La Libre (2018) — Casse du siècle à Zaventem : 19 suspects acquittés faute de preuves (plus de 37 M€, dont 30 M€ toujours dans la nature) : https://www.lalibre.be/belgique/2018/05/17/casse-du-siecle-a-zaventem-19-suspects-acquittes-faute-de-preuves-le-suspect-n1-reste-poursuivi-HGKNBFZXQVABXMLVJJVZPU3XS4/"
+  - "BX1 (2023) — Les quatre derniers prévenus sont acquittés en appel : https://bx1.be/?p=617870"
+  - "Fox News / AP (2023) — Une personne condamnée à cinq ans ; les autres acquittés : https://www.foxnews.com/world/brussels-50-million-diamond-heist-looking-perfect-crime-nearly-decade-later.amp"
+  - "La Libre (2020) — 121 colis de diamants, lingots et pierres précieuses ; acquittement en première instance : https://www.lalibre.be/belgique/judiciaire/2020/09/14/une-premiere-audience-mardi-dans-le-proces-du-braquage-a-brussels-airport-QVST4ITS2BGOXMMYTJNENW4B7M/"
+  - "Wikipedia — Brussels Airport diamond heist (huit hommes masqués ; arrestations de mai 2013) : https://en.wikipedia.org/wiki/2013_Belgium_diamond_heist"

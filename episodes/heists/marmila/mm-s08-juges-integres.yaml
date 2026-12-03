@@ -1,0 +1,72 @@
+# Vol des « Juges intègres » (retable de l'Agneau mystique), cathédrale Saint-Bavon, Gand, nuit du 10 au 11 avril 1934. Jamais retrouvé. Aucun nom.
+id: mm-s08-juges-integres
+format: short
+channel: marmila
+language: fr
+title: "Un chef-d'œuvre volé en 1934… et toujours introuvable 🖼️"
+hook: "VOLÉ EN 1934. TOUJOURS PERDU."
+question: "Tu crois qu'on le retrouvera ?"
+description: |
+  Gand, avril 1934 : un panneau du célèbre retable de l'Agneau mystique disparaît de la cathédrale. Une demande de rançon, des lettres mystérieuses, une confession sur un lit de mort… et toujours aucun panneau.
+hashtags: ["#casse", "#gand", "#belgique", "#mystere", "#etsi"]
+tags: [juges intègres, agneau mystique, retable de gand 1934, vol non élucidé, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 1934 }
+scenes:
+  - id: open
+    background: { type: museum, mood: night, wall: "#4a3d5a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1200, y: 400, w: 220, h: 320, art: portrait, stolenAt: "@1934" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Ce panneau a été volé en {1934|mille neuf cent trente-quatre}. On le cherche *encore*."
+  - id: cathedral
+    transition: whip
+    background: { type: museum, wall: "#4a3d5a" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1000, y: 400, w: 200, h: 300, art: portrait, stolen: true }
+      - { type: painting, x: 1400, y: 400, w: 200, h: 300, art: landscape }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Gand, avril 1934", icon: calendar }
+    narration: "Gand, en Belgique. Une nuit d'avril, quelqu'un vole deux panneaux du retable de l'Agneau *mystique*, un chef-d'œuvre des frères Van Eyck."
+  - id: ransom
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: newspaper, x: 1250, y: 430, s: 0.7, name: "LETTRE", headline: "1 MILLION\nDE FRANCS", sub: "signé D.U.A." }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Quelques semaines plus tard, l'évêque reçoit une lettre : une rançon d'un *million* de francs belges."
+  - id: one-back
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 420, w: 220, h: 300, art: landscape, label: "RENDU" }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "Pour prouver qu'il est sérieux, le voleur rend un des deux panneaux, laissé à la *consigne* d'une gare. Mais l'autre, les Juges intègres, reste caché."
+  - id: deathbed
+    transition: pop
+    background: { type: bedroom, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: think }
+    narration: "En novembre, un homme s'effondre après un discours. Sur son lit de mort, il affirme être le seul à savoir où est le panneau. Il emporte son *secret*."
+sources:
+  - "Visit Gent — La disparition du panneau des Juges intègres (lettre D.U.A., rançon d'un million de francs belges) : https://visit.gent.be/fr/le-panneau-des-juges-integres-porte-disparu"
+  - "UNESCO — Les Juges intègres, volé en 1934, jamais retrouvé : https://webarchive.unesco.org/web/20220102000635/https://en.unesco.org/sites/default/files/europe_cult_property_fr.pdf"
+  - "La Libre Belgique — Va-t-on enfin retrouver le panneau manquant de l'Agneau mystique ? (2014) : https://www.lalibre.be/culture/arts/2014/03/29/va-t-on-enfin-retrouver-le-panneau-manquant-de-lagneau-mystique-KI4FZUZFFRHI7JFEOKV2NGMRB4/"
+  - "The Art Newspaper — Chasing the elusive Ghent Altarpiece panel : https://www.theartnewspaper.com/feature/lost-art-chasing-the-elusive-ghent-altarpiece-panel"

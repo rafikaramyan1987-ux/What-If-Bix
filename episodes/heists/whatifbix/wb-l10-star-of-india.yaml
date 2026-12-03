@@ -1,0 +1,263 @@
+# What If Bix — Heists season, long video 10: theft of the Star of India and other gems, American Museum of Natural History, New York, 29 October 1964.
+# The thieves were convicted (three-year sentences). Entry told only at headline level as in contemporary reports.
+id: wb-l10-star-of-india
+format: long
+channel: whatifbix
+language: en
+title: "The Surfer Who Stole the World's Most Famous Sapphire"
+description: |
+  New York, October 1964. Two young beach boys from Miami climb into the American Museum of Natural History at night and walk out with 24 of the most famous gems on Earth, including the Star of India, a sapphire bigger than a golf ball.
+  Bix tells the wild story of the "Jewel Heist of the Century": the open window, the dead alarm battery, the party lifestyle that gave them away, the bus station locker in Miami, and the diamond that was never found. And what if the museum had simply closed one window?
+hashtags: ["#heist", "#newyork", "#truecrime", "#gems", "#whatif"]
+tags: [star of india theft, 1964 jewel heist, american museum of natural history, murf the surf, delong star ruby, famous heists, true crime, what if bix]
+pinnedQuestion: "Would you rather see the Star of India or the DeLong Ruby in person?"
+character: bix2
+music: { style: tense, gain: 0.18, duck: 0.55, seed: 1964 }
+introAfter: cold-open
+outro:
+  narration: "An open window, a dead battery and a sapphire in a bus station locker. If you liked this story, subscribe for more interesting videos, and tell me in the comments which heist I should crack next."
+  background: { type: museum }
+
+scenes:
+  - id: cold-open
+    chapter: "The morning after"
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: gem, empty: true }
+      - { type: vitrine, x: 1450, y: 820, item: gem, empty: true }
+    bix:
+      - { at: 0, action: idle }
+      - { at: "@empty", action: shock }
+    chips:
+      - { at: 0.3, label: "New York, 30 Oct 1964", icon: calendar }
+    narration: "New York, a Friday morning in October 1964. A guard at the American Museum of Natural History walks into the hall of gems, and stops dead. Several display cases are *empty*, and broken glass lies on the floor."
+
+  - id: star
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 1.2, color: "#4a6fa5", float: true, label: "STAR OF INDIA" }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Among the missing treasures is the Star of India, one of the largest star sapphires in the world, bigger than a *golf* ball. It's been called the Jewel Heist of the Century. And it was pulled off by a pair of surfers."
+
+  # ------------------------------------------------------------------ the treasures
+  - id: collection
+    chapter: "The hall of gems"
+    transition: whip
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1050, y: 460, s: 0.8, color: "#4a6fa5", float: true }
+      - { type: gem, x: 1350, y: 460, s: 0.7, color: "#e63946", float: true }
+      - { type: gem, x: 1650, y: 460, s: 0.6, color: "#1a1a2e", float: true }
+    bix:
+      - { at: 0, action: present }
+    narration: "The gems had been donated decades earlier by the banker J.P. Morgan and others. The star of the show was the Star of *India*, more than five hundred and sixty carats, a milky blue stone that glows with a six-pointed star when light hits it."
+
+  - id: others
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: badge, x: 1300, y: 420, r: 140, text: "24", sub: "GEMS", color: "#ffd447", at: "@precious" }
+    bix:
+      - { at: 0, action: think }
+    narration: "Next to it: the DeLong Star Ruby, one of the finest star rubies known, the Midnight Star, a black sapphire, and the Eagle Diamond. In total, twenty-four *precious* stones disappeared that night."
+
+  - id: history
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: routemap, x: 1300, y: 480, s: 0.7, points: [[180, 120], [-60, -100], [-200, -40]], labels: ["SRI LANKA", "LONDON", "NEW YORK"], drawAt: 0.5, dur: 2 }
+    bix:
+      - { at: 0, action: present }
+    narration: "The Star of India had already traveled the world. It was mined in Sri Lanka, brought to London, where it was cut around 1905, and then given to the museum as part of the J.P. Morgan collection. For decades, schoolchildren and tourists pressed their noses against the glass to see its glowing *star*."
+
+  # ------------------------------------------------------------------ the thieves
+  - id: surfers
+    chapter: "The beach boys"
+    transition: whip
+    background: { type: ocean, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: wave, x: 1300, y: 880, s: 1.0 }
+      - { type: pal, x: 1400, y: 760, s: 0.8, facing: -1, seed: 1001, color: "#2f8cff", actions: [{ at: 0, action: idle }] }
+    bix:
+      - { at: 0, action: present }
+    narration: "The thieves were three young men from Miami. The most famous was Jack Murphy, nicknamed Murf the Surf: a surfing *champion*, a former violin prodigy, a charming show-off. With him, two friends. They didn't look like master criminals at all, more like young men looking for adventure and easy money."
+
+  - id: casing
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: crowd, x: 1300, y: 900, w: 700, count: 8, rows: 1, s: 0.45, seed: 1002 }
+    bix:
+      - { at: 0, action: think }
+    narration: "According to later accounts, they visited the museum like normal tourists, looking around the hall of gems. And they noticed shocking things about the *security*."
+
+  - id: security
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: board, x: 1300, y: 300, w: 700, h: 260, size: 42, step: 0.6, at: 0.4, title: "SECURITY?", lines: ["windows left open", "no window alarms", "dead alarm battery"] }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "Investigations afterwards revealed that windows in that part of the building were left open a few centimeters at night for ventilation, with no burglar alarms on them. And the alarm on the Star of India's case? Its *battery* had died, and nobody had replaced it."
+
+  # ------------------------------------------------------------------ the night
+  - id: night
+    chapter: "The night of 29 October"
+    transition: iris
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: building, x: 1300, y: 820, w: 760, h: 520, color: "#d9c8a9" }
+      - { type: vehicle, kind: car, from: [2200, 900], to: [-300, 900], at: 0.5, dur: 4, color: "#ffffff" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "On the night of the twenty-ninth, while a lookout drives a white *Cadillac* around the block, two of the men get onto the museum grounds and climb up to the fourth floor."
+
+  - id: inside
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: vitrine, x: 1100, y: 820, item: gem, emptyAt: "@cases" }
+      - { type: vitrine, x: 1450, y: 820, item: gem, emptyAt: "@cases+0.5" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "They slip in through the open window, break the glass of the display *cases*, and fill their pockets with some of the most famous gems in the world. No alarm rings. In just a few minutes, one of the greatest gem collections in America has been emptied."
+
+  - id: escape
+    background: { type: night-city }
+    bixStart: [380, 820]
+    props:
+      - { type: policecar, x: 1450, y: 860, s: 0.8, facing: -1 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Murphy later claimed that on the way out, he passed two police officers, said good evening, and they simply *nodded* back. Whether every detail is true or not, the thieves made it out with millions of dollars in gems."
+
+  - id: dentist
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: newspaper, x: 1300, y: 430, s: 0.7, name: "N.Y. DAILY", headline: "STAR OF INDIA\nSTOLEN!", date: "OCT 30, 1964" }
+    bix:
+      - { at: 0, action: facepalm }
+    narration: "The next morning, the news explodes. Fun fact: the museum's director was reportedly at the dentist having a tooth pulled when he heard. And the worst news of all: the Star of India wasn't even *insured*. Newspapers mocked the museum's security, and the whole country wanted to know how it was possible."
+
+  # ------------------------------------------------------------------ the arrest
+  - id: party
+    chapter: "Caught in two days"
+    transition: whip
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: cash, x: 1300, y: 820, kind: stack, count: 4 }
+    bix:
+      - { at: 0, action: point }
+    narration: "But these weren't quiet professionals. They were partying, spending, and bragging. Police got a *tip*, and within about two days, all three were arrested. Their fun had lasted less than a weekend."
+
+  - id: nogems
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 420, s: 1.1, at: "@gems" }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Problem: the *gems* weren't with them. They had already been handed off. Without the stones, the museum's treasures were still out there somewhere, and every day that passed, the risk grew that someone would cut them up or sell them abroad."
+
+  - id: locker
+    chapter: "Locker in Miami"
+    transition: pop
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: vehicle, kind: bus, from: [1300, 880], to: [1301, 880], at: 0, dur: 1, color: "#2f8cff" }
+      - { type: icon, icon: check, x: 1300, y: 420, s: 1.0, at: "@locker" }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "In January 1965, hoping for a lighter sentence, one of the thieves led investigators to a bus station in Miami. Inside a *locker*, they found two soggy leather bags. Inside: the Star of India and eight other gems."
+
+  - id: ruby
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 0.9, color: "#e63946", float: true, label: "DELONG RUBY" }
+    bix:
+      - { at: 0, action: think }
+    narration: "The DeLong Star Ruby came back later, after months of negotiations and a ransom paid by a wealthy collector. Others were recovered too. But the Eagle Diamond was never found. Many believe it was cut into smaller *stones*."
+
+  - id: sentence
+    background: { type: city, mood: day }
+    bixStart: [380, 820]
+    props:
+      - { type: gavel, x: 1300, y: 800, hitAt: 0.8, label: "3 YEARS" }
+    bix:
+      - { at: 0, action: present }
+    narration: "The thieves pleaded guilty and received three-year *sentences*. For a heist this famous, that sounds short. And sadly, for Murphy, it wasn't the end of his criminal life: years later he was convicted of far more serious crimes."
+
+  - id: today
+    background: { type: museum }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 1.2, color: "#4a6fa5", float: true }
+      - { type: cctv, x: 1700, y: 330, s: 0.7 }
+    bix:
+      - { at: 0, action: present }
+    narration: "Today, the Star of India is back in its *museum* in New York, under far better protection. You can visit it and see the little star that once spent months hidden in a bus station locker."
+
+  # ------------------------------------------------------------------ what if
+  - id: whatif-window
+    chapter: "What if they'd closed the window?"
+    transition: pop
+    background: { type: museum, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: icon, icon: question, x: 1300, y: 400, s: 1.0, at: "@window" }
+    bix:
+      - { at: 0, action: think }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "Let's imagine. What if someone had simply closed one *window*, and replaced one little battery? In our imaginary version, the surfers stand outside, look up, shrug, and go back to Miami. The Jewel Heist of the Century never happens, all for the price of a battery."
+
+  - id: whatif-quiet
+    background: { type: city, mood: night }
+    bixStart: [380, 820]
+    props:
+      - { type: gem, x: 1300, y: 460, s: 0.8, color: "#4a6fa5", float: true }
+    bix:
+      - { at: 0, action: shrug }
+    texts:
+      - { at: 0.3, text: "WHAT IF…", style: title, x: 960, y: 150 }
+    narration: "And what if they had stayed *quiet*, no parties, no bragging? Even then, the Star of India is one of the most recognizable gems on Earth. No honest buyer would ever touch it. The famous stones were almost impossible to sell, which is the same trap that catches art thieves again and again."
+
+  - id: lesson
+    chapter: "The lesson"
+    transition: iris
+    background: { type: lab, board: false }
+    bixStart: [380, 820]
+    props:
+      - { type: cactus, x: 1300, y: 820, s: 1.1, mood: wink }
+      - { type: board, x: 1300, y: 260, w: 660, h: 220, size: 46, step: 0.7, at: 0.5, title: "THE LESSON", lines: ["small gaps", "big losses"] }
+    bix:
+      - { at: 0, action: present }
+    narration: "The 1964 heist wasn't high-tech. It happened because of an open window and a dead battery, and it was solved because the thieves couldn't stop showing off. Small gaps can lead to big losses, and big egos lead to quick *arrests*."
+
+thumbnail:
+  title: ["THE SURFER", "GEM THIEF"]
+  accent: 1
+  subtitle: "STAR OF INDIA · 1964"
+  background: { type: museum, mood: night }
+  props:
+    - { type: gem, x: 1200, y: 520, s: 1.4, color: "#4a6fa5" }
+  bix: { action: shock, x: 1650, y: 1230, scale: 2.3, facing: -1, t: 0.45 }
+
+sources:
+  - "Smithsonian Magazine — How three amateur jewel thieves made off with New York's most precious gems (lookout in a white Cadillac; director at the dentist): https://www.smithsonianmag.com/history/how-three-amateur-jewel-thieves-made-new-yorks-most-precious-gems-180949885/"
+  - "TIME (1965) — Crime: Open Locker 0911 (nine gems recovered in a Miami bus station locker): https://content.time.com/time/subscriber/article/0,33009,941855,00.html"
+  - "Wikipedia — Star of India (gem) (uninsured; Kuhn led authorities to the locker in a bid for leniency): https://en.wikipedia.org/wiki/Star_of_India_(gem)"
+  - "Wikipedia — DeLong Star Ruby (recovered after negotiations): https://en.wikipedia.org/wiki/DeLong_Star_Ruby"
+  - "Fox News — On this day: the 'Jewel Heist of the Century' (24 gems; three-year sentence; windows without alarms): https://www.foxnews.com/lifestyle/this-day-history-october-29-1964-gems-stolen-jewel-heist-century"
+  - "CBS News / AP — Murphy obituary (arrested two days later; three years in prison): https://www.cbsnews.com/miami/news/murf-the-surf-jack-murphy-death-obit-florida"
+  - "Wikipedia — Jack Roland Murphy (Eagle Diamond never recovered; later convictions): https://en.wikipedia.org/wiki/Jack_Roland_Murphy"

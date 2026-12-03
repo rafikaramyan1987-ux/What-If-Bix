@@ -1,0 +1,74 @@
+# Cellini Salt Cellar (Saliera) stolen from the Kunsthistorisches Museum, Vienna, 11 May 2003; recovered 21 January 2006; thief convicted (4 years). No names.
+id: wb-s22-golden-salt-cellar
+format: short
+channel: whatifbix
+language: en
+title: "He stole a $60 million salt shaker… and buried it in a forest 🧂"
+hook: "A $60 MILLION SALT SHAKER"
+question: "Would you have turned yourself in?"
+description: |
+  Vienna, 2003: a thief climbs scaffolding into a museum and walks out with Cellini's golden salt cellar, the "Mona Lisa of sculpture". Three years later, it turns up buried in a forest.
+hashtags: ["#heist", "#vienna", "#gold", "#truecrime", "#whatif"]
+tags: [cellini salt cellar, saliera theft, vienna museum 2003, kunsthistorisches museum, famous heists, what if bix]
+character: bix2
+music: { style: tense, seed: 2003 }
+scenes:
+  - id: open
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: cup }
+    bix:
+      - { at: 0, action: shock }
+    narration: "This is a salt shaker. And it's worth around sixty million *dollars*."
+  - id: what
+    transition: whip
+    background: { type: museum }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: cup }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Vienna, 11 May 2003", icon: calendar }
+    narration: "It's the Saliera, a golden salt cellar made by Benvenuto Cellini for a French king. People call it the Mona Lisa of *sculpture*."
+  - id: night
+    transition: whip
+    background: { type: museum, mood: night }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: cup, emptyAt: "@case" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "In 2003, the museum is covered in scaffolding for repairs. Before dawn, a thief climbs it, breaks a window and a glass *case*, and the Saliera is gone. No alarm stops him."
+  - id: forest
+    transition: whip
+    background: { type: land, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: tree, x: 1150, y: 820, s: 1.0 }
+      - { type: tree, x: 1550, y: 820, s: 0.9 }
+      - { type: icon, icon: question, x: 1350, y: 380, s: 1.0 }
+    bix:
+      - { at: 0, action: think }
+    narration: "For almost three years, no clue. Then police publish camera images of a suspect. People recognize him, and he walks into a police station to *confess*."
+  - id: dig
+    transition: pop
+    background: { type: land, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: vitrine, x: 1250, y: 820, item: cup }
+      - { type: confetti, at: 1.2, dur: 2 }
+    bix:
+      - { at: 0, action: cheer }
+    narration: "He leads them to a forest north of Vienna, where the Saliera is buried in a box. He gets four years in prison. The treasure goes back to the *museum*."
+sources:
+  - "UPI (2004) — Thieves entered a gallery from scaffolding on 11 May 2003: https://www.upi.com/Entertainment_News/2004/05/11/Year-passes-without-clue-to-Cellini-theft/35851084298735/"
+  - "AP via Sun Journal (2006) — Suspect turned himself in after acquaintances said he resembled the man sought; object buried near Zwettl: https://www.sunjournal.com/2006/01/22/art-theft-suspect-turns/"
+  - "Indiana Daily Student / AP (2006) — Figurine thief sentenced to four years in prison: https://www.idsnews.com/article/2006/09/figurine-thief-sentenced-to-four-years-in-prison"
+  - "IAEA — The 'Mona Lisa of sculptures', stolen in May 2003: https://www.iaea.org/node/5284"

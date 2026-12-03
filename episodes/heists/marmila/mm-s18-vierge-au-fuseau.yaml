@@ -1,0 +1,72 @@
+# Vol de la « Madone aux fuseaux » (Léonard de Vinci), château de Drumlanrig, Écosse, 27 août 2003. Retrouvée le 4 octobre 2007. Accusés d'extorsion acquittés en 2010 ; voleurs jamais condamnés. Aucun nom.
+id: mm-s18-vierge-au-fuseau
+format: short
+channel: marmila
+language: fr
+title: "De faux touristes ont volé un Léonard de Vinci 🎨"
+hook: "DE FAUX TOURISTES"
+question: "Tu aurais deviné que c'étaient des voleurs ?"
+description: |
+  Écosse, 2003 : deux « touristes » visitent un château… et repartent avec un tableau de Léonard de Vinci. Quatre ans plus tard, il réapparaît dans un bureau d'avocats à Glasgow.
+hashtags: ["#casse", "#leonarddevinci", "#ecosse", "#art", "#etsi"]
+tags: [madone aux fuseaux, vierge au fuseau, léonard de vinci volé, drumlanrig 2003, casses célèbres, marmila]
+character: bix2
+music: { style: tense, seed: 2003 }
+scenes:
+  - id: open
+    background: { type: museum, wall: "#6b4a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait, stolenAt: 2.4 }
+    bix:
+      - { at: 0, action: shock }
+    narration: "Deux touristes visitent un château. Et ils repartent avec un *Léonard* de Vinci."
+  - id: chateau
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 680, h: 460, color: "#d9b38c" }
+    bix:
+      - { at: 0, action: present }
+    chips:
+      - { at: 0.1, label: "Écosse, 27 août 2003", icon: calendar }
+    narration: "Écosse, août 2003. Au château de Drumlanrig est accrochée la *Madone* aux fuseaux, un tableau attribué à Léonard de Vinci."
+  - id: vol
+    transition: whip
+    background: { type: museum, wall: "#6b4a2b", alarmAt: 2.5 }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: painting, x: 1250, y: 470, s: 0.8, art: portrait, stolenAt: "@décrochent" }
+    bix:
+      - { at: 0, action: scared }
+    narration: "Deux hommes déguisés en visiteurs menacent une guide, *décrochent* le tableau, et s'enfuient par une fenêtre vers une voiture qui les attend."
+  - id: glasgow
+    transition: whip
+    background: { type: city, mood: day }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: building, x: 1250, y: 820, w: 560, h: 520, color: "#c9d2e3" }
+      - { type: icon, icon: check, x: 1250, y: 330, s: 1.0, at: "@avocats" }
+    bix:
+      - { at: 0, action: point }
+    narration: "Quatre ans plus tard, en 2007, la police le retrouve pendant une opération secrète, dans un bureau d'*avocats* à Glasgow."
+  - id: mystere
+    transition: pop
+    background: { type: museum, wall: "#6b4a2b" }
+    bixStart: [330, 820]
+    bixScale: 0.9
+    props:
+      - { type: icon, icon: question, x: 1250, y: 420, s: 1.3 }
+    bix:
+      - { at: 0, action: shrug }
+    narration: "Les hommes jugés ensuite pour une tentative de rançon ont tous été *acquittés*. Et les deux faux touristes n'ont jamais été condamnés."
+sources:
+  - "RTÉ (2007) — Police recover stolen 'Madonna' painting (voleurs déguisés en touristes) : https://www.rte.ie/news/2007/1004/94326-davinci/"
+  - "The Scotsman — Le vol du 27 août 2003 à Drumlanrig : https://www.scotsman.com/whats-on/arts-and-entertainment/lawyer-arrested-ps37m-stolen-madonna-painting-found-police-2461040"
+  - "The Scotsman — Man acquitted of attempted painting ransom (fuite par une fenêtre ; opération de 2007) : https://www.scotsman.com/arts-and-culture/man-acquitted-of-attempted-painting-ransom-to-sue-1591139"
+  - "The Art Newspaper (2010) — Jury clears Britons of da Vinci theft extortion : https://www.theartnewspaper.com/2010/06/01/jury-clears-britons-of-da-vinci-theft-extortion"
